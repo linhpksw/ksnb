@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-11-09T07:46:21.733Z",
+    "backupDate": "2026-12-01T08:36:43.294Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -17,7 +17,7 @@
       "recs": 2,
       "followups": 1
     },
-    "checksum": "a95b3c97"
+    "checksum": "b640f266"
   },
   "settings": {},
   "data": {
@@ -2860,6 +2860,23 @@
         "updatedAt": "2026-11-02T16:30:00.000Z"
       },
       {
+        "id": "cust_hht",
+        "code": "KH079",
+        "name": "CÔNG TY CP XUẤT NHẬP KHẨU THIẾT BỊ CÔNG NGHỆ HHT",
+        "short": "Thiết bị Công nghệ HHT",
+        "shortName": "Thiết bị Công nghệ HHT",
+        "taxId": "0105956113",
+        "taxNo": "0105956113",
+        "rep": "Ông Lê Minh Sáng - Giám đốc",
+        "phone": "0985868666",
+        "email": "",
+        "group": "k2",
+        "address": "Số 92 Đường Nguyễn Xiển, Phường Thanh Liệt, TP. Hà Nội",
+        "note": "Khách hàng lưu kho chung HNT Thanh Oai theo HĐ 0511/2026/HĐTK/HNT-HHT (Tài khoản: 1656.9999 tại Ngân hàng TMCP Hàng Hải Việt Nam - CN Thanh Xuân - Hà Nội).",
+        "createdAt": "2026-11-09T07:00:00.000Z",
+        "updatedAt": "2026-11-09T07:00:00.000Z"
+      },
+      {
         "id": "cust_hprgroup",
         "code": "KH069",
         "name": "CÔNG TY ĐÀO TẠO THƯƠNG MẠI QUỐC TẾ - HPRGROUP",
@@ -3820,23 +3837,6 @@
         "id": "mw1uq82ffwicyhe",
         "createdAt": "2026-11-04T08:25:23.031Z",
         "updatedAt": "2026-11-04T08:25:23.031Z"
-      },
-      {
-        "id": "cust_hht",
-        "code": "KH079",
-        "name": "CÔNG TY CP XUẤT NHẬP KHẨU THIẾT BỊ CÔNG NGHỆ HHT",
-        "short": "Thiết bị Công nghệ HHT",
-        "shortName": "Thiết bị Công nghệ HHT",
-        "taxId": "0105956113",
-        "taxNo": "0105956113",
-        "rep": "Ông Lê Minh Sáng - Giám đốc",
-        "phone": "0985868666",
-        "email": "",
-        "group": "k2",
-        "address": "Số 92 Đường Nguyễn Xiển, Phường Thanh Liệt, TP. Hà Nội",
-        "note": "Khách hàng lưu kho chung HNT Thanh Oai theo HĐ 0511/2026/HĐTK/HNT-HHT (Tài khoản: 1656.9999 tại Ngân hàng TMCP Hàng Hải Việt Nam - CN Thanh Xuân - Hà Nội).",
-        "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-11-09T07:00:00.000Z"
       }
     ],
     "contracts": [
@@ -3906,7 +3906,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.710Z",
+        "updatedAt": "2026-12-01T08:36:41.257Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -3956,7 +3956,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.710Z",
+        "updatedAt": "2026-12-01T08:36:41.258Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4006,10 +4006,58 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.711Z",
+        "updatedAt": "2026-12-01T08:36:41.258Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
+      },
+      {
+        "id": "ct_hht_0511_2026",
+        "status": "active",
+        "no": "0511/2026/HĐTK/HNT-HHT",
+        "type": "k2",
+        "model": "storage",
+        "cargoType": "normal",
+        "customerId": "cust_hht",
+        "site": "k7_e09e",
+        "signDate": "2026-11-05",
+        "effDate": "2026-11-06",
+        "endDate": "2026-12-05",
+        "indefinite": "",
+        "signer": "Nguyễn Ngọc Hải",
+        "signerTitle": "Chủ tịch HĐQT",
+        "authOK": "y",
+        "area": "",
+        "quantity": 30,
+        "unitPrice": 7500,
+        "monthly": 6750000,
+        "deposit": 10000000,
+        "payCycle": "k1",
+        "payDueDays": 1,
+        "priceUp": "",
+        "upRate": "",
+        "upCycle": "",
+        "latePenalty": "150% ngoài giờ & Chủ nhật, 200% ngày lễ/tết; tạm giữ hàng nếu chậm thanh toán quá 24h làm việc",
+        "terminate": "Báo trước 30 ngày bằng văn bản; vi phạm điều khoản báo trước 10 ngày làm việc; trước khi xuất hết hàng báo trước ít nhất 03 ngày làm việc",
+        "compensate": "Bồi thường theo giá bán trên thị trường tại thời điểm xuất hóa đơn bán hàng",
+        "damage": "",
+        "fire": "Bảo hiểm nhà kho và trách nhiệm hàng hóa tối đa 22.000.000 đ/khối hàng hóa",
+        "force": "",
+        "special": "Khối lượng đăng ký thuê tối thiểu 30 m³/ngày. Đặt cọc 10.000.000 đ ngay sau khi ký HĐ, bù trừ vào lần thanh toán cuối. Thanh toán trong vòng 24 giờ làm việc kể từ khi nhận hóa đơn GTGT. Phí bốc xếp tối thiểu trong giờ hành chính 10.000 đ/đơn.",
+        "docContract": "y",
+        "docAppendix": "",
+        "docQuote": "",
+        "docNego": "",
+        "docPrice": "y",
+        "docHandover": "",
+        "docLiquid": "",
+        "docOther": "Hợp đồng lưu kho hàng hóa trọn gói tại Kho chung HNT Thanh Oai, thời hạn 01 tháng (06/11/2026 - 05/12/2026), cam kết tối thiểu 30 m³/ngày; đơn giá lưu kho 7.500 đ/m³/ngày; bốc xếp nhập/xuất 65.000 đ/m³/lượt.",
+        "isRenewal": "new",
+        "priorYears": 0,
+        "priorContractRef": "",
+        "earlyTermination": "none",
+        "createdAt": "2026-11-09T07:00:00.000Z",
+        "updatedAt": "2026-11-09T07:00:00.000Z"
       },
       {
         "id": "ct_hpr_1008_2026",
@@ -4104,7 +4152,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.713Z",
+        "updatedAt": "2026-12-01T08:36:41.259Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4154,7 +4202,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.712Z",
+        "updatedAt": "2026-12-01T08:36:41.258Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4204,7 +4252,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.709Z",
+        "updatedAt": "2026-12-01T08:36:41.256Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -6795,7 +6843,7 @@
         "docOther": "Tờ trình ngày 02/07/2026 duyệt chiết khấu bán hàng cho P. Dự án: 18.532.000 đ (30% trên DT kho 61.776.000 đ/tháng). Lưu ý: HĐ kết thúc trước hạn ngày 04/09/2026 nhưng đã chi đủ hoa hồng không phân bổ theo thời gian thực tế. BB THANH LY HD THUE KHO VA CAC DV HNT-MK TT THANH OAI 2_20260924_0001.pdf (2 trang, BB ký 03/09/2026, file scan 24/09/2026; Điều 3 viện dẫn \"Điều 5\" không tồn tại).",
         "id": "muf85bph4q7koc2",
         "createdAt": "2026-09-24T07:42:38.213Z",
-        "updatedAt": "2026-11-09T07:46:19.693Z",
+        "updatedAt": "2026-12-01T08:36:41.245Z",
         "model": "lease",
         "earlyTermination": "client"
       },
@@ -7470,54 +7518,6 @@
         "id": "mw1urqhjma6wytp",
         "createdAt": "2026-11-04T08:26:33.559Z",
         "updatedAt": "2026-11-04T08:27:46.711Z"
-      },
-      {
-        "id": "ct_hht_0511_2026",
-        "status": "active",
-        "no": "0511/2026/HĐTK/HNT-HHT",
-        "type": "k2",
-        "model": "storage",
-        "cargoType": "normal",
-        "customerId": "cust_hht",
-        "site": "k7_e09e",
-        "signDate": "2026-11-05",
-        "effDate": "2026-11-06",
-        "endDate": "2026-12-05",
-        "indefinite": "",
-        "signer": "Nguyễn Ngọc Hải",
-        "signerTitle": "Chủ tịch HĐQT",
-        "authOK": "y",
-        "area": "",
-        "quantity": 30,
-        "unitPrice": 7500,
-        "monthly": 6750000,
-        "deposit": 10000000,
-        "payCycle": "k1",
-        "payDueDays": 1,
-        "priceUp": "",
-        "upRate": "",
-        "upCycle": "",
-        "latePenalty": "150% ngoài giờ & Chủ nhật, 200% ngày lễ/tết; tạm giữ hàng nếu chậm thanh toán quá 24h làm việc",
-        "terminate": "Báo trước 30 ngày bằng văn bản; vi phạm điều khoản báo trước 10 ngày làm việc; trước khi xuất hết hàng báo trước ít nhất 03 ngày làm việc",
-        "compensate": "Bồi thường theo giá bán trên thị trường tại thời điểm xuất hóa đơn bán hàng",
-        "damage": "",
-        "fire": "Bảo hiểm nhà kho và trách nhiệm hàng hóa tối đa 22.000.000 đ/khối hàng hóa",
-        "force": "",
-        "special": "Khối lượng đăng ký thuê tối thiểu 30 m³/ngày. Đặt cọc 10.000.000 đ ngay sau khi ký HĐ, bù trừ vào lần thanh toán cuối. Thanh toán trong vòng 24 giờ làm việc kể từ khi nhận hóa đơn GTGT. Phí bốc xếp tối thiểu trong giờ hành chính 10.000 đ/đơn.",
-        "docContract": "y",
-        "docAppendix": "",
-        "docQuote": "",
-        "docNego": "",
-        "docPrice": "y",
-        "docHandover": "",
-        "docLiquid": "",
-        "docOther": "Hợp đồng lưu kho hàng hóa trọn gói tại Kho chung HNT Thanh Oai, thời hạn 01 tháng (06/11/2026 - 05/12/2026), cam kết tối thiểu 30 m³/ngày; đơn giá lưu kho 7.500 đ/m³/ngày; bốc xếp nhập/xuất 65.000 đ/m³/lượt.",
-        "isRenewal": "new",
-        "priorYears": 0,
-        "priorContractRef": "",
-        "earlyTermination": "none",
-        "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-11-09T07:00:00.000Z"
       }
     ],
     "rentals": [
@@ -8857,6 +8857,21 @@
         "updatedAt": "2026-11-02T07:56:02.079Z"
       },
       {
+        "id": "rent_hht_storage_2026",
+        "contractId": "ct_hht_0511_2026",
+        "kind": "luukho",
+        "unit": "m³",
+        "per": "day",
+        "unitPrice": 7500,
+        "quantity": 30,
+        "monthlyEstimate": 6750000,
+        "startDate": "2026-11-06",
+        "endDate": "2026-12-05",
+        "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
+        "createdAt": "2026-11-09T07:00:00.000Z",
+        "updatedAt": "2026-11-09T07:00:00.000Z"
+      },
+      {
         "id": "rent_kkhn_kho_2026",
         "contractId": "ct_kkhn_2209_2026",
         "kind": "kho",
@@ -8915,21 +8930,6 @@
         "note": "Đơn giá thuê kho thực tế 145.000 đ/m²/tháng × 366,2 m² = 53.099.000 đ/tháng (tháng 7/2026) theo Tờ trình ngày 20/07/2026. Hợp đồng có thời hạn 02 tháng và được thanh lý khi hết hạn từ 05/09/2026.",
         "createdAt": "2026-10-20T09:15:00.000Z",
         "updatedAt": "2026-10-20T09:15:00.000Z"
-      },
-      {
-        "id": "rent_hht_storage_2026",
-        "contractId": "ct_hht_0511_2026",
-        "kind": "luukho",
-        "unit": "m³",
-        "per": "day",
-        "unitPrice": 7500,
-        "quantity": 30,
-        "monthlyEstimate": 6750000,
-        "startDate": "2026-11-06",
-        "endDate": "2026-12-05",
-        "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
-        "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-11-09T07:00:00.000Z"
       }
     ],
     "services": [
@@ -13629,6 +13629,36 @@
         "updatedAt": "2026-11-02T16:30:00.000Z"
       },
       {
+        "id": "svc_hht_bocxep_n",
+        "contractId": "ct_hht_0511_2026",
+        "serviceType": "k6_57e8",
+        "method": "k8_4e09",
+        "unit": "m³/lượt",
+        "unitPrice": 65000,
+        "monthlyEstimate": "",
+        "startDate": "2026-11-06",
+        "endDate": "2026-12-05",
+        "provider": "HNT",
+        "note": "Phí bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn giờ hành chính)",
+        "createdAt": "2026-11-09T07:00:00.000Z",
+        "updatedAt": "2026-11-09T07:00:00.000Z"
+      },
+      {
+        "id": "svc_hht_bocxep_x",
+        "contractId": "ct_hht_0511_2026",
+        "serviceType": "k7_a10b",
+        "method": "k8_4e09",
+        "unit": "m³/lượt",
+        "unitPrice": 65000,
+        "monthlyEstimate": "",
+        "startDate": "2026-11-06",
+        "endDate": "2026-12-05",
+        "provider": "HNT",
+        "note": "Phí bốc xếp hàng hoá chiều xuất (tối thiểu 10.000 đ/đơn giờ hành chính)",
+        "createdAt": "2026-11-09T07:00:00.000Z",
+        "updatedAt": "2026-11-09T07:00:00.000Z"
+      },
+      {
         "id": "svc_kkhn_nuocsh",
         "contractId": "ct_kkhn_2209_2026",
         "serviceType": "svcType.k2",
@@ -13791,7 +13821,7 @@
         "provider": "HNT",
         "note": "Bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn)",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.717Z"
+        "updatedAt": "2026-12-01T08:36:41.261Z"
       },
       {
         "id": "svc_phuanvinh_nangha_n",
@@ -13806,7 +13836,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều nhập",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.715Z"
+        "updatedAt": "2026-12-01T08:36:41.260Z"
       },
       {
         "id": "svc_phuanvinh_nangha_x",
@@ -13821,37 +13851,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều xuất",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-11-09T07:46:19.714Z"
-      },
-      {
-        "id": "svc_hht_bocxep_n",
-        "contractId": "ct_hht_0511_2026",
-        "serviceType": "k6_57e8",
-        "method": "k8_4e09",
-        "unit": "m³/lượt",
-        "unitPrice": 65000,
-        "monthlyEstimate": "",
-        "startDate": "2026-11-06",
-        "endDate": "2026-12-05",
-        "provider": "HNT",
-        "note": "Phí bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn giờ hành chính)",
-        "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-11-09T07:00:00.000Z"
-      },
-      {
-        "id": "svc_hht_bocxep_x",
-        "contractId": "ct_hht_0511_2026",
-        "serviceType": "k7_a10b",
-        "method": "k8_4e09",
-        "unit": "m³/lượt",
-        "unitPrice": 65000,
-        "monthlyEstimate": "",
-        "startDate": "2026-11-06",
-        "endDate": "2026-12-05",
-        "provider": "HNT",
-        "note": "Phí bốc xếp hàng hoá chiều xuất (tối thiểu 10.000 đ/đơn giờ hành chính)",
-        "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-11-09T07:00:00.000Z"
+        "updatedAt": "2026-12-01T08:36:41.259Z"
       }
     ],
     "pricepolicies": [
@@ -16564,7 +16564,7 @@
         "risk": "Thiếu hồ sơ chứng minh thời điểm bắt đầu tính tiền thuê/diện tích thực tế; rủi ro Trung tâm bàn giao kho khi khách hàng chưa nộp đủ tiền cọc.",
         "rec": "Phòng Dự án phải thu hồi và lưu trữ đầy đủ Biên bản bàn giao từ Trung tâm (Kho) vào bộ hồ sơ hợp đồng trong vòng 03 ngày làm việc kể từ ngày bàn giao.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-11-09T07:46:19.694Z"
+        "updatedAt": "2026-12-01T08:36:41.246Z"
       },
       {
         "id": "chk_25_chk_cn_02",
@@ -16598,7 +16598,7 @@
         "risk": "Ký thanh lý hoặc giải tỏa cọc khi Kế toán chưa đối trừ hết các khoản nợ phát sinh, dẫn đến khó thu hồi công nợ.",
         "rec": "Chỉ giải tỏa cọc và đóng hồ sơ thanh lý sau khi có Bảng xác nhận hết nợ/cấn trừ cọc cùng chứng từ thu/chi của Phòng Kế toán.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-11-09T07:46:19.695Z"
+        "updatedAt": "2026-12-01T08:36:41.247Z"
       },
       {
         "id": "chk_27_chk_ck_01",
@@ -16666,7 +16666,7 @@
         "risk": "Khách hàng hưởng chiết khấu dài hạn nhưng bỏ ngang, Công ty không truy thu được khoản tiền ưu đãi.",
         "rec": "Bắt buộc tính toán và khấu trừ khoản tiền chiết khấu truy thu ngay trong biên bản thanh lý.",
         "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-11-09T07:46:19.696Z"
+        "updatedAt": "2026-12-01T08:36:41.247Z"
       },
       {
         "id": "chk_31_chk_hh_01",
@@ -16836,7 +16836,7 @@
         "risk": "Theo dõi việc nghiệm thu mặt bằng, bàn giao hàng hóa và thu hồi đủ tiền đặt cọc đúng thời hạn cam kết.",
         "rec": "Kế toán dự án đối chiếu chốt khối lượng lưu kho định kỳ đối với các kho chung; phát hành hóa đơn và thu hồi công nợ đúng thời hạn cam kết.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-09T07:46:19.719Z"
+        "updatedAt": "2026-12-01T08:36:41.261Z"
       },
       {
         "id": "mvywegkx4cv2ayf",
@@ -16904,7 +16904,7 @@
         "risk": "Kiểm soát theo dõi thời điểm kích hoạt đơn giá mới và kỳ thanh toán.",
         "rec": "Lưu trữ hồ sơ scan bản gốc vào kho dữ liệu KSNB; đồng bộ thời hạn thuê mới lên phần mềm.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-09T07:46:19.707Z"
+        "updatedAt": "2026-12-01T08:36:41.254Z"
       },
       {
         "id": "mvywegkx730im05",
@@ -17023,7 +17023,7 @@
         "risk": "Tránh lập tờ trình chi vượt định mức hoặc không có thỏa thuận môi giới được phê duyệt.",
         "rec": "Yêu cầu Phòng Dự án cung cấp tờ trình và phê duyệt HĐQT trước khi hạch toán chi phí hoa hồng khách hàng mới.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-09T07:46:19.719Z"
+        "updatedAt": "2026-12-01T08:36:41.262Z"
       },
       {
         "id": "mvywegkxaut4wx6",
@@ -17176,7 +17176,7 @@
         "risk": "Tránh lập tờ trình duyệt chiết khấu gia hạn vượt khung hoặc chi cho khách hàng chưa đủ điều kiện thâm niên 3 năm.",
         "rec": "Khi Phòng Dự án lập tờ trình chiết khấu gia hạn cho GaiA, Bristar, C.L, DGW, Daesang cần kiểm tra đúng trần 20% và phải có phê duyệt của GĐĐH và HĐQT theo đúng QĐ 176.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-09T07:46:19.706Z"
+        "updatedAt": "2026-12-01T08:36:41.252Z"
       },
       {
         "id": "mvywegkxi7kqgjh",
@@ -30698,6 +30698,32 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-11-05T06:56:51.701Z"
+      },
+      {
+        "id": "mx4fz2ouayggons",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-01T08:35:22.590Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Sao lưu",
+        "object": "Hệ thống",
+        "content": "Sao lưu toàn bộ dữ liệu ra file JSON",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-01T08:35:22.590Z"
+      },
+      {
+        "id": "mx4fzdy2swzzw0o",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-01T08:35:37.178Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Sao lưu",
+        "object": "Hệ thống",
+        "content": "Sao lưu toàn bộ dữ liệu ra file JSON",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-01T08:35:37.178Z"
       }
     ],
     "relations": [
