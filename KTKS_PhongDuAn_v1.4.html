@@ -8435,23 +8435,33 @@ async function ensureSocSonProjects(){
 
 
 async function boot(){
-  await DB.init();
-  if(!DB.all('catalogs').length){await seedCatalogs();await DB.setMeta('catMig','1.5')}
-  else{await ensureCatalogMigrations()}
-  await JSYNC.restore();
-  if(!DB.meta.seeded){await DB.setMeta('seeded',true)}
-  await seedHntStoragePolicy();
-  await seedHntRenewalPolicy();
-  await migrateContractModel();
-  await ensurePricePolicySites();
-  await ensurePdaChecklist();
-  await ensureSendoProjects();
-  await ensureSocSonProjects();
-  await ensureRenewalAppendices();
-  await ensureNewContractsQ4();
-  await ensureRelations();
-  await cleanupDeletedRecords();
-  await syncFollowups();
+  let stepName='init',done=false;
+  const runStep=async(name,fn)=>{stepName=name;try{await fn()}catch(e){console.error('Boot step error ['+name+']:',e)}};
+  const watchdog=setTimeout(()=>{
+    if(done)return;
+    console.error('Boot hung at step:',stepName);
+    try{$('#userChip').addEventListener('click',()=>ACT['edit-user']())}catch(_){}
+    try{window.addEventListener('hashchange',renderMain)}catch(_){}
+    try{renderMain()}catch(e){console.error('Fallback renderMain error:',e)}
+  },4000);
+  await runStep('DB.init',()=>DB.init());
+  if(!DB.all('catalogs').length){await runStep('seedCatalogs',async()=>{await seedCatalogs();await DB.setMeta('catMig','1.5')})}
+  else{await runStep('ensureCatalogMigrations',()=>ensureCatalogMigrations())}
+  await runStep('JSYNC.restore',()=>JSYNC.restore());
+  if(!DB.meta.seeded){await runStep('setMeta.seeded',()=>DB.setMeta('seeded',true))}
+  await runStep('seedHntStoragePolicy',()=>seedHntStoragePolicy());
+  await runStep('seedHntRenewalPolicy',()=>seedHntRenewalPolicy());
+  await runStep('migrateContractModel',()=>migrateContractModel());
+  await runStep('ensurePricePolicySites',()=>ensurePricePolicySites());
+  await runStep('ensurePdaChecklist',()=>ensurePdaChecklist());
+  await runStep('ensureSendoProjects',()=>ensureSendoProjects());
+  await runStep('ensureSocSonProjects',()=>ensureSocSonProjects());
+  await runStep('ensureRenewalAppendices',()=>ensureRenewalAppendices());
+  await runStep('ensureNewContractsQ4',()=>ensureNewContractsQ4());
+  await runStep('ensureRelations',()=>ensureRelations());
+  await runStep('cleanupDeletedRecords',()=>cleanupDeletedRecords());
+  await runStep('syncFollowups',()=>syncFollowups());
+  done=true;clearTimeout(watchdog);
   $('#userChip').addEventListener('click',()=>ACT['edit-user']());
   window.addEventListener('hashchange',renderMain);
   renderMain();
