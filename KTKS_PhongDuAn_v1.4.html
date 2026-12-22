@@ -1508,6 +1508,14 @@ defEnt({key:'customers',title:'Khách hàng',singular:'Khách hàng',store:'cust
  validate:v=>{const e={};if(v.taxId&&!/^\d{10}(-?\d{3})?$/.test(v.taxId.replace(/\s/g,'')))e.taxId='MST gồm 10 hoặc 13 chữ số';if(v.email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email))e.email='Email không hợp lệ';return e}});
 
 const CT_DOCS=[['docContract','Hợp đồng'],['docAppendix','Phụ lục'],['docQuote','Báo giá'],['docNego','Biên bản thương thảo'],['docPrice','Phê duyệt giá'],['docHandover','Biên bản bàn giao'],['docLiquid','Biên bản thanh lý']];
+function ctrQuarterInfo(r){
+ if(!r)return{key:'',label:'',tone:'gray'};
+ if(r.isRenewal==='renewal')return{key:'renewal',label:'Gia hạn',tone:'gray'};
+ const d=String(r.signDate||r.effDate||''),m=d.match(/^(\d{4})-(\d{2})/);
+ if(!m)return{key:'new',label:'Ký mới',tone:'blue'};
+ const yr=m[1],q=Math.floor((parseInt(m[2],10)-1)/3)+1;
+ return{key:`${yr}-Q${q}`,label:`Mới Q${q}/${yr}`,tone:'blue'};
+}
 defEnt({key:'contracts',title:'Hợp đồng',singular:'Hợp đồng',store:'contracts',size:'lg',
  desc:'Hồ sơ gốc hợp đồng. Chọn mô hình (Thuê kho thuê đứt / Lưu kho trọn gói) rồi nhập biểu giá theo từng dòng đơn giá; giá, công nợ, tái tục và Finding đều liên kết về đây – chỉ nhập một lần.',label:r=>r?`${r.no} – ${ctrCust(r)}`:'',
  tabs:['Thông tin chung','Biểu giá & thanh toán','Điều khoản','Hồ sơ'],
@@ -1525,7 +1533,7 @@ defEnt({key:'contracts',title:'Hợp đồng',singular:'Hợp đồng',store:'co
   F('status','Trạng thái hợp đồng','cat',{g:'contractStatus',def:'active',f:1,inl:1,req:1,tab:0}),
   F('signer','Người ký','text',{tab:0}),F('signerTitle','Chức danh','text',{tab:0}),F('authOK','Đúng thẩm quyền?','yn',{tab:0}),
   F('daysLeft','Thời hạn còn lại','computed',{fmt:'badge',tab:0,sv:r=>{const d=daysLeft(r);return d==null?9e9:d},calc:r=>{if(r.status==='ended')return['Đã kết thúc','gray'];if(r.indefinite==='y')return['Vô thời hạn','blue'];const d=daysLeft(r);if(d==null)return'';return d<0?[`Quá hạn ${-d} ngày`,'red']:[d+' ngày',d<=30?'red':d<=90?'yellow':'gray']}}),F('_rel','','info',{tab:0,html:v=>relPanelHtml('contracts',v.id)}),
-  F('_pl','','info',{tab:1,html:v=>priceLinesHtml(v)}),F('monthly','Tiền thuê cố định/tháng (VND)','computed',{fmt:'money',tab:1,sv:r=>N(ctrMonthly(r)),calc:ctrMonthly}),F('modelTag','Mô hình','computed',{fmt:'badge',noForm:1,sv:r=>ctrModel(r),calc:r=>ctrModel(r)==='storage'?['Lưu kho trọn gói','blue']:['Thuê đứt','green']}),F('priceSum','Đơn giá chính','computed',{fmt:'text',noForm:1,sv:r=>ctrPriceText(r),calc:ctrPriceText}),
+  F('_pl','','info',{tab:1,html:v=>priceLinesHtml(v)}),F('monthly','Tiền thuê cố định/tháng (VND)','computed',{fmt:'money',tab:1,sv:r=>N(ctrMonthly(r)),calc:ctrMonthly}),F('newQuarterTag','Ký mới (Quý)','computed',{fmt:'badge',noForm:1,tab:0,sv:r=>ctrQuarterInfo(r).key,calc:r=>{const i=ctrQuarterInfo(r);return[i.label,i.tone]}}),F('modelTag','Mô hình','computed',{fmt:'badge',noForm:1,sv:r=>ctrModel(r),calc:r=>ctrModel(r)==='storage'?['Lưu kho trọn gói','blue']:['Thuê đứt','green']}),F('priceSum','Đơn giá chính','computed',{fmt:'text',noForm:1,sv:r=>ctrPriceText(r),calc:ctrPriceText}),
   F('policyApplied','Chính sách giá áp dụng','computed',{fmt:'text',tab:1,sv:r=>{const p=sitePolicyFor(r.site,r.effDate||todayStr());return p?p.basePrice:''},calc:r=>{const p=sitePolicyFor(r.site,r.effDate||todayStr());return p?`${policyName(p.id)} – Giá chuẩn ${fmtMoney(p.basePrice)} đ/${p.unit||''}/tháng`:'Chưa có chính sách giá cho kho này'}}),
   F('storageMinRev','Doanh thu lưu kho tối thiểu/tháng (VND)','money',{min:0,tab:1,help:'Theo Điều 2 QĐ 11: Doanh thu lưu kho tối thiểu áp dụng chính sách chiết khấu là 5.000.000 đ/tháng'}),
   F('deposit','Tiền đặt cọc (VND)','money',{tab:1,min:0}),F('payCycle','Chu kỳ thanh toán','cat',{g:'payCycle',tab:1}),F('payDueDays','Hạn thanh toán (số ngày kể từ đầu kỳ/hóa đơn)','number',{tab:1,min:0}),
@@ -1534,7 +1542,8 @@ defEnt({key:'contracts',title:'Hợp đồng',singular:'Hợp đồng',store:'co
   areaOf('terminate','Chấm dứt hợp đồng',{tab:2,rows:2}),areaOf('compensate','Bồi thường',{tab:2,rows:2}),areaOf('damage','Hư hỏng hàng hóa',{tab:2,rows:2}),areaOf('fire','Cháy nổ',{tab:2,rows:2}),
   areaOf('force','Bất khả kháng',{tab:2,rows:2}),areaOf('special','Điều khoản đặc biệt',{tab:2,rows:2}),
   ...docFields(CT_DOCS,3),areaOf('docOther','Hồ sơ liên quan khác / ghi chú tham chiếu',{tab:3})],
- cols:['no','type','modelTag','customerId','site','endDate','daysLeft','priceSum','monthly','status'],sort:{k:'endDate',dir:'asc'},
+ vfilters:[{k:'newQ',l:'Ký mới / Quý',get:r=>ctrQuarterInfo(r).key,opts:()=>{const m=new Map();DB.all('contracts').forEach(r=>{const i=ctrQuarterInfo(r);if(i.key)m.set(i.key,i.label)});return [...m.entries()].sort((a,b)=>b[0].localeCompare(a[0]))}}],
+ cols:['no','newQuarterTag','type','modelTag','customerId','site','endDate','daysLeft','priceSum','monthly','status'],sort:{k:'endDate',dir:'asc'},
  onChange:{type:v=>{const n=norm(catName('contractType',v.type));if(n.includes('tron goi'))return{model:'storage'};if(n.includes('cho thue'))return{model:'lease'};return null}},
  beforeSave:rec=>{if(rec.indefinite==='y')rec.endDate=''},
  afterSave:(rec,isNew)=>{if(isNew)setTimeout(()=>{const m=openForm('contracts',rec.id);if(m){ACT.tab({dataset:{i:1},closest:()=>m.el});toast('Hợp đồng đã tạo – hãy nhập biểu giá ở tab “Biểu giá & thanh toán”','')}},120)},
