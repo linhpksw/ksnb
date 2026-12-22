@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-22T14:29:55.000Z",
+    "backupDate": "2026-12-22T14:46:48.000Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -13,11 +13,11 @@
       "contracts": 90,
       "customers": 83,
       "checklist": 72,
-      "findings": 29,
+      "findings": 31,
       "recs": 2,
       "followups": 1
     },
-    "checksum": "c0681339"
+    "checksum": "4ef16004"
   },
   "settings": {},
   "data": {
@@ -8015,14 +8015,14 @@
         "status": "active",
         "earlyTermination": "none",
         "no": "0510/2026/HĐTK/HNT-SOTRANS",
-        "type": "k1",
+        "type": "k2",
         "customerId": "mw1kwyvvcgn7f4u",
-        "site": "k2",
+        "site": "k6_4651",
         "dangerSurApplied": "",
         "signDate": "2026-10-05",
         "effDate": "2026-10-05",
         "endDate": "2028-01-04",
-        "indefinite": "y",
+        "indefinite": "n",
         "priorYears": "",
         "priorContractRef": "",
         "signer": "",
@@ -8052,7 +8052,7 @@
         "docOther": "",
         "id": "mw1l08mz6vghrx3",
         "createdAt": "2026-11-04T03:53:14.171Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:46:48.000Z"
       },
       {
         "model": "storage",
@@ -18929,13 +18929,13 @@
         "actual": "Trong 10 bản ghi tái tục Q4 có 6 HĐ tăng giá thấp hơn tỷ lệ 10% theo HĐ gốc: DGW (116k→123,9k, +6,8%), C.L (116k→123,9k, +6,8%), GaiA (130k→136k, +4,6%), Bristar (126k→136k, +7,9%), HTC (142k→145k, +2,1%) và Daesang (135k→135k, 0%). Tuy nhiên phân hệ kiểm tra giá (prices) Q4 chưa ghi nhận bất kỳ Tờ trình phê duyệt ngoại lệ giữ/giảm biên độ tăng giá nào của TGĐ/HĐQT. Đồng thời 5 bản ghi chiết khấu gia hạn QĐ 176 (tổng 272,75 tr) đang ghi nhận dự kiến nhưng chưa có tờ trình chi thực tế.",
         "evidence": "Bảng theo dõi Tái tục (renewals) và Chiết khấu (discounts) kỳ Q4/2026.",
         "cause": "Phòng Dự án đàm phán giữ/giảm tỷ lệ tăng giá theo yêu cầu khách hàng nhưng chưa lưu trữ đầy đủ Tờ trình phê duyệt ngoại lệ của cấp thẩm quyền.",
-        "impact": "Làm suy giảm biên lợi nhuận cho thuê so với cam kết trượt giá trên hợp đồng gốc.",
+        "impact": "Ước tính hụt doanh thu 61.890.000 đ/tháng (~1.485.360.000 đ trong 24 tháng: DGW 741,3 tr, Daesang 280,9 tr, GaiA 210,0 tr, HTC 112,9 tr, C.L 84,1 tr, Bristar 56,2 tr) do tăng giá thấp hơn cam kết hợp đồng gốc.",
         "risk": "Rủi ro giảm biên độ tăng giá vượt thẩm quyền hoặc không nhất quán giữa các khách hàng.",
-        "amount": 0,
+        "amount": 1485360000,
         "deptOpinion": "",
         "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Cung cấp Tờ trình/Phê duyệt của TGĐ/HĐQT đối với việc giảm biên độ tăng giá của 6 HĐ trên (đặc biệt Daesang tăng 0%); (2) Xác nhận 5 khoản chiết khấu gia hạn QĐ 176 (tổng 272,75 tr) có đề nghị chi trả trong Q4/2026 hay không?",
         "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
+        "updatedAt": "2026-12-22T14:46:48.000Z"
       },
       {
         "id": "fnd_q4_missing_modules_fu_01",
@@ -18958,6 +18958,50 @@
         "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Thời hạn cung cấp Báo cáo phối hợp đôn đốc công nợ quá hạn (cùng Kế toán), Bảng phân công JD/giao việc và Bảng chấm điểm KPI Q4 của 5 nhân sự? (2) Báo cáo kết quả khắc phục các tồn tại trọng yếu kỳ Q3 (bảng tính bù trừ cọc 849,47 tr AHP/MK/Sendo, xác nhận thu nợ 34,12 tr Swallow, hồ sơ nghiệm thu Ban Mai/Sendo)?",
         "createdAt": "2026-12-22T14:29:55.000Z",
         "updatedAt": "2026-12-22T14:29:55.000Z"
+      },
+      {
+        "id": "fnd_q4_qd176_base_diff_01",
+        "periodId": "mvywegkvghcehae",
+        "code": "FND-26Q4-011",
+        "group": "k8",
+        "riskLevel": "high",
+        "projectId": "",
+        "contractId": "",
+        "checklistId": "",
+        "content": "Lệch lớn giữa nền tính chiết khấu QĐ 176 (oneMonthRentBase) và doanh thu tháng trên 4 HĐ gia hạn (DGW, C.L, GaiA, Daesang) — nguy cơ chi vượt 180,34 triệu đồng",
+        "basis": "Quyết định số 176/2024/QĐ-HNT ngày 25/10/2024 (Khoản 4: Chiết khấu tính trên doanh thu thuê kho bãi 01 tháng của hợp đồng/phụ lục mới).",
+        "actual": "Đối chiếu 5 bản ghi chiết khấu gia hạn QĐ 176 kỳ Q4/2026 cho thấy 4/5 trường hợp có cột nền tính (oneMonthRentBase/related) cao hơn nhiều so với doanh thu tháng hợp đồng (contract.monthly): (1) DGW: monthly 861,35 tr (CK 20% = 172,27 tr) vs oneMonthRentBase 1.585,14 tr (20% = 317,03 tr, lệch 144,76 tr); (2) C.L: monthly 92,97 tr vs base 180,47 tr (lệch 17,50 tr); (3) GaiA: monthly 170,00 tr vs base 248,00 tr (lệch 15,60 tr); (4) Daesang: monthly 117,05 tr vs base 129,47 tr (lệch 2,48 tr). Tổng mức chênh lệch chiết khấu lên tới 180.342.900 đ.",
+        "evidence": "Bảng Chiết khấu (discounts) kỳ Q4/2026 và các PLHĐ gia hạn của DGW, C.L, GaiA, Daesang.",
+        "cause": "Cơ sở doanh thu 1 tháng trên bản ghi chiết khấu có dấu hiệu cộng gộp các dòng thuê/phụ lục cũ và mới chưa được đối soát khớp với PLHĐ gia hạn thực tế.",
+        "impact": "Nếu Phòng Dự án lập tờ trình đề nghị chi trả theo con số nền đang bị cộng đội, Công ty có nguy cơ chi vượt chính sách QĐ 176 tới 180.342.900 đ.",
+        "risk": "Rủi ro chi sai/chi vượt định mức chiết khấu gia hạn hợp đồng.",
+        "amount": 180342900,
+        "deptOpinion": "",
+        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Xác nhận chính xác doanh thu thuê kho bãi 01 tháng theo PLHĐ gia hạn mới của 4 KH (DGW, C.L, GaiA, Daesang) để chốt trần chiết khấu tối đa; (2) Yêu cầu đối chiếu chéo số liệu với Phòng Kế toán trước khi trình GĐĐH và HĐQT phê duyệt bất kỳ tờ trình chi CK QĐ 176 nào.",
+        "createdAt": "2026-12-22T14:46:48.000Z",
+        "updatedAt": "2026-12-22T14:46:48.000Z"
+      },
+      {
+        "id": "fnd_q4_price_spread_utils_01",
+        "periodId": "mvywegkvghcehae",
+        "code": "FND-26Q4-012",
+        "group": "k5",
+        "riskLevel": "med",
+        "projectId": "",
+        "contractId": "",
+        "checklistId": "",
+        "content": "Phân hóa đơn giá lưu kho chung 40%–60% tại cùng địa điểm, phí bốc xếp/nâng hạ thiếu đồng nhất và 4 HĐ thuê khoán Q4 bỏ sót phí tiện ích (điện/nước/bảo vệ)",
+        "basis": "Quyết định số 11/2025/QĐ-HNT ngày 07/05/2025 về bảng giá kho chung và tiêu chí CHK-GIA-01, CHK-GIA-04.",
+        "actual": "1) Cùng Kho chung Thanh Oai (30–37 m³/ngày, hàng thường): Minh Lâm ký 5.330 đ/m³/ngày (4,80 tr/tháng) thấp hơn HHT (7.500 đ) tới 29%; Cùng Kho chung Nguyên Khê (30 m³/ngày): Bình An ký 5.000 đ/m³/ngày (4,50 tr/tháng) thấp hơn Teksea (7.000 đ) 29% và SOTRANS (8.000 đ) 37,5%; 2) Phí bốc xếp m³/lượt dao động mạnh từ 50.000 đ (Bình An) đến 80.000 đ (Teksea, SOTRANS); nâng hạ pallet của C.L là 35.000 đ trong khi nhóm 4 KH Phú An Vinh/Đông Á/Đại Tín Phát/N.T.A là 75.000 đ (vượt trần 50k của QĐ 11); 3) Bỏ sót đơn giá tiện ích ở 4 HĐ thuê khoán diện tích Q4: Kim Khí Hà Nội thiếu dòng đơn giá điện; Soul Việt Nam thiếu phí nước; Sun Việt và Vĩnh Phát thiếu phí bảo vệ/vệ sinh vòng ngoài (Vĩnh Phát thiếu cả phí nước).",
+        "evidence": "Bảng giá dịch vụ (rentals, services) của 15 HĐ mới Q4/2026 đối chiếu QĐ 11/2025/QĐ-HNT.",
+        "cause": "Thiếu khung biên độ báo giá thống nhất giữa các chuyên viên kinh doanh và chưa rà soát đủ danh mục dịch vụ phụ trợ bắt buộc trước khi ký hợp đồng.",
+        "impact": "Gây chênh lệch chính sách giá giữa các khách hàng cùng phân khúc và tiềm ẩn thất thu chi phí điện, nước, bảo vệ vòng ngoài.",
+        "risk": "Rủi ro thất thu doanh thu dịch vụ phụ trợ và khiếu nại so sánh giá giữa các khách hàng.",
+        "amount": 0,
+        "deptOpinion": "",
+        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Tiêu chí áp đơn giá chênh lệch giữa Minh Lâm/Bình An (5.000–5.330 đ) với HHT/Teksea/SOTRANS (7.000–8.000 đ) tại cùng kho? (2) Làm rõ cách thu tiền điện (Kim Khí HN), tiền nước (Soul, Vĩnh Phát) và phí bảo vệ/vệ sinh vòng ngoài (Sun Việt, Vĩnh Phát) — đã gộp vào giá thuê hay bị bỏ sót cần ký phụ lục bổ sung?",
+        "createdAt": "2026-12-22T14:46:48.000Z",
+        "updatedAt": "2026-12-22T14:46:48.000Z"
       }
     ],
     "recs": [
