@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-22T02:27:57.899Z",
+    "backupDate": "2026-12-22T14:26:41.000Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -17,7 +17,7 @@
       "recs": 2,
       "followups": 1
     },
-    "checksum": "8b61929d"
+    "checksum": "17588f67"
   },
   "settings": {},
   "data": {
@@ -4228,7 +4228,7 @@
         "status": "active",
         "no": "0912/2026/HĐTK/HNT-CL",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "mudvhgxfukguwpq",
         "site": "k5_4e96",
@@ -4269,7 +4269,7 @@
         "priorContractRef": "28102021/HĐTK/HNT-CL",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "id": "ct_daitinphat_0610_2026",
@@ -4694,7 +4694,7 @@
         "status": "active",
         "no": "0812/2026/HĐTK/HNT-SOULVIETNAM",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_soul",
         "site": "cmukoaae6crkhw8i",
@@ -4735,14 +4735,14 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "id": "ct_sunviet_1611_2026",
         "status": "active",
         "no": "1611/2026/HĐTK/HNT-SUNVIET",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_sunviet",
         "site": "k2",
@@ -4783,7 +4783,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "id": "ct_swallow_1806_2026",
@@ -4958,7 +4958,7 @@
         "status": "active",
         "no": "3011/2026/HĐTK/HNT-VINHPHAT",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_vinhphat",
         "site": "k2",
@@ -4999,7 +4999,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "status": "active",
@@ -18388,17 +18388,23 @@
         "id": "fnd_da008_halinh_q4_01",
         "periodId": "mvywegkvghcehae",
         "code": "FND-26Q4-002",
-        "title": "Giá trị HĐ TVTK Hà Linh (435 tr) vượt giá mở thầu (383,4 tr) và có sự khác biệt người đại diện ký ĐNTT",
-        "area": "investment",
-        "severity": "high",
-        "status": "open",
+        "group": "k2",
+        "riskLevel": "high",
         "projectId": "proj_da008_halinh_tvtk",
-        "detail": "HĐ 2810/2026/HĐ-TVTK/HL-IDC ký giá trị 435.000.000 đ (gồm VAT), cao hơn 51.600.000 đ (+13,5%) so với tổng giá chào thấp nhất tại BB mở thầu 16/09/2026 (383.400.000 đ). Ngoài ra, Công văn ĐNTT 138/2026/CV-IDC ngày 02/11/2026 do Ông Nguyễn Ngọc Hải (TGĐ INDCON, đồng thời là CT HĐQT HNT) ký thay vì Bà Trịnh Thị Bích Thuỷ.",
-        "recommendation": "Bổ sung Tờ trình/Phê duyệt giải trình phần chênh lệch 51.600.000 đ (do bổ sung hạng mục khảo sát địa hình 1/500 vào phạm vi HĐ) và kiểm soát chéo xung đột lợi ích khi giao dịch với INDCON.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
+        "contractId": "",
+        "checklistId": "",
+        "content": "Giá trị HĐ TVTK Hà Linh (435 tr) vượt giá mở thầu (383,4 tr) và có sự khác biệt người đại diện ký ĐNTT",
+        "basis": "Quy chế quản lý chi phí đầu tư, thẩm quyền phê duyệt bổ sung dự toán; Biên bản mở thầu ngày 16/09/2026 và Hợp đồng số 2810/2026/HĐ-TVTK/HL-IDC.",
+        "actual": "HĐ 2810/2026/HĐ-TVTK/HL-IDC ký giá trị 435.000.000 đ (gồm VAT), cao hơn 51.600.000 đ (+13,5%) so với tổng giá chào thấp nhất tại BB mở thầu 16/09/2026 (383.400.000 đ). Ngoài ra, Công văn ĐNTT 138/2026/CV-IDC ngày 02/11/2026 do Ông Nguyễn Ngọc Hải (TGĐ INDCON, đồng thời là CT HĐQT HNT) ký thay vì Bà Trịnh Thị Bích Thuỷ.",
+        "evidence": "HĐ 2810/2026/HĐ-TVTK/HL-IDC ngày 28/10/2026; Biên bản mở thầu ngày 16/09/2026; CV ĐNTT số 138/2026/CV-IDC ngày 02/11/2026.",
+        "cause": "Bổ sung hạng mục khảo sát địa hình 1/500 vào phạm vi HĐ nhưng chưa lập Tờ trình phê duyệt điều chỉnh dự toán/giá trị trúng thầu.",
+        "impact": "Giá trị hợp đồng vượt giá mở thầu 51.600.000 đ (+13,5%) chưa có văn bản phê duyệt điều chỉnh và phát sinh rủi ro xung đột lợi ích bên liên quan.",
+        "risk": "Rủi ro vượt dự toán không qua phê duyệt và rủi ro xung đột lợi ích khi giao dịch với bên liên quan (INDCON).",
+        "amount": 51600000,
+        "deptOpinion": "",
+        "conclusion": "Bổ sung Tờ trình/Phê duyệt giải trình phần chênh lệch 51.600.000 đ (do bổ sung hạng mục khảo sát địa hình 1/500 vào phạm vi HĐ) và kiểm soát chéo xung đột lợi ích khi giao dịch với INDCON.",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "id": "fnd_da009_socson_cocs",
@@ -18426,17 +18432,23 @@
         "id": "fnd_da010_to1_pccc_01",
         "periodId": "mvywegkvghcehae",
         "code": "FND-26Q4-003",
-        "title": "Chênh lệch giữa Đề xuất phê duyệt (530 tr) và Báo giá Hải Minh (500 tr chưa VAT) tại gói PCCC Thanh Oai I",
-        "area": "investment",
-        "severity": "med",
-        "status": "open",
+        "group": "k1",
+        "riskLevel": "med",
         "projectId": "proj_da010_to1_pccc",
-        "detail": "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh (bằng mức báo giá của VIETDREAM), trong khi Báo giá ngày 10/08/2026 của chính Hải Minh chỉ là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%).",
-        "recommendation": "Yêu cầu Phòng Dự án rà soát lại đơn giá và thương thảo chốt theo mức 500.000.000 đ chưa VAT trước khi ký hợp đồng chính thức với Hải Minh.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
+        "contractId": "",
+        "checklistId": "",
+        "content": "Chênh lệch giữa Đề xuất phê duyệt (530 tr) và Báo giá Hải Minh (500 tr chưa VAT) tại gói PCCC Thanh Oai I",
+        "basis": "Quy chế mua sắm và lựa chọn nhà thầu; Báo giá ngày 10/08/2026 của Công ty TNHH Cơ điện Hải Minh và Đề xuất ngày 04/12/2026.",
+        "actual": "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh (bằng mức báo giá của VIETDREAM), trong khi Báo giá ngày 10/08/2026 của chính Hải Minh chỉ là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%).",
+        "evidence": "Đề xuất LGTHNT-06 ngày 04/12/2026; Bảng tổng hợp báo giá 2 đơn vị (Bình Minh, VIETDREAM); Báo giá Hải Minh ngày 10/08/2026; Dự thảo HD_TVTK_PCCC_HNT_v3_HaiMinh_redline.",
+        "cause": "Phòng Dự án lập Đề xuất phê duyệt áp theo mức giá của VIETDREAM (530 tr) thay vì đối chiếu đúng Báo giá gốc của Hải Minh (500 tr chưa VAT).",
+        "impact": "Nguy cơ ký hợp đồng cao hơn 30.000.000 đ (chưa VAT) so với báo giá gốc của nhà thầu được chọn.",
+        "risk": "Rủi ro thất thoát chi phí đầu tư 30.000.000 đ nếu không rà soát lại đơn giá trước khi ký hợp đồng.",
+        "amount": 30000000,
+        "deptOpinion": "",
+        "conclusion": "Yêu cầu Phòng Dự án rà soát lại đơn giá và thương thảo chốt theo mức 500.000.000 đ chưa VAT trước khi ký hợp đồng chính thức với Hải Minh.",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       },
       {
         "id": "fnd_folder1_ck_01",
@@ -18816,17 +18828,23 @@
         "id": "fnd_sunviet_mg_q4_01",
         "periodId": "mvywegkvghcehae",
         "code": "FND-26Q4-004",
-        "title": "Hồ sơ môi giới Sun Việt (Hưng Bình): BBTT bỏ trống ngày ký và BBNT rút ngắn hạn thanh toán",
-        "area": "commission",
-        "severity": "med",
-        "status": "open",
+        "group": "k9",
+        "riskLevel": "med",
+        "projectId": "",
         "contractId": "ct_sunviet_1611_2026",
-        "detail": "Biên bản thỏa thuận dịch vụ môi giới với Công ty TNHH BĐS Hưng Bình bỏ trống ngày/tháng ký; Biên bản nghiệm thu ngày 08/12/2026 quy định thanh toán trong 07 ngày làm việc kể từ ngày ký BBNT & nhận hóa đơn GTGT, rút ngắn so với quy định tại BBTT (15 ngày làm việc kể từ khi HNT nhận tiền thuê kỳ đầu của Sun Việt).",
-        "recommendation": "Hoàn thiện ngày ký trên BBTT và chỉ giải ngân phí môi giới 23.100.000 đ sau khi HNT đã nhận đủ tiền đặt cọc/tiền thuê kỳ đầu từ Sun Việt.",
-        "owner": "k2",
-        "dueDate": "2026-12-31",
+        "checklistId": "",
+        "content": "Hồ sơ môi giới Sun Việt (Hưng Bình): BBTT bỏ trống ngày ký và BBNT rút ngắn hạn thanh toán",
+        "basis": "Quy chế phê duyệt chi phí bán hàng và hoa hồng môi giới; HĐNT số 0108/2026/HĐNT/HNT-HUNGBINH và BBTT dịch vụ môi giới.",
+        "actual": "Biên bản thỏa thuận dịch vụ môi giới với Công ty TNHH BĐS Hưng Bình bỏ trống ngày/tháng ký; Biên bản nghiệm thu ngày 08/12/2026 quy định thanh toán trong 07 ngày làm việc kể từ ngày ký BBNT & nhận hóa đơn GTGT, rút ngắn so với quy định tại BBTT (15 ngày làm việc kể từ khi HNT nhận tiền thuê kỳ đầu của Sun Việt).",
+        "evidence": "HĐ thuê kho 1611/2026/HĐTK/HNT-SUNVIET; BBTT DV môi giới HNT – Hưng Bình; BBNT hoàn thành dịch vụ ngày 08/12/2026.",
+        "cause": "Khâu kiểm tra thể thức chứng từ trước khi trình ký chưa chặt chẽ và chưa đối chiếu điều khoản thanh toán giữa BBNT với BBTT.",
+        "impact": "HNT phải thanh toán phí môi giới 23.100.000 đ trong vòng 07 ngày làm việc, có thể phát sinh chi tiền trước khi thực thu được tiền thuê kho kỳ đầu của Sun Việt.",
+        "risk": "Rủi ro chứng từ pháp lý không hoàn chỉnh (thiếu ngày ký) và rủi ro dòng tiền khi chi trả hoa hồng trước khi thu tiền khách hàng.",
+        "amount": 23100000,
+        "deptOpinion": "",
+        "conclusion": "Hoàn thiện ngày ký trên BBTT và chỉ giải ngân phí môi giới 23.100.000 đ sau khi HNT đã nhận đủ tiền đặt cọc/tiền thuê kỳ đầu từ Sun Việt.",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       }
     ],
     "recs": [
@@ -18877,13 +18895,14 @@
         "periodId": "mvywegkvghcehae",
         "recId": "rec_folder2_mk_01",
         "prevStatus": "todo",
-        "curStatus": "todo",
+        "curStatus": "closed",
         "newEvidence": "",
-        "confirmed": "",
-        "confirmDate": "",
-        "confirmBy": "",
-        "ktksNote": "",
-        "createdAt": "2026-11-03T03:16:55.382Z"
+        "confirmed": "y",
+        "confirmDate": "2026-11-03",
+        "confirmBy": "Nguyễn Thị Thu Hương",
+        "ktksNote": "Đã đồng bộ trạng thái Đã đóng theo REC FND-26Q3-008-K1 (xác nhận ngày 03/11/2026).",
+        "createdAt": "2026-11-03T03:16:55.382Z",
+        "updatedAt": "2026-12-22T14:26:41.000Z"
       }
     ],
     "journal": [
