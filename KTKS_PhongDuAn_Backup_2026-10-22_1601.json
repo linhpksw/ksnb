@@ -3,7 +3,7 @@
                  "app":  "KTKS_PhongDuAn",
                  "appVersion":  "1.5.4",
                  "backupVersion":  1,
-                 "backupDate":  "2026-12-23T01:54:25.606Z",
+                 "backupDate":  "2026-12-23T02:30:55.389Z",
                  "scope":  "all",
                  "periodId":  null,
                  "periodLabel":  null,
@@ -2259,11 +2259,11 @@
                                       "owner":  "k3",
                                       "status":  "doing",
                                       "proposeDate":  "2026-12-04",
-                                      "startDate":  "2026-12-04",
+                                      "startDate":  "2026-12-16",
                                       "endDate":  "",
-                                      "total":  530000000,
+                                      "total":  500000000,
                                       "createdAt":  "2026-12-22T08:55:00.000Z",
-                                      "updatedAt":  "2026-12-22T08:55:00.000Z"
+                                      "updatedAt":  "2026-12-23T02:30:55.389Z"
                                   }
                               ],
                  "investments":  [
@@ -2489,14 +2489,14 @@
                                          "bidMethod":  "So sánh 2 báo giá",
                                          "bidCount":  2,
                                          "bidNote":  "Tổng hợp báo giá: CP Cơ điện Bình Minh (1.565.925.000 đ khái toán) vs VIETDREAM (1.531.756.000 đ, trong đó TVTK+TĐ+NT 530.000.000 đ); Báo giá Hải Minh 10/08/2026: 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%)",
-                                         "contractNo":  "Dự thảo HD_TVTK_PCCC_HNT_v3_HaiMinh_redline",
+                                         "contractNo":  "16.12/2026/HĐ-TVTK",
                                          "vendor":  "Công ty TNHH Cơ điện Hải Minh (MST: 0111587961)",
-                                         "contractVal":  0,
-                                         "signDate":  "",
-                                         "docs":  "1) Đề xuất LGTHNT-06 ngày 04/12/2026; 2) Bảng tổng hợp báo giá 2 đơn vị (Bình Minh, VIETDREAM); 3) Báo giá Hải Minh ngày 10/08/2026; 4) Dự thảo HĐ redline.",
-                                         "note":  "Hợp đồng với Hải Minh đang ở bước dự thảo (redline), chưa ký chính thức. Lưu ý KSNB: Đề xuất ghi 530 tr (khớp VIETDREAM) nhưng báo giá Hải Minh ngày 10/08/2026 là 500 tr trước thuế.",
+                                         "contractVal":  500000000,
+                                         "signDate":  "2026-12-16",
+                                         "docs":  "1) Đề xuất LGTHNT-06 ngày 04/12/2026; 2) Bảng tổng hợp báo giá 2 đơn vị (Bình Minh, VIETDREAM); 3) Báo giá Hải Minh ngày 10/08/2026; 4) Dự thảo HĐ redline; 5) HĐ đã ký số 16.12/2026/HĐ-TVTK ngày 16/12/2026 (kèm Phụ lục A).",
+                                         "note":  "Đã ký HĐ trọn gói số 16.12/2026/HĐ-TVTK ngày 16/12/2026 với Công ty TNHH Cơ điện Hải Minh (GĐ Nguyễn Đức Toản). Giá trị: 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8% tạm tính), gồm: Thẩm duyệt điều chỉnh TK PCCC 170 tr, Nghiệm thu PCCC 300 tr, Lập lại bản vẽ kiến trúc 30 tr. Tiến độ: 90 ngày làm việc. Thanh toán 3 đợt: 30% (150 tr + VAT) / 30% (150 tr + VAT) / 40% (200 tr + VAT). Phạt chậm tiến độ: 0,1%/ngày (tối đa 8%).",
                                          "createdAt":  "2026-12-22T08:55:00.000Z",
-                                         "updatedAt":  "2026-12-22T08:55:00.000Z"
+                                         "updatedAt":  "2026-12-23T02:30:55.389Z"
                                      }
                                  ],
                  "progcosts":  [
@@ -18517,14 +18517,14 @@
                                       "title":  "Chênh lệch giữa Đề xuất phê duyệt (530 tr) và Báo giá Hải Minh (500 tr chưa VAT) tại gói PCCC Thanh Oai I",
                                       "area":  "investment",
                                       "severity":  "med",
-                                      "status":  "open",
+                                      "status":  "closed",
                                       "projectId":  "proj_da010_to1_pccc",
-                                      "detail":  "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh (bằng mức báo giá của VIETDREAM), trong khi Báo giá ngày 10/08/2026 của chính Hải Minh chỉ là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%).",
+                                      "detail":  "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh, trong khi Báo giá ngày 10/08/2026 là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%). [Cập nhật 23/12/2026]: Hợp đồng chính thức số 16.12/2026/HĐ-TVTK ký ngày 16/12/2026 đã chốt đúng mức 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%) theo đúng báo giá Hải Minh.",
                                       "recommendation":  "Yêu cầu Phòng Dự án rà soát lại đơn giá và thương thảo chốt theo mức 500.000.000 đ chưa VAT trước khi ký hợp đồng chính thức với Hải Minh.",
                                       "owner":  "k3",
                                       "dueDate":  "2026-12-31",
                                       "createdAt":  "2026-12-22T08:55:00.000Z",
-                                      "updatedAt":  "2026-12-22T08:55:00.000Z"
+                                      "updatedAt":  "2026-12-23T02:30:55.389Z"
                                   },
                                   {
                                       "id":  "fnd_folder1_ck_01",
@@ -18961,10 +18961,10 @@
                                       "impact":  "Ước tính hụt doanh thu 61.890.000 đ/tháng (~1.485.360.000 đ trong 24 tháng: DGW 741,3 tr, Daesang 280,9 tr, GaiA 210,0 tr, HTC 112,9 tr, C.L 84,1 tr, Bristar 56,2 tr) do tăng giá thấp hơn cam kết hợp đồng gốc.",
                                       "risk":  "Rủi ro giảm biên độ tăng giá vượt thẩm quyền hoặc không nhất quán giữa các khách hàng.",
                                       "amount":  1485360000,
-                                      "deptOpinion":  "",
+                                      "deptOpinion":  "Làm rõ ngày 23/12/2026: Điều khoản hợp đồng gốc quy định mức tăng giá \u0027không quá 10%\u0027 (\u003c=10%, là mức trần chứ không phải mức bắt buộc tăng tối thiểu 10%). Do đó các mức tăng 0%–7,94% nằm trong biên độ hợp đồng, không vi phạm cam kết và không cần Tờ trình phê duyệt ngoại lệ.",
                                       "conclusion":  "Câu hỏi đối chất Phòng Dự án: (1) Cung cấp Tờ trình/Phê duyệt của TGĐ/HĐQT đối với việc giảm biên độ tăng giá của 6 HĐ trên (đặc biệt Daesang tăng 0%); (2) Xác nhận 5 khoản chiết khấu gia hạn QĐ 176 (tổng 272,75 tr) có đề nghị chi trả trong Q4/2026 hay không?",
                                       "createdAt":  "2026-12-22T14:29:55.000Z",
-                                      "updatedAt":  "2026-12-22T14:46:48.000Z"
+                                      "updatedAt":  "2026-12-23T02:30:55.389Z"
                                   },
                                   {
                                       "id":  "fnd_sendo_da002_01",
