@@ -3,7 +3,7 @@
                  "app":  "KTKS_PhongDuAn",
                  "appVersion":  "1.5.4",
                  "backupVersion":  1,
-                 "backupDate":  "2026-12-23T01:49:50.531Z",
+                 "backupDate":  "2026-12-23T01:54:25.606Z",
                  "scope":  "all",
                  "periodId":  null,
                  "periodLabel":  null,
@@ -5181,20 +5181,20 @@
                                        "priorContractRef":  "2506/2024/HĐTK/HNT-HTC và Phụ lục 01"
                                    },
                                    {
-                                       "status":  "cmuf772l3as72p76",
+                                       "status":  "active",
                                        "no":  "2804/2023/HĐTK/HNT-CNV",
                                        "type":  "k1",
                                        "customerId":  "mudvhgxet3emnp3",
                                        "site":  "k1",
                                        "signDate":  "2023-04-28",
                                        "effDate":  "2023-04-28",
-                                       "endDate":  "2026-08-15",
+                                       "endDate":  "2028-11-15",
                                        "signer":  "Bên A: Nguyễn Cẩm Tú; Bên B: Nguyễn Ngọc Hải",
                                        "signerTitle":  "Bên A: Phó Giám đốc; Bên B: Chủ tịch HĐQT",
                                        "authOK":  "y",
                                        "area":  400,
-                                       "unitPrice":  126000,
-                                       "monthly":  50400000,
+                                       "unitPrice":  136000,
+                                       "monthly":  54400000,
                                        "deposit":  50400000,
                                        "payCycle":  "k2",
                                        "payDueDays":  10,
@@ -5215,11 +5215,14 @@
                                        "docPrice":  "y",
                                        "docHandover":  "y",
                                        "docLiquid":  "",
-                                       "docOther":  "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV.",
+                                       "docOther":  "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV. | PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026 gia hạn đến 15/11/2028, tăng giá từ 01/11/2026 lên 136.000 đ/m²/tháng (54.400.000 đ/tháng chưa VAT).",
                                        "id":  "muf779c3slw77bs",
                                        "createdAt":  "2026-09-24T07:16:08.835Z",
-                                       "updatedAt":  "2026-09-25T03:03:06.205Z",
-                                       "model":  "lease"
+                                       "updatedAt":  "2026-12-23T01:54:25.606Z",
+                                       "model":  "lease",
+                                       "isRenewal":  "renewal",
+                                       "priorYears":  3,
+                                       "priorContractRef":  "2804/2023/HĐTK/HNT-CNV ngày 28/04/2023 và PL 1207/2023/PLHĐTK/HNT-CNV ngày 12/07/2023"
                                    },
                                    {
                                        "status":  "active",
@@ -16392,6 +16395,22 @@
                                       "note":  "PLHĐ số 02 ký ngày 16/06/2026 (Kamereo); đã cập nhật từ bản scan PLHĐ ngày 23/12/2026",
                                       "createdAt":  "2026-12-23T01:49:50.531Z",
                                       "updatedAt":  "2026-12-23T01:49:50.531Z"
+                                  },
+                                  {
+                                      "id":  "ren_q4_cnv_pl0506",
+                                      "periodId":  "mvywegkvghcehae",
+                                      "contractId":  "muf779c3slw77bs",
+                                      "curPrice":  126000,
+                                      "actPrice":  136000,
+                                      "upRate":  10,
+                                      "status":  "signed",
+                                      "owner":  "k2",
+                                      "startNego":  "2026-05-01",
+                                      "newSign":  "2026-06-05",
+                                      "reason":  "Gia hạn đến 15/11/2028 và tăng giá từ 126.000 lên 136.000 đ/m² (+7,94%) từ 01/11/2026 theo PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026",
+                                      "note":  "PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026; đã cập nhật từ bản scan PLHĐ ngày 23/12/2026",
+                                      "createdAt":  "2026-12-23T01:54:25.606Z",
+                                      "updatedAt":  "2026-12-23T01:54:25.606Z"
                                   }
                               ],
                  "revenues":  [
@@ -16818,6 +16837,26 @@
                                        "note":  "1) Tờ trình được Người đề nghị Phan Văn Quang, GĐĐH Nguyễn Văn Thứ và Chủ tịch HĐQT Nguyễn Ngọc Hải ký phê duyệt mức chiết khấu trọn gói 10.000.000 đ (tương đương 47,62% tổng doanh thu kho + bãi 21.000.000 đ/tháng, vượt trần 45% của QĐ 178/2024/QĐ-HNT); 2) Trên tờ trình có ghi chú viết tay \u0027(DT bãi chưa có Chính sách riêng)\u0027 phản ánh thực tế Công ty chưa ban hành chính sách đơn giá và tỷ lệ chiết khấu chuẩn cho diện tích thuê Bãi ngoài trời; 3) Tờ trình bỏ trống ngày lập (\u0027Hà Nội, ngày ... tháng 08 năm 2026\u0027), không đánh số hiệu tờ trình và chưa đóng dấu Công ty.",
                                        "createdAt":  "2026-10-20T09:15:00.000Z",
                                        "updatedAt":  "2026-10-20T09:15:00.000Z"
+                                   },
+                                   {
+                                       "id":  "disc_q4_cnv_pl0506",
+                                       "periodId":  "mvywegkvghcehae",
+                                       "contractId":  "muf779c3slw77bs",
+                                       "beneficiary":  "Công ty TNHH Xuất nhập khẩu Cầu Nối Việt",
+                                       "kind":  "k1",
+                                       "type":  "k1",
+                                       "termCase":  "renew_qd176",
+                                       "approver":  "Chủ tịch HĐQT \u0026 GĐĐH",
+                                       "policyCompliance":  "y",
+                                       "amount":  10880000,
+                                       "related":  54400000,
+                                       "oneMonthRentBase":  54400000,
+                                       "isPrior3Years":  "auto",
+                                       "renewMonths":  27,
+                                       "allowedRate":  20,
+                                       "note":  "Mức hưởng chiết khấu gia hạn tối đa 20% (10.880.000 đ) trên doanh thu thuê 1 tháng (54.400.000 đ) theo QĐ 176/2024/QĐ-HNT (thâm niên HĐ từ 28/04/2023 \u003e= 3 năm, gia hạn 27 tháng từ 16/08/2026 đến 15/11/2028). Lưu ý: Tờ trình ngày 16/12/2026 đề xuất gộp chung 8 KH mức 200 tr sau thuế.",
+                                       "createdAt":  "2026-12-23T01:54:25.606Z",
+                                       "updatedAt":  "2026-12-23T01:54:25.606Z"
                                    }
                                ],
                  "commissions":  [
