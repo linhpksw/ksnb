@@ -18954,28 +18954,6 @@
                                       "updatedAt":  "2026-12-22T14:29:55.000Z"
                                   },
                                   {
-                                      "id":  "fnd_q4_price_spread_utils_01",
-                                      "periodId":  "mvywegkvghcehae",
-                                      "code":  "FND-26Q4-011",
-                                      "group":  "k5",
-                                      "riskLevel":  "med",
-                                      "projectId":  "",
-                                      "contractId":  "",
-                                      "checklistId":  "",
-                                      "content":  "Phân hóa đơn giá lưu kho chung 40%–60% tại cùng địa điểm, phí bốc xếp/nâng hạ thiếu đồng nhất và 3 HĐ thuê khoán Q4 bỏ sót phí tiện ích (nước/bảo vệ/vệ sinh)",
-                                      "basis":  "Quyết định số 11/2025/QĐ-HNT ngày 07/05/2025 về bảng giá kho chung và tiêu chí CHK-GIA-01, CHK-GIA-04.",
-                                      "actual":  "1) Cùng Kho chung Thanh Oai (30–37 m³/ngày, hàng thường): Minh Lâm ký 5.330 đ/m³/ngày (4,80 tr/tháng) thấp hơn HHT (7.500 đ) tới 29%; Cùng Kho chung Nguyên Khê (30 m³/ngày): Bình An ký 5.000 đ/m³/ngày (4,50 tr/tháng) thấp hơn Teksea (7.000 đ) 29% và SOTRANS (8.000 đ) 37,5%; 2) Phí bốc xếp m³/lượt dao động mạnh từ 50.000 đ (Bình An) đến 80.000 đ (Teksea, SOTRANS); nâng hạ pallet của C.L là 35.000 đ trong khi nhóm 4 KH Phú An Vinh/Đông Á/Đại Tín Phát/N.T.A là 75.000 đ (vượt trần 50k của QĐ 11); 3) Bỏ sót đơn giá tiện ích ở 3 HĐ thuê khoán diện tích Q4: Soul Việt Nam thiếu phí nước; Sun Việt và Vĩnh Phát thiếu phí bảo vệ/vệ sinh vòng ngoài (Vĩnh Phát thiếu cả phí nước). (Cập nhật 24/12/2026: Kim Khí Hà Nội ĐÃ có PLHĐ số 01 ký ngày 24/09/2026 bổ sung đơn giá điện công tơ riêng 3.700 đ/kWh chưa VAT từ 25/09/2026 và cách tính nước thải = 80% nước sạch thực tế.)",
-                                      "evidence":  "Bảng giá dịch vụ (rentals, services) của 15 HĐ mới Q4/2026 đối chiếu QĐ 11/2025/QĐ-HNT và PLHĐ số 01 KKHN ngày 24/09/2026.",
-                                      "cause":  "Thiếu khung biên độ báo giá thống nhất giữa các chuyên viên kinh doanh và chưa rà soát đủ danh mục dịch vụ phụ trợ bắt buộc trước khi ký hợp đồng.",
-                                      "impact":  "Gây chênh lệch chính sách giá giữa các khách hàng cùng phân khúc và tiềm ẩn thất thu chi phí điện, nước, bảo vệ vòng ngoài.",
-                                      "risk":  "Rủi ro thất thu doanh thu dịch vụ phụ trợ và khiếu nại so sánh giá giữa các khách hàng.",
-                                      "amount":  0,
-                                      "deptOpinion":  "",
-                                      "conclusion":  "Câu hỏi đối chất Phòng Dự án: (1) Tiêu chí áp đơn giá chênh lệch giữa Minh Lâm/Bình An (5.000–5.330 đ) với HHT/Teksea/SOTRANS (7.000–8.000 đ) tại cùng kho? (2) Làm rõ cách thu tiền nước (Soul, Vĩnh Phát) và phí bảo vệ/vệ sinh vòng ngoài (Sun Việt, Vĩnh Phát) — đã gộp vào giá thuê hay bị bỏ sót cần ký phụ lục bổ sung? (Riêng tiền điện của Kim Khí HN đã giải tỏa theo PLHĐ số 01 ngày 24/09/2026.)",
-                                      "createdAt":  "2026-12-22T14:46:48.000Z",
-                                      "updatedAt":  "2026-12-24T02:20:00.000Z"
-                                  },
-                                  {
                                       "id":  "fnd_q4_renewal_rate_01",
                                       "periodId":  "mvywegkvghcehae",
                                       "code":  "FND-26Q4-009",
