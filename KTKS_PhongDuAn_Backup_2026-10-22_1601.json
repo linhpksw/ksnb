@@ -14207,6 +14207,21 @@
                                       "updatedAt":  "2026-12-22T08:55:00.000Z"
                                   },
                                   {
+                                      "id":  "svc_adt_cho_ngoaigio",
+                                      "contractId":  "ct_adt_0611_2026",
+                                      "serviceType":  "cmugq2n17rew7nsb",
+                                      "method":  "k9",
+                                      "unit":  "giờ",
+                                      "unitPrice":  250000,
+                                      "monthlyEstimate":  "",
+                                      "startDate":  "2026-11-07",
+                                      "endDate":  "2026-11-22",
+                                      "provider":  "HNT",
+                                      "note":  "Phí chờ khai thác hàng hóa ngoài giờ hành chính (chưa VAT)",
+                                      "createdAt":  "2026-12-24T02:33:00.000Z",
+                                      "updatedAt":  "2026-12-24T02:33:00.000Z"
+                                  },
+                                  {
                                       "id":  "svc_binhan_bocxep_n",
                                       "contractId":  "ct_binhan_1210_2026",
                                       "serviceType":  "svcType.k6_57e8",
