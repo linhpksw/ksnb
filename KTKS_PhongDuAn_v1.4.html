@@ -587,13 +587,17 @@ function optsFor(f){
   if(f.opts)return f.opts;
   if(f.t==='cat'||f.t==='cats'||(f.t==='computed'&&f.fmt==='cat'))return catItems(f.g).map(i=>[i.key,i.name]);
   if(f.t==='yn')return[['y','Có'],['n','Không'],['na','N/A']];
-  if(f.t==='ref'){const e=ENT[f.ref];return DB.all(e.store).filter(x=>!f.where||f.where(x)).map(x=>[x.id,e.label(x)]).sort((a,b)=>a[1].localeCompare(b[1],'vi'))}
+  if(f.t==='ref'||f.t==='refs'){const e=ENT[f.ref];return DB.all(e.store).filter(x=>!f.where||f.where(x)).map(x=>[x.id,e.label(x)]).sort((a,b)=>a[1].localeCompare(b[1],'vi'))}
   if(f.t==='party')return partyOpts().map(o=>[o[0],(o[2]==='Khách hàng'?'KH ':'HĐ ')+o[1]]);
   return[];
 }
 function fmtVal(f,v){
   if(v==null||v==='')return'';
   const t=fType(f);
+  if(t==='refs'){
+    const e=ENT[f.ref],arr=Array.isArray(v)?v:(v?[v]:[]);
+    return arr.map(id=>{const r=DB.get(e.store,id);return r?e.label(r):''}).filter(Boolean).join(', ');
+  }
   if(t==='cats'||Array.isArray(v)){
     const arr=Array.isArray(v)?v:[v];
     return arr.map(k=>catName(f.g||'site',k)).filter(Boolean).join(', ');
@@ -623,6 +627,15 @@ function cellHtml(ent,f,r){
     return`<select class="inl" data-chg="inl" data-e="${ent.key}" data-id="${r.id}" data-k="${f.k}" aria-label="${esc(f.l)}"><option value=""></option>${optsFor(f).map(([a,b])=>`<option value="${esc(a)}" ${a===cur?'selected':''}>${esc(b)}</option>`).join('')}</select>`;
   }
   if(t==='html')return v==null?'':String(v);
+  if(t==='refs'){
+    const e=ENT[f.ref];
+    const arr=(Array.isArray(v)&&v.length)?v:(r.contractId&&f.k==='contractIds'?[r.contractId]:(v&&!Array.isArray(v)?[v]:[]));
+    if(!arr.length)return f.dash?'<span class="note">—</span>':'';
+    const labels=arr.map(id=>{const x=DB.get(e.store,id);return x?(f.ref==='contracts'?ctrNo(id):e.label(x)):'(đã xóa)'});
+    const fullTip=arr.map(id=>{const x=DB.get(e.store,id);return x?e.label(x):'(đã xóa)'}).join('; ');
+    if(labels.length<=2)return`<span class="trunc" title="${esc(fullTip)}">${esc(labels.join(', '))}</span>`;
+    return`<span style="display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap" title="${esc(fullTip)}"><span>${esc(labels.slice(0,2).join(', '))}</span> <span class="badge blue" style="cursor:help">+${labels.length-2} HĐ</span></span>`;
+  }
   if(t==='cats'||f.k==='sites'||(f.t==='cat'&&r.sites&&r.sites.length>1)){
     const arr=Array.isArray(v)?v:(r.sites&&r.sites.length)?r.sites:(v?[v]:[]);
     if(!arr.length)return f.dash?'<span class="note">—</span>':'';
@@ -778,6 +791,28 @@ function inputHtml(f,val){
      h+=`</div></div>`;
      return h;
    }
+   case'refs':{
+     const selectedArr=Array.isArray(v)?v:(v?[v]:[]);
+     let o=optsFor(f);
+     selectedArr.forEach(id=>{if(id&&!o.some(x=>x[0]===id))o=[...o,[id,String(id)+' (không còn trong danh mục)']]});
+     let h=`<div class="cats-wrap refs-wrap" data-catk="${f.k}" style="display:flex;flex-direction:column;gap:8px;padding:10px 12px;background:var(--bg2,#f8fafc);border:1px solid var(--line2,#e2e8f0);border-radius:8px">`;
+     h+=`<div style="display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-bottom:6px;border-bottom:1px dashed var(--line2,#cbd5e1)">`;
+     h+=`<span style="font-size:12px;color:var(--text3,#64748b)">Đã chọn: <b class="cats-count" style="color:var(--pri,#2563eb)">${selectedArr.length}</b> / ${o.length} mục</span>`;
+     h+=`<div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">`;
+     h+=`<input type="search" class="refs-q" data-inp="refs-q" data-k="${f.k}" placeholder="Tìm số HĐ / tên KH (không cần dấu)…" style="width:230px;padding:3px 8px;font-size:12px;border:1px solid var(--line,#cbd5e1);border-radius:6px">`;
+     h+=`<button type="button" class="btn xs" data-act="cats-all" data-k="${f.k}" style="font-size:11.5px;padding:2px 8px">Chọn tất cả</button>`;
+     h+=`<button type="button" class="btn xs ghost" data-act="cats-none" data-k="${f.k}" style="font-size:11.5px;padding:2px 8px">Bỏ chọn tất cả</button>`;
+     h+=`</div></div>`;
+     h+=`<div class="refs-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px;max-height:240px;overflow-y:auto;padding:2px">`;
+     o.forEach(([a,b])=>{
+       const chk=selectedArr.includes(a);
+       h+=`<label data-q="${esc(norm(b))}" style="display:flex;align-items:center;gap:8px;padding:6px 10px;background:${chk?'var(--pri-bg,#eff6ff)':'var(--card,#fff)'};border:1px solid ${chk?'var(--pri,#2563eb)':'var(--line,#e2e8f0)'};border-radius:6px;cursor:pointer;font-size:12.5px;line-height:1.3;transition:all .15s" class="cats-item ${chk?'on':''}">`;
+       h+=`<input type="checkbox" name="${f.k}" value="${esc(a)}" ${chk?'checked':''} style="width:16px;height:16px;cursor:pointer;flex-shrink:0" data-chg="cats-item">`;
+       h+=`<span style="flex:1">${esc(b)}</span></label>`;
+     });
+     h+=`</div></div>`;
+     return h;
+   }
    case'party':{const o=partyOpts(),grp=g=>o.filter(x=>x[2]===g).map(([a,b])=>`<option value="${esc(a)}" ${a===v?'selected':''}>${esc(b)}</option>`).join('');return`<select ${n}><option value="">— Chọn khách hàng hoặc hợp đồng —</option><optgroup label="Khách hàng">${grp('Khách hàng')}</optgroup><optgroup label="Hợp đồng">${grp('Hợp đồng')}</optgroup></select>`}
     case'auto':return`<input type="text" ${n} value="${esc(v)}" placeholder="Tự động tạo khi lưu" readonly>`;
    case'checkbox':return`<label style="display:flex;align-items:center;gap:8px;font-weight:400;cursor:pointer"><input type="checkbox" ${n} ${v==='y'?'checked':''} style="width:16px;height:16px"><span>${esc(f.checkText||'Có')}</span></label>`;
@@ -788,7 +823,7 @@ function inputHtml(f,val){
 }
 function nowLocalFromIso(s){const d=new Date(s);return isNaN(d)?'':d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())+'T'+pad(d.getHours())+':'+pad(d.getMinutes())}
 function fieldWrap(f,val){
-  const full=f.full||f.t==='textarea'||f.t==='info';
+  const full=f.full||f.t==='textarea'||f.t==='info'||f.t==='refs';
   const showLbl=f.l&&f.t!=='checkbox';
   return`<div class="fld ${full?'full':''}" data-fld="${f.k}">${showLbl?`<label for="f_${f.k}">${esc(f.l)}${f.req?'<span class="rq" title="Bắt buộc">*</span>':''}</label>`:''}${inputHtml(f,val)}${f.help?`<div class="hp">${esc(f.help)}</div>`:''}<div class="em"></div></div>`;
 }
@@ -809,7 +844,7 @@ function readForm(ent,form){
   const v={};
   ent.fields.forEach(f=>{
     if(['computed','info','auto'].includes(f.t)||f.noForm)return;
-    if(f.t==='cats'){
+    if(f.t==='cats'||f.t==='refs'){
       const cbs=form.querySelectorAll(`input[name="${f.k}"]:checked`);
       v[f.k]=Array.from(cbs).map(cb=>cb.value);
       return;
@@ -878,9 +913,8 @@ function openForm(key,id,preset,readOnly){
     if(ent.lockable!==false&&P.status==='done'){toast(`Kỳ ${pLabel(P)} đã hoàn thành – không thể thêm. Hãy mở lại kỳ.`,'warn');return}
   }
   const ro=!!readOnly||(rec&&!canMod(ent,rec)),base=rec?{...rec}:defaultsFor(ent,preset),delBtn=rec&&!ro&&ent.canDelete!==false?`<button type="button" class="btn dng" data-act="form-del" style="margin-right:auto">${ic('trash')} Xóa</button>`:'';
-  if(key==='pricepolicies'){
-    if((!base.sites||!base.sites.length)&&base.site) base.sites=[base.site];
-  }
+  if(key==='pricepolicies'){if((!base.sites||!base.sites.length)&&base.site)base.sites=[base.site]}
+  if(key==='checklist'||key==='findings'){if((!base.contractIds||!base.contractIds.length)&&base.contractId)base.contractIds=[base.contractId]}
   const m=openModal({title:`${ro?'Chi tiết':rec?'Sửa':'Thêm mới'} – ${ent.singular}`,size:ent.size||'',body:formHtml(ent,base),
    footer:ro?`<button class="btn" data-act="modal-close">Đóng</button>`:`${delBtn}<button class="btn" data-act="modal-close">Hủy</button><button class="btn pri" data-act="modal-save">${ic('check')} Lưu</button>`,
    onSave:()=>saveForm(m)});
@@ -951,10 +985,10 @@ Object.assign(ACT,{
   'cats-all':el=>{
     const k=el.dataset.k,wrap=el.closest('.cats-wrap');if(!wrap)return;
     wrap.querySelectorAll(`input[name="${k}"]`).forEach(cb=>{
-      cb.checked=true;
-      const item=cb.closest('.cats-item');if(item){item.classList.add('on');item.style.borderColor='var(--pri,#2563eb)';item.style.background='var(--pri-bg,#eff6ff)'}
+      const item=cb.closest('.cats-item');if(item&&item.style.display==='none')return;cb.checked=true;
+      if(item){item.classList.add('on');item.style.borderColor='var(--pri,#2563eb)';item.style.background='var(--pri-bg,#eff6ff)'}
     });
-    const cnt=wrap.querySelector('.cats-count'),total=wrap.querySelectorAll(`input[name="${k}"]`).length;
+    const cnt=wrap.querySelector('.cats-count'),total=wrap.querySelectorAll(`input[name="${k}"]:checked`).length;
     if(cnt)cnt.textContent=total;
     const fld=wrap.closest('.fld');if(fld&&fld.classList.contains('err')){fld.classList.remove('err');fld.querySelector('.em').textContent=''}
     const m=MODALS[MODALS.length-1];if(m&&m.ctx)refreshForm(m,k);
@@ -969,7 +1003,7 @@ Object.assign(ACT,{
     const m=MODALS[MODALS.length-1];if(m&&m.ctx)refreshForm(m,k);
   }
 });
-CHG['cats-item']=el=>{
+CHG['cats-item']=el=>{const wrap=el.closest('.cats-wrap');if(wrap){const item=el.closest('.cats-item');if(item){item.classList.toggle('on',el.checked);item.style.borderColor=el.checked?'var(--pri,#2563eb)':'var(--line,#e2e8f0)';item.style.background=el.checked?'var(--pri-bg,#eff6ff)':'var(--card,#fff)'}const checkedCount=wrap.querySelectorAll('input[type="checkbox"]:checked').length,cnt=wrap.querySelector('.cats-count');if(cnt)cnt.textContent=checkedCount;if(checkedCount>0){const fld=wrap.closest('.fld');if(fld&&fld.classList.contains('err')){fld.classList.remove('err');fld.querySelector('.em').textContent=''}}const m=MODALS[MODALS.length-1];if(m&&m.ctx)refreshForm(m,el.name)}};INP['refs-q']=el=>{const wrap=el.closest('.refs-wrap');if(!wrap)return;const q=norm(el.value||'');wrap.querySelectorAll('.cats-item').forEach(item=>{item.style.display=(!q||(item.dataset.q||'').includes(q))?'flex':'none'})};/*_old_*/const _unusedCatsItem=el=>{
   const wrap=el.closest('.cats-wrap');if(!wrap)return;
   const item=el.closest('.cats-item');
   if(item){
@@ -2082,30 +2116,30 @@ defEnt({key:'checklist',title:'Checklist kiểm tra',singular:'Tiêu chí kiểm
   return`<div class="tiles"><button class="tile p" data-act="go" data-go="checklist" data-f=""><div class="n">${all.length}</div><div class="l">Tổng tiêu chí</div><div class="h">Đã kiểm tra ${done} (${pc}%)</div></button>`+its.map(i=>`<button class="tile ${toneCls[i.tone]||''}" data-act="go" data-go="checklist" data-f="result=${i.key}"><div class="n">${all.filter(x=>x.result===i.key).length}</div><div class="l">${esc(i.name)}</div></button>`).join('')+`</div>`},
  tabs:['Tiêu chí','Kết quả & bằng chứng'],
  fields:[F('code','Mã','text',{req:1,main:1,short:'Mã'}),F('group','Nhóm','cat',{g:'chkGroup',f:1,req:1}),F('content','Nội dung kiểm tra','textarea',{req:1,rows:2}),areaOf('criteria','Tiêu chí/căn cứ',{rows:2}),
-  F('projectId','Đối tượng: Dự án','ref',{ref:'projects',f:1}),F('contractId','Đối tượng: Hợp đồng','ref',{ref:'contracts',f:1}),
+  F('projectId','Đối tượng: Dự án','ref',{ref:'projects',f:1}),F('contractIds','Đối tượng: Hợp đồng (chọn nhiều)','refs',{ref:'contracts',full:1}),
   F('result','Kết quả','cat',{g:'chkResult',def:'todo',f:1,inl:1,req:1,tab:1}),areaOf('evidence','Bằng chứng',{tab:1,rows:2}),areaOf('comment','Nhận xét',{tab:1,rows:2}),areaOf('risk','Rủi ro',{tab:1,rows:2}),areaOf('rec','Kiến nghị',{tab:1,rows:2}),
-  F('obj','Đối tượng','computed',{noForm:1,calc:r=>[projCode(r.projectId),ctrNo(r.contractId)].filter(Boolean).join(' / ')}),
+  F('obj','Đối tượng','computed',{noForm:1,calc:r=>{const ids=(Array.isArray(r.contractIds)&&r.contractIds.length)?r.contractIds:(r.contractId?[r.contractId]:[]);return[projCode(r.projectId),ids.map(ctrNo).filter(Boolean).join(', ')].filter(Boolean).join(' / ')}}),
   F('fnd','Finding','computed',{fmt:'html',noForm:1,calc:r=>DB.all('findings').filter(x=>x.checklistId===r.id).map(x=>`<span class="code" data-act="edit" data-e="findings" data-id="${x.id}">${esc(x.code)}</span>`).join(', ')})],
  cols:['code','group','content','obj','result','fnd'],sort:{k:'code',dir:'asc'},
  vfilters:[{k:'checked',l:'Tình trạng kiểm tra',get:r=>r.result!=='todo'?'y':'n',opts:()=>[['y','Đã kiểm tra'],['n','Chưa kiểm tra']]}],
- validate:(v,c,b)=>DB.all('checklist').some(x=>x.id!==b.id&&x.periodId===(b.periodId||(c.P&&c.P.id))&&x.code===v.code)?{code:'Mã tiêu chí đã tồn tại trong kỳ'}:{},
+ beforeSave:r=>{const ids=Array.isArray(r.contractIds)?r.contractIds.filter(Boolean):(r.contractId?[r.contractId]:[]);r.contractIds=ids;r.contractId=ids[0]||''},validate:(v,c,b)=>DB.all('checklist').some(x=>x.id!==b.id&&x.periodId===(b.periodId||(c.P&&c.P.id))&&x.code===v.code)?{code:'Mã tiêu chí đã tồn tại trong kỳ'}:{},
  rowActions:[{id:'fnd',label:'Tạo Finding',icon:'flag',text:1,show:r=>['warn','fail'].includes(r.result),
-  run:r=>openForm('findings',null,{checklistId:r.id,group:r.group,projectId:r.projectId||'',contractId:r.contractId||'',basis:r.criteria||'',content:r.comment||r.content,evidence:r.evidence||'',risk:r.risk||'',riskLevel:r.result==='fail'?'high':'med'})}]});
+  run:r=>{const ids=(Array.isArray(r.contractIds)&&r.contractIds.length)?r.contractIds:(r.contractId?[r.contractId]:[]);openForm('findings',null,{checklistId:r.id,group:r.group,projectId:r.projectId||'',contractId:ids[0]||'',contractIds:ids,basis:r.criteria||'',content:r.comment||r.content,evidence:r.evidence||'',risk:r.risk||'',riskLevel:r.result==='fail'?'high':'med'})}}]});
 
 defEnt({key:'findings',title:'Finding – Phát hiện kiểm soát',singular:'Finding',store:'findings',period:true,size:'lg',
  desc:'Mỗi Finding có mã tự động, có thể gắn dự án/hợp đồng và có nhiều kiến nghị khắc phục.',label:r=>r?`${r.code} – ${trunc(r.content,60)}`:'',
  top:(rows,all)=>`<div class="tiles">${catItems('riskLevel').map(i=>`<button class="tile ${toneCls[i.tone]||''}" data-act="go" data-go="findings" data-f="riskLevel=${i.key}"><div class="n">${all.filter(x=>x.riskLevel===i.key).length}</div><div class="l">Rủi ro ${esc(i.name.toLowerCase())}</div></button>`).join('')}<button class="tile p" data-act="go" data-go="findings" data-f="rule=fnd_open"><div class="n">${all.filter(r=>remState(r)[2]!=='done').length}</div><div class="l">Chưa khắc phục xong</div></button></div>`,
  tabs:['Nội dung phát hiện','Nguyên nhân & rủi ro','Ý kiến & kết luận'],
  fields:[F('code','Mã Finding','auto'),F('group','Nhóm kiểm tra','cat',{g:'chkGroup',f:1,req:1}),F('riskLevel','Mức rủi ro','cat',{g:'riskLevel',f:1,req:1,def:'med'}),
-  F('projectId','Dự án liên quan','ref',{ref:'projects',f:1}),F('contractId','Hợp đồng liên quan','ref',{ref:'contracts',f:1}),F('checklistId','Tiêu chí checklist liên quan','ref',{ref:'checklist',soft:1}),
-  F('_i','Thông tin liên quan (tự hiển thị)','info',{html:v=>infoProject(v.projectId)+infoContract(v.contractId)}),
+  F('projectId','Dự án liên quan','ref',{ref:'projects',f:1}),F('checklistId','Tiêu chí checklist liên quan','ref',{ref:'checklist',soft:1}),F('contractIds','Hợp đồng liên quan (chọn nhiều)','refs',{ref:'contracts',full:1}),
+  F('_i','Thông tin liên quan (tự hiển thị)','info',{html:v=>{const ids=(Array.isArray(v.contractIds)&&v.contractIds.length)?v.contractIds:(v.contractId?[v.contractId]:[]);return infoProject(v.projectId)+(ids.length===1?infoContract(ids[0]):ids.length>1?`<div class="ih">Danh sách ${ids.length} hợp đồng liên quan</div>`+ids.map(id=>{const c=ctr(id);return c?irow(c.no,`${ctrCust(c)} (${fmtDate(c.effDate)} → ${c.indefinite==='y'?'Vô thời hạn':fmtDate(c.endDate)})`):''}).join(''):'')}}),
   F('content','Nội dung phát hiện','textarea',{req:1,rows:3}),areaOf('basis','Tiêu chí/căn cứ'),areaOf('actual','Thực trạng'),areaOf('evidence','Bằng chứng'),
   areaOf('cause','Nguyên nhân',{tab:1}),areaOf('impact','Ảnh hưởng',{tab:1}),areaOf('risk','Rủi ro',{tab:1}),F('amount','Giá trị tiền liên quan (VND)','money',{tab:1,min:0}),
   areaOf('deptOpinion','Ý kiến Phòng Dự án',{tab:2,rows:4}),areaOf('conclusion','Kết luận KTKS',{tab:2,rows:4}),
   F('nRec','Số kiến nghị','computed',{fmt:'number',noForm:1,calc:r=>DB.all('recs').filter(x=>x.findingId===r.id).length}),
   F('rem','Tình trạng khắc phục','computed',{fmt:'badge',noForm:1,sv:r=>remState(r)[3],calc:r=>remState(r).slice(0,2)})],
- cols:['code','group','projectId','contractId','content','riskLevel','amount','nRec','rem'],sort:{k:'code',dir:'desc'},
- beforeSave:(r,n)=>{if(n&&!r.code){const p=DB.get('periods',r.periodId);r.code=`FND-${String(p.year).slice(2)}Q${p.quarter}-${String(nextSeq(DB.all('findings').filter(x=>x.periodId===r.periodId),/-(\d+)$/)).padStart(3,'0')}`}},
+ cols:['code','group','projectId','contractIds','content','riskLevel','amount','nRec','rem'],sort:{k:'code',dir:'desc'},
+ beforeSave:(r,n)=>{const ids=Array.isArray(r.contractIds)?r.contractIds.filter(Boolean):(r.contractId?[r.contractId]:[]);r.contractIds=ids;r.contractId=ids[0]||'';if(n&&!r.code){const p=DB.get('periods',r.periodId);r.code=`FND-${String(p.year).slice(2)}Q${p.quarter}-${String(nextSeq(DB.all('findings').filter(x=>x.periodId===r.periodId),/-(\d+)$/)).padStart(3,'0')}`}},
  rowActions:[{id:'addrec',label:'Thêm kiến nghị',icon:'plus',text:1,run:r=>openForm('recs',null,{findingId:r.id,deadline:addDays(todayStr(),30)})}]});
 function remState(f){
   const rs=DB.all('recs').filter(x=>x.findingId===f.id);
