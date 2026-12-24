@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-24T02:44:44.028Z",
+    "backupDate": "2026-12-24T02:57:07.794Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -17,7 +17,7 @@
       "recs": 2,
       "followups": 1
     },
-    "checksum": "ef2d36e7"
+    "checksum": "4c17644d"
   },
   "settings": {},
   "data": {
@@ -4405,19 +4405,19 @@
         "force": "",
         "special": "Khối lượng đăng ký thuê tối thiểu 30 m³/ngày. Đặt cọc 10.000.000 đ ngay sau khi ký HĐ, bù trừ vào lần thanh toán cuối. Thanh toán trong vòng 24 giờ làm việc kể từ khi nhận hóa đơn GTGT. Phí bốc xếp tối thiểu trong giờ hành chính 10.000 đ/đơn.",
         "docContract": "y",
-        "docAppendix": "y",
+        "docAppendix": "",
         "docQuote": "",
         "docNego": "",
         "docPrice": "y",
         "docHandover": "",
         "docLiquid": "",
-        "docOther": "Hợp đồng lưu kho hàng hóa trọn gói tại Kho chung HNT Thanh Oai, thời hạn 01 tháng (06/11/2026 - 05/12/2026), cam kết tối thiểu 30 m³/ngày; đơn giá lưu kho 7.500 đ/m³/ngày; bốc xếp nhập/xuất 65.000 đ/m³/lượt. | PLHĐ số 01 ký ngày 27/11/2026: gia hạn thêm 01 tháng từ 06/12/2026 đến hết 05/01/2027 (giữ nguyên đơn giá và các điều khoản khác).",
+        "docOther": "Hợp đồng lưu kho hàng hóa trọn gói tại Kho chung HNT Thanh Oai, thời hạn 01 tháng (06/11/2026 - 05/12/2026), cam kết tối thiểu 30 m³/ngày; đơn giá lưu kho 7.500 đ/m³/ngày; bốc xếp nhập/xuất 65.000 đ/m³/lượt.",
         "isRenewal": "new",
         "priorYears": 0,
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T02:47:00.000Z",
+        "updatedAt": "2026-12-24T02:44:42.014Z",
         "dangerSurApplied": "",
         "storageMinRev": ""
       },
@@ -4838,7 +4838,7 @@
       },
       {
         "id": "ct_teksea_1011_2026",
-        "status": "active",
+        "status": "ended",
         "no": "1011/2026/HĐTK/HNT-TEKSEA",
         "type": "k2",
         "model": "storage",
@@ -4882,7 +4882,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-24T02:53:12.258Z"
       },
       {
         "id": "ct_thanhdat_2009_2026",
@@ -5188,7 +5188,7 @@
         "site": "k1",
         "signDate": "2023-04-28",
         "effDate": "2023-04-28",
-        "endDate": "2026-08-15",
+        "endDate": "2028-11-15",
         "signer": "Bên A: Nguyễn Cẩm Tú; Bên B: Nguyễn Ngọc Hải",
         "signerTitle": "Bên A: Phó Giám đốc; Bên B: Chủ tịch HĐQT",
         "authOK": "y",
@@ -5215,10 +5215,10 @@
         "docPrice": "y",
         "docHandover": "y",
         "docLiquid": "",
-        "docOther": "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV.",
+        "docOther": "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV. | PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026: gia hạn đến 15/11/2028 và tăng giá từ 126.000 lên 136.000 đ/m² (+7,94%) từ 01/11/2026.",
         "id": "muf779c3slw77bs",
         "createdAt": "2026-09-24T07:16:08.835Z",
-        "updatedAt": "2026-09-25T03:03:06.205Z",
+        "updatedAt": "2026-12-24T02:57:00.000Z",
         "model": "lease"
       },
       {
@@ -5975,7 +5975,7 @@
         "site": "k1",
         "signDate": "2024-11-08",
         "effDate": "2024-11-08",
-        "endDate": "2026-11-15",
+        "endDate": "2028-11-15",
         "signer": "Bên A: Taku Tanaka; Bên B: Nguyễn Ngọc Hải",
         "signerTitle": "Bên A: Giám đốc; Bên B: Chủ tịch HĐQT",
         "authOK": "y",
@@ -6002,10 +6002,10 @@
         "docPrice": "y",
         "docHandover": "y",
         "docLiquid": "",
-        "docOther": "bản vẽ kỹ thuật; hồ sơ QSDĐ/tài sản; HĐ + PL giữa HNT và chủ sở hữu chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; hồ sơ thẩm quyền người ký.",
+        "docOther": "bản vẽ kỹ thuật; hồ sơ QSDĐ/tài sản; HĐ + PL giữa HNT và chủ sở hữu chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; hồ sơ thẩm quyền người ký. | PLHĐ số 02 ký ngày 16/06/2026: gia hạn đến 15/11/2028 và tăng giá từ 120.000 lên 143.000 đ/m² (+19,17%) từ 18/11/2026.",
         "id": "muf85bonrcpy7sr",
         "createdAt": "2026-09-24T07:42:38.183Z",
-        "updatedAt": "2026-09-25T03:18:47.333Z",
+        "updatedAt": "2026-12-24T02:57:00.000Z",
         "model": "lease"
       },
       {
@@ -8079,7 +8079,7 @@
         "model": "storage",
         "cargoType": "normal",
         "isRenewal": "new",
-        "status": "active",
+        "status": "ended",
         "earlyTermination": "none",
         "no": "3009/2026/BUC/HNT-HTC",
         "type": "k1",
@@ -8119,7 +8119,7 @@
         "docOther": "",
         "id": "mw1urqhjma6wytp",
         "createdAt": "2026-11-04T08:26:33.559Z",
-        "updatedAt": "2026-11-04T08:27:46.711Z"
+        "updatedAt": "2026-12-24T02:57:05.755Z"
       }
     ],
     "rentals": [
@@ -9498,10 +9498,10 @@
         "quantity": 30,
         "monthlyEstimate": 6750000,
         "startDate": "2026-11-06",
-        "endDate": "2027-01-05",
-        "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT. Gia hạn đến 05/01/2027 theo PLHĐ số 01 ký ngày 27/11/2026.",
+        "endDate": "2026-12-05",
+        "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T02:47:00.000Z"
+        "updatedAt": "2026-12-24T02:00:10.046Z"
       },
       {
         "id": "rent_kkhn_kho_2026",
@@ -14404,11 +14404,11 @@
         "unitPrice": 65000,
         "monthlyEstimate": "",
         "startDate": "2026-11-06",
-        "endDate": "2027-01-05",
+        "endDate": "2026-12-05",
         "provider": "HNT",
         "note": "Phí bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn giờ hành chính)",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T02:47:00.000Z"
+        "updatedAt": "2026-11-09T07:00:00.000Z"
       },
       {
         "id": "svc_hht_bocxep_x",
@@ -14419,11 +14419,11 @@
         "unitPrice": 65000,
         "monthlyEstimate": "",
         "startDate": "2026-11-06",
-        "endDate": "2027-01-05",
+        "endDate": "2026-12-05",
         "provider": "HNT",
         "note": "Phí bốc xếp hàng hoá chiều xuất (tối thiểu 10.000 đ/đơn giờ hành chính)",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T02:47:00.000Z"
+        "updatedAt": "2026-11-09T07:00:00.000Z"
       },
       {
         "id": "svc_kkhn_nuocsh",
@@ -18875,18 +18875,18 @@
         "projectId": "",
         "contractId": "",
         "checklistId": "",
-        "content": "6 HĐ đã hết hạn nhưng vẫn treo trạng thái hiệu lực chưa gia hạn/thanh lý (Kamereo 174 tr/tháng, TikiNow 62,5 tr/tháng, Thành Đạt 49,4 tr/tháng...)",
+        "content": "4 HĐ đã hết hạn nhưng vẫn treo trạng thái hiệu lực chưa gia hạn/thanh lý (TikiNow 62,5 tr/tháng, Nguyên Khánh, ADT, Teksea)",
         "basis": "Quy trình tái tục và chấm dứt hợp đồng Phòng Dự án (CHK-TT-01, CHK-TT-03, CHK-CN-03).",
-        "actual": "Tính đến 22/12/2026 có 6 hợp đồng đã quá ngày kết thúc (endDate) nhưng vẫn để trạng thái active và chưa có PLHĐ gia hạn hoặc Biên bản thanh lý: (1) Kamereo 0811/2024 (174 tr/tháng, hết hạn 15/11/2026); (2) TikiNow PL05-06 1703/2025 (62,5 tr/tháng, hết hạn 29/08/2026); (3) Thành Đạt 2009/2026 (49,437 tr/tháng, hết hạn 05/12/2026); (4) Nguyên Khánh Logistics 2511/2025 (hết hạn 01/12/2026); (5) ADT 0611/2026 (hết hạn 22/11/2026); (6) Teksea 1011/2026 (hết hạn 15/12/2026). Ngoài ra HĐ Mekong 1211/2025 sắp hết hạn ngày 31/01/2027 (còn <45 ngày) chưa có bản ghi đàm phán tái tục.",
-        "evidence": "Danh mục 90 hợp đồng theo dõi trên hệ thống KTKS tính đến 22/12/2026.",
+        "actual": "Tính đến 24/12/2026 còn 4 hợp đồng đã quá ngày kết thúc (endDate) nhưng vẫn để trạng thái active và chưa có PLHĐ gia hạn hoặc Biên bản thanh lý: (1) TikiNow PL05-06 1703/2025 (62,5 tr/tháng, hết hạn 29/08/2026); (2) Nguyên Khánh Logistics 2511/2025 (hết hạn 01/12/2026); (3) ADT 0611/2026 (hết hạn 22/11/2026); (4) Teksea 1011/2026 (hết hạn 15/12/2026). Ngoài ra HĐ Mekong 1211/2025 sắp hết hạn ngày 31/01/2027 (còn <45 ngày) chưa có bản ghi đàm phán tái tục. (Cập nhật 24/12/2026: Kamereo 0811/2024 ĐÃ gia hạn đến 15/11/2028 theo PLHĐ số 02; Thành Đạt 2009/2026 ĐÃ thanh lý theo BB ngày 05/12/2026.)",
+        "evidence": "Danh mục 90 hợp đồng theo dõi trên hệ thống KTKS tính đến 24/12/2026.",
         "cause": "Chưa theo dõi sát mốc hết hạn 30–60 ngày và chậm hoàn tất thủ tục ký PLHĐ gia hạn hoặc biên bản thanh lý, hoàn trả kho.",
-        "impact": "Khách hàng tiếp tục sử dụng kho không có ràng buộc hợp đồng có hiệu lực (tổng doanh thu nhóm 3 HĐ lớn > 285 tr/tháng), tiềm ẩn rủi ro tranh chấp đơn giá và khó thu hồi công nợ/mặt bằng.",
+        "impact": "Khách hàng tiếp tục sử dụng kho không có ràng buộc hợp đồng có hiệu lực (riêng TikiNow PL05-06 62,5 tr/tháng), tiềm ẩn rủi ro tranh chấp đơn giá và khó thu hồi công nợ/mặt bằng.",
         "risk": "Rủi ro pháp lý khi cho thuê kho quá hạn hợp đồng và rủi ro gián đoạn dòng tiền/trống mặt bằng.",
-        "amount": 285937000,
+        "amount": 62500000,
         "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Tình trạng thực tế sử dụng kho hiện nay của 6 KH đã hết hạn (đặc biệt Kamereo, TikiNow, Thành Đạt, Nguyên Khánh)? Đã ký PLHĐ gia hạn hay Biên bản thanh lý/bàn giao kho chưa? (2) Tiến độ đàm phán tái tục HĐ Mekong (hết hạn 31/01/2027)?",
+        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Tình trạng thực tế sử dụng kho hiện nay của 4 KH đã hết hạn (TikiNow PL05-06, Nguyên Khánh, ADT, Teksea)? Đã ký PLHĐ gia hạn hay Biên bản thanh lý/bàn giao kho chưa? (2) Tiến độ đàm phán tái tục HĐ Mekong (hết hạn 31/01/2027)?",
         "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
+        "updatedAt": "2026-12-24T02:57:00.000Z"
       },
       {
         "id": "fnd_q4_missing_modules_fu_01",
@@ -32015,6 +32015,32 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-24T02:44:42.021Z"
+      },
+      {
+        "id": "my0yvmq7gjeui3c",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-24T02:53:12.271Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 1011/2026/HĐTK/HNT-TEKSEA – CÔNG TY CỔ PHẦN CÔNG NGHỆ TEKSEA | Trạng thái hợp đồng: Đang hiệu lực → Đã thanh lý/kết thúc",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-24T02:53:12.271Z"
+      },
+      {
+        "id": "my0z0mwdywid1bn",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-24T02:57:05.773Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 3009/2026/BUC/HNT-HTC – CÔNG TY CP NỘI THẤT HƯƠNG TOÀN CẦU VIỆT NAM | Trạng thái hợp đồng: Đang hiệu lực → Đã thanh lý/kết thúc",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-24T02:57:05.773Z"
       }
     ],
     "relations": [
