@@ -445,8 +445,8 @@ const JSYNC={
    const v=validateBackup(obj);if(!v.ok){console.warn('JSYNC read invalid:',v.errors);return}
    const map={};
    DATA_STORES.forEach(s=>{const a=obj.data[s];if(!Array.isArray(a)||!a.length)return;
-    const ex=new Set(DB.all(s).map(r=>r.id));const nw=a.filter(r=>!ex.has(r.id));if(nw.length)map[s]=nw});
-   if(Object.keys(map).length)await DB.mergeMany(map);
+    const ex=new Map(DB.all(s).map(r=>[r.id,r]));const nw=a.filter(r=>{const cur=ex.get(r.id);if(!cur)return true;return !!(r.updatedAt&&(!cur.updatedAt||r.updatedAt>cur.updatedAt))});if(nw.length)map[s]=nw});
+   if(Object.keys(map).length){await DB.mergeMany(map);if(typeof renderMain==='function')renderMain()}
    this.lastSync=new Date().toISOString();this.status='ok';this.ui();
   }catch(e){console.error('JSYNC read err:',e);this.status='err';this.ui()}
  },

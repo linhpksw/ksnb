@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-24T08:14:23.420Z",
+    "backupDate": "2026-12-25T08:07:13.242Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -13,11 +13,11 @@
       "contracts": 90,
       "customers": 83,
       "checklist": 72,
-      "findings": 31,
+      "findings": 24,
       "recs": 2,
       "followups": 1
     },
-    "checksum": "f07567f1"
+    "checksum": "8201f9ee"
   },
   "settings": {},
   "data": {
@@ -4218,7 +4218,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.399Z",
+        "updatedAt": "2026-12-25T07:20:24.013Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4316,7 +4316,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.400Z",
+        "updatedAt": "2026-12-25T07:20:24.014Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4366,14 +4366,14 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.401Z",
+        "updatedAt": "2026-12-25T07:20:24.015Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
       },
       {
         "id": "ct_hht_0511_2026",
-        "status": "active",
+        "status": "ended",
         "no": "0511/2026/HĐTK/HNT-HHT",
         "type": "k2",
         "model": "storage",
@@ -4417,7 +4417,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.407Z",
+        "updatedAt": "2026-12-25T08:07:10.582Z",
         "dangerSurApplied": "",
         "storageMinRev": ""
       },
@@ -4514,7 +4514,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.406Z",
+        "updatedAt": "2026-12-25T07:20:24.016Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4612,7 +4612,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.405Z",
+        "updatedAt": "2026-12-25T07:20:24.015Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4662,7 +4662,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.398Z",
+        "updatedAt": "2026-12-25T07:20:24.012Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -5188,7 +5188,7 @@
         "site": "k1",
         "signDate": "2023-04-28",
         "effDate": "2023-04-28",
-        "endDate": "2026-08-15",
+        "endDate": "2028-11-15",
         "signer": "Bên A: Nguyễn Cẩm Tú; Bên B: Nguyễn Ngọc Hải",
         "signerTitle": "Bên A: Phó Giám đốc; Bên B: Chủ tịch HĐQT",
         "authOK": "y",
@@ -5215,10 +5215,10 @@
         "docPrice": "y",
         "docHandover": "y",
         "docLiquid": "",
-        "docOther": "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV.",
+        "docOther": "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV. | PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026: gia hạn đến 15/11/2028 và tăng giá từ 126.000 lên 136.000 đ/m² (+7,94%) từ 01/11/2026.",
         "id": "muf779c3slw77bs",
         "createdAt": "2026-09-24T07:16:08.835Z",
-        "updatedAt": "2026-09-25T03:03:06.205Z",
+        "updatedAt": "2026-12-25T08:12:00.000Z",
         "model": "lease"
       },
       {
@@ -5975,7 +5975,7 @@
         "site": "k1",
         "signDate": "2024-11-08",
         "effDate": "2024-11-08",
-        "endDate": "2026-11-15",
+        "endDate": "2028-11-15",
         "signer": "Bên A: Taku Tanaka; Bên B: Nguyễn Ngọc Hải",
         "signerTitle": "Bên A: Giám đốc; Bên B: Chủ tịch HĐQT",
         "authOK": "y",
@@ -6002,10 +6002,10 @@
         "docPrice": "y",
         "docHandover": "y",
         "docLiquid": "",
-        "docOther": "bản vẽ kỹ thuật; hồ sơ QSDĐ/tài sản; HĐ + PL giữa HNT và chủ sở hữu chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; hồ sơ thẩm quyền người ký.",
+        "docOther": "bản vẽ kỹ thuật; hồ sơ QSDĐ/tài sản; HĐ + PL giữa HNT và chủ sở hữu chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; hồ sơ thẩm quyền người ký. | PLHĐ số 02 ký ngày 16/06/2026: gia hạn đến 15/11/2028 và tăng giá từ 120.000 lên 143.000 đ/m² (+19,17%) từ 18/11/2026.",
         "id": "muf85bonrcpy7sr",
         "createdAt": "2026-09-24T07:42:38.183Z",
-        "updatedAt": "2026-09-25T03:18:47.333Z",
+        "updatedAt": "2026-12-25T08:12:00.000Z",
         "model": "lease"
       },
       {
@@ -7445,7 +7445,7 @@
         "docOther": "Tờ trình ngày 02/07/2026 duyệt chiết khấu bán hàng cho P. Dự án: 18.532.000 đ (30% trên DT kho 61.776.000 đ/tháng). Lưu ý: HĐ kết thúc trước hạn ngày 04/09/2026 nhưng đã chi đủ hoa hồng không phân bổ theo thời gian thực tế. BB THANH LY HD THUE KHO VA CAC DV HNT-MK TT THANH OAI 2_20260924_0001.pdf (2 trang, BB ký 03/09/2026, file scan 24/09/2026; Điều 3 viện dẫn \"Điều 5\" không tồn tại).",
         "id": "muf85bph4q7koc2",
         "createdAt": "2026-09-24T07:42:38.213Z",
-        "updatedAt": "2026-12-24T08:13:51.384Z",
+        "updatedAt": "2026-12-25T07:20:23.982Z",
         "model": "lease",
         "earlyTermination": "client"
       },
@@ -9501,7 +9501,7 @@
         "endDate": "2026-12-05",
         "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.407Z"
+        "updatedAt": "2026-12-25T07:20:24.019Z"
       },
       {
         "id": "rent_kkhn_kho_2026",
@@ -14618,7 +14618,7 @@
         "provider": "HNT",
         "note": "Bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn)",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.410Z"
+        "updatedAt": "2026-12-25T07:20:24.022Z"
       },
       {
         "id": "svc_phuanvinh_nangha_n",
@@ -14633,7 +14633,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều nhập",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.409Z"
+        "updatedAt": "2026-12-25T07:20:24.021Z"
       },
       {
         "id": "svc_phuanvinh_nangha_x",
@@ -14648,7 +14648,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều xuất",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-24T08:13:51.408Z"
+        "updatedAt": "2026-12-25T07:20:24.020Z"
       },
       {
         "id": "svc_soul_bvvs",
@@ -17574,7 +17574,7 @@
         "risk": "Thiếu hồ sơ chứng minh thời điểm bắt đầu tính tiền thuê/diện tích thực tế; rủi ro Trung tâm bàn giao kho khi khách hàng chưa nộp đủ tiền cọc.",
         "rec": "Phòng Dự án phải thu hồi và lưu trữ đầy đủ Biên bản bàn giao từ Trung tâm (Kho) vào bộ hồ sơ hợp đồng trong vòng 03 ngày làm việc kể từ ngày bàn giao.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-24T08:13:51.385Z"
+        "updatedAt": "2026-12-25T07:20:23.983Z"
       },
       {
         "id": "chk_25_chk_cn_02",
@@ -17608,7 +17608,7 @@
         "risk": "Ký thanh lý hoặc giải tỏa cọc khi Kế toán chưa đối trừ hết các khoản nợ phát sinh, dẫn đến khó thu hồi công nợ.",
         "rec": "Chỉ giải tỏa cọc và đóng hồ sơ thanh lý sau khi có Bảng xác nhận hết nợ/cấn trừ cọc cùng chứng từ thu/chi của Phòng Kế toán.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-24T08:13:51.389Z"
+        "updatedAt": "2026-12-25T07:20:23.984Z"
       },
       {
         "id": "chk_27_chk_ck_01",
@@ -17676,7 +17676,7 @@
         "risk": "Khách hàng hưởng chiết khấu dài hạn nhưng bỏ ngang, Công ty không truy thu được khoản tiền ưu đãi.",
         "rec": "Bắt buộc tính toán và khấu trừ khoản tiền chiết khấu truy thu ngay trong biên bản thanh lý.",
         "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-12-24T08:13:51.390Z"
+        "updatedAt": "2026-12-25T07:20:24.004Z"
       },
       {
         "id": "chk_31_chk_hh_01",
@@ -17789,13 +17789,14 @@
         "criteria": "Quy định pháp lý về chấm dứt HĐ; Biên bản thanh lý và bàn giao hoàn trả mặt bằng.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:52:12.977Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkx1v6ab5f",
@@ -17846,7 +17847,7 @@
         "risk": "Theo dõi việc nghiệm thu mặt bằng, bàn giao hàng hóa và thu hồi đủ tiền đặt cọc đúng thời hạn cam kết.",
         "rec": "Kế toán dự án đối chiếu chốt khối lượng lưu kho định kỳ đối với các kho chung; phát hành hóa đơn và thu hồi công nợ đúng thời hạn cam kết.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-24T08:13:51.411Z"
+        "updatedAt": "2026-12-25T07:20:24.023Z"
       },
       {
         "id": "mvywegkx4cv2ayf",
@@ -17857,13 +17858,14 @@
         "criteria": "Dự toán chi phí được duyệt; Bảng đối chiếu chi phí thực tế luỹ kế (Actual Cost).",
         "projectId": "proj_da002_sendo_nen",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-03T03:21:55.165Z"
+        "updatedAt": "2026-12-25T02:49:52.257Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkx4vcp58r",
@@ -17874,13 +17876,14 @@
         "criteria": "Bản đăng ký chỉ tiêu KPI đầu kỳ; Báo cáo đánh giá KPI cuối kỳ của 8 nhân sự.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:51:48.626Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkx6b2z418",
@@ -17914,7 +17917,7 @@
         "risk": "Kiểm soát theo dõi thời điểm kích hoạt đơn giá mới và kỳ thanh toán.",
         "rec": "Lưu trữ hồ sơ scan bản gốc vào kho dữ liệu KSNB; đồng bộ thời hạn thuê mới lên phần mềm.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-24T08:13:51.396Z"
+        "updatedAt": "2026-12-25T07:20:24.010Z"
       },
       {
         "id": "mvywegkx730im05",
@@ -17925,13 +17928,14 @@
         "criteria": "Quy định chấm dứt và thanh lý hợp đồng; Quy trình hoàn trả mặt bằng và cấn trừ tiền cọc.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-03T03:21:55.168Z"
+        "updatedAt": "2026-12-25T02:48:13.120Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkx7x4mn92",
@@ -17960,13 +17964,14 @@
         "criteria": "Quy trình quản lý hợp đồng Phòng Dự án; Tiêu chuẩn hồ sơ lưu trữ KSNB.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:50:37.857Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkx9zed8oo",
@@ -17977,13 +17982,14 @@
         "criteria": "Quy trình phối hợp thu hồi nợ giữa Phòng Dự án và Phòng Kế toán; Điều khoản phạt chậm nộp (0.05%/ngày) và quyền đơn phương tạm dừng dịch vụ trong Hợp đồng.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:48:04.447Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxabtp4ws",
@@ -18034,7 +18040,7 @@
         "risk": "Tránh lập tờ trình chi vượt định mức hoặc không có thỏa thuận môi giới được phê duyệt.",
         "rec": "Yêu cầu Phòng Dự án cung cấp tờ trình và phê duyệt HĐQT trước khi hạch toán chi phí hoa hồng khách hàng mới.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-24T08:13:51.412Z"
+        "updatedAt": "2026-12-25T07:20:24.023Z"
       },
       {
         "id": "mvywegkxaut4wx6",
@@ -18063,13 +18069,14 @@
         "criteria": "Quy định thời gian hưởng hoa hồng (thường chỉ chi trong 1 - 3 tháng đầu của HĐ mới).",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:51:38.865Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxe1bezho",
@@ -18080,13 +18087,14 @@
         "criteria": "Quy định phân loại dịch vụ logistics; Danh mục loại đơn giá chuẩn của Công ty.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:50:45.473Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxebz33au",
@@ -18165,13 +18173,14 @@
         "criteria": "Điều khoản điều chỉnh giá trong hợp đồng gốc; Chính sách tái tục của Công ty.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:52:09.321Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxi1347wu",
@@ -18188,7 +18197,7 @@
         "risk": "Tránh lập tờ trình duyệt chiết khấu gia hạn vượt khung hoặc chi cho khách hàng chưa đủ điều kiện thâm niên 3 năm.",
         "rec": "Khi Phòng Dự án lập tờ trình chiết khấu gia hạn cho GaiA, Bristar, C.L, DGW, Daesang cần kiểm tra đúng trần 20% và phải có phê duyệt của GĐĐH và HĐQT theo đúng QĐ 176.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-24T08:13:51.395Z"
+        "updatedAt": "2026-12-25T07:20:24.010Z"
       },
       {
         "id": "mvywegkxi7kqgjh",
@@ -18199,13 +18208,14 @@
         "criteria": "Kế hoạch công tác quý của Phòng Dự án; Chỉ đạo giao việc của Ban Giám đốc (tasks).",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:51:44.258Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxime54yn",
@@ -18233,13 +18243,14 @@
         "criteria": "Biểu phí dịch vụ logistics đính kèm Chính sách giá; Phụ lục dịch vụ hợp đồng.",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:50:29.137Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxksltped",
@@ -18284,13 +18295,14 @@
         "criteria": "Báo cáo kiểm tra KSNB kỳ trước; Kế hoạch hành động khắc phục của Phòng Dự án (followups).",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:51:54.537Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxpqp9y4d",
@@ -18301,13 +18313,14 @@
         "criteria": "Khoản 3, Khoản 4 Quyết định ngày 07/05/2025 (QĐ 11).",
         "projectId": "",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-02T06:48:54.895Z"
+        "updatedAt": "2026-12-25T02:50:16.769Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxqj22ijb",
@@ -18318,13 +18331,16 @@
         "criteria": "Bảng chính sách giá ban hành còn hiệu lực của từng Trung tâm (Đông Anh, Nguyên Khê, Thanh Oai, v.v.).",
         "projectId": "",
         "contractId": "muf8472n85ix547",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-03T03:21:55.171Z"
+        "updatedAt": "2026-12-25T02:50:07.001Z",
+        "contractIds": [
+          "muf8472n85ix547"
+        ]
       },
       {
         "id": "mvywegkxsy2q4g7",
@@ -18335,13 +18351,14 @@
         "criteria": "Kế hoạch tiến độ đính kèm Quyết định đầu tư; Báo cáo tuần/tháng của Quản lý dự án.",
         "projectId": "proj_da002_sendo_nen",
         "contractId": "",
-        "result": "todo",
+        "result": "pass",
         "evidence": "",
         "comment": "",
         "risk": "",
         "rec": "",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-11-03T03:21:55.172Z"
+        "updatedAt": "2026-12-25T02:48:22.489Z",
+        "contractIds": []
       },
       {
         "id": "mvywegkxv1zvrxp",
@@ -18851,116 +18868,6 @@
         "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
-        "id": "fnd_q4_contracts_docs_dep_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-007",
-        "group": "k4",
-        "riskLevel": "med",
-        "projectId": "",
-        "contractId": "",
-        "checklistId": "",
-        "content": "14/15 HĐ mới Q4 thiếu Biên bản bàn giao kho & hồ sơ thương thảo; 3 HĐ không thu cọc (C.L, ADT, Teksea) và nhiều HĐ thiếu phạt chậm nộp 0,05%/ngày",
-        "basis": "Quy trình quản lý hồ sơ hợp đồng (CHK-HD-02, CHK-HD-04, CHK-CN-01); QĐ 11/2025/QĐ-HNT.",
-        "actual": "1) 14/15 HĐ mới Q4 (trừ Kim Khí Hà Nội) đều thiếu Biên bản bàn giao mặt bằng kho từ Trung tâm Kho (docHandover), Báo giá (docQuote) và BB thương thảo (docNego); 2) 3 HĐ không thu tiền đặt cọc (deposit = 0): C.L (0912/2026, 28 tr/tháng), ADT (0611/2026), Teksea (1011/2026); 3) 10 HĐ lưu kho chung/ngắn hạn không có điều khoản phạt chậm nộp 0,05%/ngày (riêng Bình An bỏ trống hoàn toàn); 4) Nhóm 4 KH cùng chủ sở hữu (Phú An Vinh, Đông Á, Đại Tín Phát, N.T.A) ký cùng ngày 06/10/2026 tách nhỏ 7 tấn/ngày/HĐ (1,575 tr/tháng/HĐ) với đơn giá 7.500 đ/tấn/ngày.",
-        "evidence": "15 bộ Hợp đồng mới Q4 trong thư mục Hợp đồng/ và dữ liệu KTKS Q4/2026.",
-        "cause": "Phòng Dự án chưa thu hồi định kỳ Biên bản bàn giao từ các Trung tâm Kho (trong 03 ngày làm việc) và áp dụng miễn cọc/rút gọn điều khoản phạt chưa có tờ trình ngoại lệ.",
-        "impact": "Thiếu căn cứ pháp lý xác định ngày bắt đầu tính tiền thuê/diện tích bàn giao thực tế; tăng rủi ro mất khả năng thu hồi nợ với các HĐ không đặt cọc (đặc biệt C.L 28 tr/tháng).",
-        "risk": "Rủi ro thất thoát doanh thu, tranh chấp ngày tính cước và rủi ro tín dụng khách hàng.",
-        "amount": 41293000,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Yêu cầu nộp bổ sung toàn bộ Biên bản bàn giao kho của 14 HĐ mới Q4; (2) Giải trình lý do miễn đặt cọc đối với HĐ mới C.L (28 tr/tháng), ADT, Teksea — có văn bản phê duyệt không? (3) Mục đích tách 4 HĐ cho nhóm cùng chủ sở hữu Phú An Vinh/Đông Á/Đại Tín Phát/N.T.A và cơ chế kiểm soát công nợ chéo?",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
-      },
-      {
-        "id": "fnd_q4_expired_contracts_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-008",
-        "group": "k6",
-        "riskLevel": "high",
-        "projectId": "",
-        "contractId": "",
-        "checklistId": "",
-        "content": "6 HĐ đã hết hạn nhưng vẫn treo trạng thái hiệu lực chưa gia hạn/thanh lý (Kamereo 174 tr/tháng, TikiNow 62,5 tr/tháng, Thành Đạt 49,4 tr/tháng...)",
-        "basis": "Quy trình tái tục và chấm dứt hợp đồng Phòng Dự án (CHK-TT-01, CHK-TT-03, CHK-CN-03).",
-        "actual": "Tính đến 22/12/2026 có 6 hợp đồng đã quá ngày kết thúc (endDate) nhưng vẫn để trạng thái active và chưa có PLHĐ gia hạn hoặc Biên bản thanh lý: (1) Kamereo 0811/2024 (174 tr/tháng, hết hạn 15/11/2026); (2) TikiNow PL05-06 1703/2025 (62,5 tr/tháng, hết hạn 29/08/2026); (3) Thành Đạt 2009/2026 (49,437 tr/tháng, hết hạn 05/12/2026); (4) Nguyên Khánh Logistics 2511/2025 (hết hạn 01/12/2026); (5) ADT 0611/2026 (hết hạn 22/11/2026); (6) Teksea 1011/2026 (hết hạn 15/12/2026). Ngoài ra HĐ Mekong 1211/2025 sắp hết hạn ngày 31/01/2027 (còn <45 ngày) chưa có bản ghi đàm phán tái tục.",
-        "evidence": "Danh mục 90 hợp đồng theo dõi trên hệ thống KTKS tính đến 22/12/2026.",
-        "cause": "Chưa theo dõi sát mốc hết hạn 30–60 ngày và chậm hoàn tất thủ tục ký PLHĐ gia hạn hoặc biên bản thanh lý, hoàn trả kho.",
-        "impact": "Khách hàng tiếp tục sử dụng kho không có ràng buộc hợp đồng có hiệu lực (tổng doanh thu nhóm 3 HĐ lớn > 285 tr/tháng), tiềm ẩn rủi ro tranh chấp đơn giá và khó thu hồi công nợ/mặt bằng.",
-        "risk": "Rủi ro pháp lý khi cho thuê kho quá hạn hợp đồng và rủi ro gián đoạn dòng tiền/trống mặt bằng.",
-        "amount": 285937000,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Tình trạng thực tế sử dụng kho hiện nay của 6 KH đã hết hạn (đặc biệt Kamereo, TikiNow, Thành Đạt, Nguyên Khánh)? Đã ký PLHĐ gia hạn hay Biên bản thanh lý/bàn giao kho chưa? (2) Tiến độ đàm phán tái tục HĐ Mekong (hết hạn 31/01/2027)?",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
-      },
-      {
-        "id": "fnd_q4_missing_modules_fu_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-010",
-        "group": "k10",
-        "riskLevel": "med",
-        "projectId": "",
-        "contractId": "",
-        "checklistId": "",
-        "content": "Thiếu hồ sơ kiểm tra 3 phân hệ Q4 (Công nợ quá hạn, JD/Giao việc, KPI 5 nhân sự) và tồn đọng 18/19 Finding Q3 chưa lập Kiến nghị (REC) theo dõi khắc phục",
-        "basis": "Danh mục 12 đầu mục yêu cầu hồ sơ KSNB (Mục 9, 11, 12) và Bộ tiêu chí CHK-CN-02, CHK-KPI-01, CHK-KPI-02, CHK-KPI-03.",
-        "actual": "1) Tính đến 22/12/2026 (quá hạn kết thúc kỳ Q4 ngày 20/12/2026), 3 phân hệ Doanh thu/Công nợ (revenues), Nhiệm vụ trọng tâm (tasks) và KPI 5 nhân sự (kpis) đều có 0 bản ghi do chưa nhận được hồ sơ từ Phòng Dự án; 2) Kỳ Q3 có 19 Findings (gồm các lỗi rủi ro Cao như giữ cọc 849,47 tr của AHP/MK/Sendo chưa bảng tính bù trừ, thanh lý Sendo, thanh lý Swallow nợ 34,12 tr) nhưng mới lập 1 REC (MK Việt Nam), còn 18/19 Finding Q3 chưa lập REC và chưa có báo cáo khắc phục tại Q4.",
-        "evidence": "Bảng yêu cầu hồ sơ (docreqs) Q4, danh sách Findings Q3 (19 mục) và Recs/Follow-ups trên hệ thống KTKS.",
-        "cause": "Phòng Dự án chưa cung cấp đầy đủ hồ sơ quản trị nội bộ/công nợ đúng hạn và chưa thiết lập kế hoạch hành động đóng toàn bộ kiến nghị kỳ Q3.",
-        "impact": "Không thể đánh giá đầy đủ hiệu quả phối hợp thu hồi nợ, mức độ hoàn thành KPI nhân sự và có nguy cơ các sai sót Q3 lặp lại sang Q4.",
-        "risk": "Rủi ro công nợ kéo dài, đánh giá KPI thiếu cơ sở đối chiếu và giảm hiệu lực kiểm soát nội bộ.",
-        "amount": 849468000,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Thời hạn cung cấp Báo cáo phối hợp đôn đốc công nợ quá hạn (cùng Kế toán), Bảng phân công JD/giao việc và Bảng chấm điểm KPI Q4 của 5 nhân sự? (2) Báo cáo kết quả khắc phục các tồn tại trọng yếu kỳ Q3 (bảng tính bù trừ cọc 849,47 tr AHP/MK/Sendo, xác nhận thu nợ 34,12 tr Swallow, hồ sơ nghiệm thu Ban Mai/Sendo)?",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
-      },
-      {
-        "id": "fnd_q4_price_spread_utils_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-011",
-        "group": "k5",
-        "riskLevel": "med",
-        "projectId": "",
-        "contractId": "",
-        "checklistId": "",
-        "content": "Phân hóa đơn giá lưu kho chung 40%–60% tại cùng địa điểm, phí bốc xếp/nâng hạ thiếu đồng nhất và 4 HĐ thuê khoán Q4 bỏ sót phí tiện ích (điện/nước/bảo vệ)",
-        "basis": "Quyết định số 11/2025/QĐ-HNT ngày 07/05/2025 về bảng giá kho chung và tiêu chí CHK-GIA-01, CHK-GIA-04.",
-        "actual": "1) Cùng Kho chung Thanh Oai (30–37 m³/ngày, hàng thường): Minh Lâm ký 5.330 đ/m³/ngày (4,80 tr/tháng) thấp hơn HHT (7.500 đ) tới 29%; Cùng Kho chung Nguyên Khê (30 m³/ngày): Bình An ký 5.000 đ/m³/ngày (4,50 tr/tháng) thấp hơn Teksea (7.000 đ) 29% và SOTRANS (8.000 đ) 37,5%; 2) Phí bốc xếp m³/lượt dao động mạnh từ 50.000 đ (Bình An) đến 80.000 đ (Teksea, SOTRANS); nâng hạ pallet của C.L là 35.000 đ trong khi nhóm 4 KH Phú An Vinh/Đông Á/Đại Tín Phát/N.T.A là 75.000 đ (vượt trần 50k của QĐ 11); 3) Bỏ sót đơn giá tiện ích ở 4 HĐ thuê khoán diện tích Q4: Kim Khí Hà Nội thiếu dòng đơn giá điện; Soul Việt Nam thiếu phí nước; Sun Việt và Vĩnh Phát thiếu phí bảo vệ/vệ sinh vòng ngoài (Vĩnh Phát thiếu cả phí nước).",
-        "evidence": "Bảng giá dịch vụ (rentals, services) của 15 HĐ mới Q4/2026 đối chiếu QĐ 11/2025/QĐ-HNT.",
-        "cause": "Thiếu khung biên độ báo giá thống nhất giữa các chuyên viên kinh doanh và chưa rà soát đủ danh mục dịch vụ phụ trợ bắt buộc trước khi ký hợp đồng.",
-        "impact": "Gây chênh lệch chính sách giá giữa các khách hàng cùng phân khúc và tiềm ẩn thất thu chi phí điện, nước, bảo vệ vòng ngoài.",
-        "risk": "Rủi ro thất thu doanh thu dịch vụ phụ trợ và khiếu nại so sánh giá giữa các khách hàng.",
-        "amount": 0,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Tiêu chí áp đơn giá chênh lệch giữa Minh Lâm/Bình An (5.000–5.330 đ) với HHT/Teksea/SOTRANS (7.000–8.000 đ) tại cùng kho? (2) Làm rõ cách thu tiền điện (Kim Khí HN), tiền nước (Soul, Vĩnh Phát) và phí bảo vệ/vệ sinh vòng ngoài (Sun Việt, Vĩnh Phát) — đã gộp vào giá thuê hay bị bỏ sót cần ký phụ lục bổ sung?",
-        "createdAt": "2026-12-22T14:46:48.000Z",
-        "updatedAt": "2026-12-22T15:23:06.000Z"
-      },
-      {
-        "id": "fnd_q4_renewal_rate_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-009",
-        "group": "k6",
-        "riskLevel": "med",
-        "projectId": "",
-        "contractId": "",
-        "checklistId": "",
-        "content": "6/10 PLHĐ gia hạn ghi nhận tại Q4 có mức tăng giá thấp hơn chuẩn 10% (riêng Daesang 0%) nhưng chưa có Tờ trình phê duyệt ngoại lệ",
-        "basis": "Điều khoản tăng giá định kỳ hợp đồng gốc (>=10%/24 tháng) và Chính sách tái tục (CHK-TT-02, CHK-GIA-01).",
-        "actual": "Trong 10 bản ghi tái tục Q4 có 6 HĐ tăng giá thấp hơn tỷ lệ 10% theo HĐ gốc: DGW (116k→123,9k, +6,8%), C.L (116k→123,9k, +6,8%), GaiA (130k→136k, +4,6%), Bristar (126k→136k, +7,9%), HTC (142k→145k, +2,1%) và Daesang (135k→135k, 0%). Tuy nhiên phân hệ kiểm tra giá (prices) Q4 chưa ghi nhận bất kỳ Tờ trình phê duyệt ngoại lệ giữ/giảm biên độ tăng giá nào của TGĐ/HĐQT. Đồng thời 5 bản ghi chiết khấu gia hạn QĐ 176 (tổng 272,75 tr) đang ghi nhận dự kiến nhưng chưa có tờ trình chi thực tế.",
-        "evidence": "Bảng theo dõi Tái tục (renewals) và Chiết khấu (discounts) kỳ Q4/2026.",
-        "cause": "Phòng Dự án đàm phán giữ/giảm tỷ lệ tăng giá theo yêu cầu khách hàng nhưng chưa lưu trữ đầy đủ Tờ trình phê duyệt ngoại lệ của cấp thẩm quyền.",
-        "impact": "Ước tính hụt doanh thu 61.890.000 đ/tháng (~1.485.360.000 đ trong 24 tháng: DGW 741,3 tr, Daesang 280,9 tr, GaiA 210,0 tr, HTC 112,9 tr, C.L 84,1 tr, Bristar 56,2 tr) do tăng giá thấp hơn cam kết hợp đồng gốc.",
-        "risk": "Rủi ro giảm biên độ tăng giá vượt thẩm quyền hoặc không nhất quán giữa các khách hàng.",
-        "amount": 1485360000,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Cung cấp Tờ trình/Phê duyệt của TGĐ/HĐQT đối với việc giảm biên độ tăng giá của 6 HĐ trên (đặc biệt Daesang tăng 0%); (2) Xác nhận 5 khoản chiết khấu gia hạn QĐ 176 (tổng 272,75 tr) có đề nghị chi trả trong Q4/2026 hay không?",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:46:48.000Z"
-      },
-      {
         "id": "fnd_sendo_da002_01",
         "periodId": "mufq31zn245cq0d",
         "code": "FND-26Q3-001",
@@ -19005,28 +18912,6 @@
         "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
-        "id": "fnd_sotrans_q4_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-006",
-        "group": "k4",
-        "riskLevel": "high",
-        "projectId": "",
-        "contractId": "mw1l08mz6vghrx3",
-        "checklistId": "",
-        "content": "HĐ 0510/2026/HĐTK/HNT-SOTRANS mâu thuẫn thời hạn (\"03 tháng\" vs \"04/01/2028\"), thiếu thẩm quyền ký, không thu cọc và thiếu 6/6 hồ sơ kèm theo",
-        "basis": "Quy trình quản lý hợp đồng Phòng Dự án (CHK-HD-01, CHK-HD-02, CHK-HD-04); Mẫu hợp đồng chuẩn HNT.",
-        "actual": "Bản scan HĐ 0510/2026/HĐTK/HNT-SOTRANS ghi \"thời hạn 03 tháng kể từ ngày 05/10/2026 đến hết ngày 04/01/2028\" (mâu thuẫn giữa 03 tháng và 15 tháng). Đồng thời hồ sơ hợp đồng trên hệ thống bỏ trống người ký/thẩm quyền (authOK), bỏ trống tiền đặt cọc, bỏ trống điều khoản phạt chậm nộp, bỏ trống sản lượng/doanh thu dự kiến và thiếu toàn bộ 6/6 đầu mục hồ sơ kèm theo.",
-        "evidence": "File scan HĐ LU KHO HANG HOA HNT-SOTRANS KHO CHUNG TTNK1_20261103_0001.pdf.",
-        "cause": "Lỗi rà soát soạn thảo hợp đồng trước khi trình ký và chưa hoàn thiện lưu trữ hồ sơ kèm theo.",
-        "impact": "Tiềm ẩn tranh chấp pháp lý về thời hạn hiệu lực hợp đồng (04/01/2027 hay 04/01/2028) và thiếu công cụ bảo đảm thanh toán khi không có đặt cọc.",
-        "risk": "Rủi ro tranh chấp hợp đồng và rủi ro công nợ khó đòi.",
-        "amount": 0,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Thời hạn thực tế thống nhất với SOTRANS là 03 tháng (đến 04/01/2027) hay 15 tháng (đến 04/01/2028)? Đã ký Phụ lục đính chính chưa? (2) Yêu cầu bổ sung thông tin người ký/GUQ, điều khoản đặt cọc và đầy đủ bộ hồ sơ kèm theo.",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
-      },
-      {
         "id": "fnd_sunviet_mg_q4_01",
         "periodId": "mvywegkvghcehae",
         "code": "FND-26Q4-004",
@@ -19041,28 +18926,6 @@
         "dueDate": "2026-12-31",
         "createdAt": "2026-12-22T08:55:00.000Z",
         "updatedAt": "2026-12-22T08:55:00.000Z"
-      },
-      {
-        "riskLevel": "med",
-        "checklistId": "mvywegkxvinord6",
-        "group": "k8",
-        "projectId": "",
-        "contractId": "ct_adt_0611_2026",
-        "basis": "Khoản 5, Khoản 6 Quyết định ngày 07/05/2025 (QĐ 11).",
-        "content": "Kiểm tra điều kiện hưởng chiết khấu dịch vụ lưu kho chung theo QĐ 11 (Doanh thu >= 5 triệu và tháng đầu >= 20 ngày).",
-        "evidence": "KH đủ điều kiện hưởng chiết khấu nhưng BP từ chối hưởng (cũng không có xác nhận)",
-        "risk": "",
-        "actual": "",
-        "cause": "",
-        "impact": "",
-        "amount": "",
-        "deptOpinion": "",
-        "conclusion": "",
-        "id": "my1160q10fg96z0",
-        "createdAt": "2026-12-24T03:57:16.201Z",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-012",
-        "updatedAt": "2026-12-24T03:57:16.201Z"
       }
     ],
     "recs": [
@@ -32264,6 +32127,305 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-24T08:14:21.401Z"
+      },
+      {
+        "id": "my2e4vw2rymo6d5",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:48:04.466Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CN-02 – Kiểm tra trách nhiệm của chuyên viên Phòng Dự án trong việc… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:48:04.466Z"
+      },
+      {
+        "id": "my2e52kkcxpcwg8",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:48:13.124Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CN-03 – Kiểm tra việc lập hồ sơ thanh lý hợp đồng: Đảm bảo có đầy đ… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:48:13.124Z"
+      },
+      {
+        "id": "my2e59stn0bv9bn",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:48:22.493Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-01 – Kiểm tra tiến độ tổng thể dự án (Master Schedule WBS) và đá… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:48:22.493Z"
+      },
+      {
+        "id": "my2e772e7yjvute",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:49:52.262Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-02 – Kiểm soát chi phí thực tế phát sinh so với dự toán ngân sác… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:49:52.262Z"
+      },
+      {
+        "id": "my2e7ig091s8f41",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:50:07.008Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-01 – Kiểm tra đơn giá thuê kho/lưu kho so với Bảng giá chuẩn ban… | Đối tượng: Hợp đồng (chọn nhiều): ∅ → 2207/2026/HĐTK/HNT-VIETSTAR – CÔNG TY CỔ PHẦN DỊCH VỤ GIAO NHẬN VIETSTAR LOGISTICS; Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:50:07.008Z"
+      },
+      {
+        "id": "my2e7pzb21jvfoc",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:50:16.775Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-03 – Kiểm tra việc phân loại và tính phụ thu đối với hàng nặng v… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:50:16.775Z"
+      },
+      {
+        "id": "my2e7ziumy6kogo",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:50:29.142Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-04 – Kiểm tra tính đầy đủ của đơn giá các dịch vụ phát sinh bắt … | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:50:29.142Z"
+      },
+      {
+        "id": "my2e8692oxmdodo",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:50:37.862Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HD-02 – Kiểm tra tính đầy đủ của 7 thành phần tài liệu hồ sơ bắt bu… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:50:37.862Z"
+      },
+      {
+        "id": "my2e8c4mfg4v694",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:50:45.478Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HD-03 – Kiểm tra sự phù hợp giữa mô hình hợp đồng (lease vs storage… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:50:45.478Z"
+      },
+      {
+        "id": "my2e9hbqo18dpay",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:51:38.870Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HH-03 – Kiểm tra số kỳ được chi trả hoa hồng: Đảm bảo không chi vượ… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:51:38.870Z"
+      },
+      {
+        "id": "my2e9lhjio6a926",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:51:44.263Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-KPI-01 – Kiểm tra tiến độ và chất lượng hoàn thành các nhiệm vụ trọn… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:51:44.263Z"
+      },
+      {
+        "id": "my2e9ouw0chvc5e",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:51:48.632Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-KPI-02 – Kiểm tra tính trung thực và cơ sở dữ liệu tính điểm KPI the… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:51:48.632Z"
+      },
+      {
+        "id": "my2e9tf3y5o4d7b",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:51:54.543Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-KPI-03 – Kiểm tra kết quả thực hiện và tình trạng đóng các kiến nghị… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:51:54.543Z"
+      },
+      {
+        "id": "my2ea4trlvy67si",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:52:09.327Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-TT-02 – Kiểm tra việc áp dụng biên độ tăng giá định kỳ khi ký phụ l… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:52:09.327Z"
+      },
+      {
+        "id": "my2ea7n9rc0bz23",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T02:52:12.981Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-TT-03 – Rà soát và xử lý dứt điểm các hợp đồng đã hết hạn nhưng chư… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T02:52:12.981Z"
+      },
+      {
+        "id": "my2phc2oot7jm2i",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:05:41.088Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-011 – Phân hóa đơn giá lưu kho chung 40%–60% tại cùng địa điểm, p…",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:05:41.088Z"
+      },
+      {
+        "id": "my2pheqti2pfy2d",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:05:44.549Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-010 – Thiếu hồ sơ kiểm tra 3 phân hệ Q4 (Công nợ quá hạn, JD/Giao…",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:05:44.549Z"
+      },
+      {
+        "id": "my2phinp7dephm0",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:05:49.621Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-009 – 6/10 PLHĐ gia hạn ghi nhận tại Q4 có mức tăng giá thấp hơn …",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:05:49.621Z"
+      },
+      {
+        "id": "my2phn0k8y7pv0n",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:05:55.268Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-008 – 6 HĐ đã hết hạn nhưng vẫn treo trạng thái hiệu lực chưa gia…",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:05:55.268Z"
+      },
+      {
+        "id": "my2phv845j9skdx",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:06:05.908Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-007 – 14/15 HĐ mới Q4 thiếu Biên bản bàn giao kho & hồ sơ thương …",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:06:05.908Z"
+      },
+      {
+        "id": "my2phzhw54gkhpe",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:06:11.444Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-012 – Kiểm tra điều kiện hưởng chiết khấu dịch vụ lưu kho chung t…",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:06:11.444Z"
+      },
+      {
+        "id": "my2pi13htpa4kat",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:06:13.517Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-006 – HĐ 0510/2026/HĐTK/HNT-SOTRANS mâu thuẫn thời hạn (\"03 tháng…",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:06:13.517Z"
+      },
+      {
+        "id": "my2pj9509uwo19j",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:07:10.596Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 0511/2026/HĐTK/HNT-HHT – CÔNG TY CP XUẤT NHẬP KHẨU THIẾT BỊ CÔNG NGHỆ HHT | Trạng thái hợp đồng: Đang hiệu lực → Đã thanh lý/kết thúc",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:07:10.596Z"
       }
     ],
     "relations": [
