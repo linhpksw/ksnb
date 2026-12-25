@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-25T08:07:13.242Z",
+    "backupDate": "2026-12-25T08:12:56.997Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -13,11 +13,11 @@
       "contracts": 90,
       "customers": 83,
       "checklist": 72,
-      "findings": 24,
-      "recs": 2,
+      "findings": 19,
+      "recs": 1,
       "followups": 1
     },
-    "checksum": "8201f9ee"
+    "checksum": "30a2d4fb"
   },
   "settings": {},
   "data": {
@@ -4218,7 +4218,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.013Z",
+        "updatedAt": "2026-12-25T08:12:13.276Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4316,7 +4316,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.014Z",
+        "updatedAt": "2026-12-25T08:12:13.276Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4366,14 +4366,14 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.015Z",
+        "updatedAt": "2026-12-25T08:12:13.277Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
       },
       {
         "id": "ct_hht_0511_2026",
-        "status": "ended",
+        "status": "active",
         "no": "0511/2026/HĐTK/HNT-HHT",
         "type": "k2",
         "model": "storage",
@@ -4417,7 +4417,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-25T08:07:10.582Z",
+        "updatedAt": "2026-12-25T08:12:13.281Z",
         "dangerSurApplied": "",
         "storageMinRev": ""
       },
@@ -4514,7 +4514,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.016Z",
+        "updatedAt": "2026-12-25T08:12:13.280Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4612,7 +4612,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.015Z",
+        "updatedAt": "2026-12-25T08:12:13.279Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4662,7 +4662,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.012Z",
+        "updatedAt": "2026-12-25T08:12:13.274Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -7445,7 +7445,7 @@
         "docOther": "Tờ trình ngày 02/07/2026 duyệt chiết khấu bán hàng cho P. Dự án: 18.532.000 đ (30% trên DT kho 61.776.000 đ/tháng). Lưu ý: HĐ kết thúc trước hạn ngày 04/09/2026 nhưng đã chi đủ hoa hồng không phân bổ theo thời gian thực tế. BB THANH LY HD THUE KHO VA CAC DV HNT-MK TT THANH OAI 2_20260924_0001.pdf (2 trang, BB ký 03/09/2026, file scan 24/09/2026; Điều 3 viện dẫn \"Điều 5\" không tồn tại).",
         "id": "muf85bph4q7koc2",
         "createdAt": "2026-09-24T07:42:38.213Z",
-        "updatedAt": "2026-12-25T07:20:23.982Z",
+        "updatedAt": "2026-12-25T08:12:13.254Z",
         "model": "lease",
         "earlyTermination": "client"
       },
@@ -9501,7 +9501,7 @@
         "endDate": "2026-12-05",
         "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.019Z"
+        "updatedAt": "2026-12-25T08:12:13.282Z"
       },
       {
         "id": "rent_kkhn_kho_2026",
@@ -14618,7 +14618,7 @@
         "provider": "HNT",
         "note": "Bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn)",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.022Z"
+        "updatedAt": "2026-12-25T08:12:13.285Z"
       },
       {
         "id": "svc_phuanvinh_nangha_n",
@@ -14633,7 +14633,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều nhập",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.021Z"
+        "updatedAt": "2026-12-25T08:12:13.284Z"
       },
       {
         "id": "svc_phuanvinh_nangha_x",
@@ -14648,7 +14648,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều xuất",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-25T07:20:24.020Z"
+        "updatedAt": "2026-12-25T08:12:13.283Z"
       },
       {
         "id": "svc_soul_bvvs",
@@ -17574,7 +17574,7 @@
         "risk": "Thiếu hồ sơ chứng minh thời điểm bắt đầu tính tiền thuê/diện tích thực tế; rủi ro Trung tâm bàn giao kho khi khách hàng chưa nộp đủ tiền cọc.",
         "rec": "Phòng Dự án phải thu hồi và lưu trữ đầy đủ Biên bản bàn giao từ Trung tâm (Kho) vào bộ hồ sơ hợp đồng trong vòng 03 ngày làm việc kể từ ngày bàn giao.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-25T07:20:23.983Z"
+        "updatedAt": "2026-12-25T08:12:13.255Z"
       },
       {
         "id": "chk_25_chk_cn_02",
@@ -17608,7 +17608,7 @@
         "risk": "Ký thanh lý hoặc giải tỏa cọc khi Kế toán chưa đối trừ hết các khoản nợ phát sinh, dẫn đến khó thu hồi công nợ.",
         "rec": "Chỉ giải tỏa cọc và đóng hồ sơ thanh lý sau khi có Bảng xác nhận hết nợ/cấn trừ cọc cùng chứng từ thu/chi của Phòng Kế toán.",
         "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-25T07:20:23.984Z"
+        "updatedAt": "2026-12-25T08:12:13.256Z"
       },
       {
         "id": "chk_27_chk_ck_01",
@@ -17676,7 +17676,7 @@
         "risk": "Khách hàng hưởng chiết khấu dài hạn nhưng bỏ ngang, Công ty không truy thu được khoản tiền ưu đãi.",
         "rec": "Bắt buộc tính toán và khấu trừ khoản tiền chiết khấu truy thu ngay trong biên bản thanh lý.",
         "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-12-25T07:20:24.004Z"
+        "updatedAt": "2026-12-25T08:12:13.257Z"
       },
       {
         "id": "chk_31_chk_hh_01",
@@ -17847,7 +17847,7 @@
         "risk": "Theo dõi việc nghiệm thu mặt bằng, bàn giao hàng hóa và thu hồi đủ tiền đặt cọc đúng thời hạn cam kết.",
         "rec": "Kế toán dự án đối chiếu chốt khối lượng lưu kho định kỳ đối với các kho chung; phát hành hóa đơn và thu hồi công nợ đúng thời hạn cam kết.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-25T07:20:24.023Z"
+        "updatedAt": "2026-12-25T08:12:13.286Z"
       },
       {
         "id": "mvywegkx4cv2ayf",
@@ -17917,7 +17917,7 @@
         "risk": "Kiểm soát theo dõi thời điểm kích hoạt đơn giá mới và kỳ thanh toán.",
         "rec": "Lưu trữ hồ sơ scan bản gốc vào kho dữ liệu KSNB; đồng bộ thời hạn thuê mới lên phần mềm.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-25T07:20:24.010Z"
+        "updatedAt": "2026-12-25T08:12:13.272Z"
       },
       {
         "id": "mvywegkx730im05",
@@ -18040,7 +18040,7 @@
         "risk": "Tránh lập tờ trình chi vượt định mức hoặc không có thỏa thuận môi giới được phê duyệt.",
         "rec": "Yêu cầu Phòng Dự án cung cấp tờ trình và phê duyệt HĐQT trước khi hạch toán chi phí hoa hồng khách hàng mới.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-25T07:20:24.023Z"
+        "updatedAt": "2026-12-25T08:12:13.287Z"
       },
       {
         "id": "mvywegkxaut4wx6",
@@ -18197,7 +18197,7 @@
         "risk": "Tránh lập tờ trình duyệt chiết khấu gia hạn vượt khung hoặc chi cho khách hàng chưa đủ điều kiện thâm niên 3 năm.",
         "rec": "Khi Phòng Dự án lập tờ trình chiết khấu gia hạn cho GaiA, Bristar, C.L, DGW, Daesang cần kiểm tra đúng trần 20% và phải có phê duyệt của GĐĐH và HĐQT theo đúng QĐ 176.",
         "createdAt": "2026-11-02T06:48:54.895Z",
-        "updatedAt": "2026-12-25T07:20:24.010Z"
+        "updatedAt": "2026-12-25T08:12:13.271Z"
       },
       {
         "id": "mvywegkxi7kqgjh",
@@ -18460,82 +18460,6 @@
         "conclusion": "Yêu cầu Phòng Dự án buộc nhà thầu Đại Tín lập và đóng dấu lại Bản vẽ hoàn công đúng tên Dự án Nhà kho HNT Nguyên Khê 2 & Chủ đầu tư Công ty CP Logistics HNT; điền đầy đủ ngày tháng nghiệm thu, hoàn thiện chữ ký/con dấu trên BBNT 01/BBNT-ĐT và bổ sung Hóa đơn GTGT, CO/CQ trước khi thanh toán.",
         "createdAt": "2026-10-20T09:15:00.000Z",
         "updatedAt": "2026-10-20T09:15:00.000Z"
-      },
-      {
-        "id": "fnd_da001_nk2_q4_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-005",
-        "group": "k1",
-        "riskLevel": "med",
-        "projectId": "mup8z5iy4rx3vf9",
-        "contractId": "",
-        "checklistId": "",
-        "content": "DA-001 PCCC Nguyên Khê II: Báo giá Vạn Lộc ngày 02/11 (160 tr) tăng 10 tr so với giá mở thầu 01/10 (150 tr), tách gói 60 tr và chưa ký phần thẩm định (100 tr)",
-        "basis": "Quy chế đấu thầu & mua sắm; Biên bản họp mở thầu ngày 01/10/2026 và Đề xuất ngày 02/11/2026 (LGTHNT-06).",
-        "actual": "Tại BB mở thầu ngày 01/10/2026 (3 nhà thầu), Vạn Lộc chào trọn gói TVTK + Thẩm định là 150.000.000 đ chưa VAT (162 tr gồm VAT 8%). Tuy nhiên tại Báo giá ngày 02/11/2026, Vạn Lộc báo 160.000.000 đ chưa VAT (60 tr TVTK + 100 tr thẩm định, tăng 10 tr = +6,7%). Phòng Dự án lập đề xuất chỉ định thầu 1 báo giá, tách ký HĐ 05112026/HĐ-TVTK trị giá 60 tr (64,8 tr gồm VAT) và chưa ký HĐ phần thủ tục thẩm định (100 tr). Ngoài ra dự toán thi công Khu D lên tới 4,47 tỷ đồng nhưng chưa có hồ sơ TMĐT/FS.",
-        "evidence": "BB mở thầu 01/10/2026; Báo giá Vạn Lộc 02/11/2026; Đề xuất LGTHNT-06 ngày 02/11/2026; HĐ 05112026/HĐ-TVTK; Dự toán PL ngày 14/12/2026.",
-        "cause": "Chưa đối chiếu báo giá mới với kết quả mở thầu trước đó và tách nhỏ gói thầu khi trình phê duyệt.",
-        "impact": "Làm tăng chi phí dự kiến 10.000.000 đ so với giá mở thầu và kéo dài tiến độ hoàn tất thủ tục thẩm định PCCC.",
-        "risk": "Rủi ro đội chi phí, thiếu đồng bộ giữa khâu thiết kế và thẩm định PCCC, chậm tiến độ đưa kho hạng C vào khai thác.",
-        "amount": 10000000,
-        "deptOpinion": "",
-        "conclusion": "Câu hỏi đối chất Phòng Dự án: (1) Lý do báo giá Vạn Lộc tăng từ 150 tr lên 160 tr chưa VAT? (2) Kế hoạch ký HĐ phần thủ tục thẩm định 100 tr và mốc hoàn thành thẩm định PCCC? (3) Phương án trình duyệt TMĐT/FS đối với dự toán thi công Khu D 4,47 tỷ đồng?",
-        "createdAt": "2026-12-22T14:29:55.000Z",
-        "updatedAt": "2026-12-22T14:29:55.000Z"
-      },
-      {
-        "id": "fnd_da008_halinh_q4_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-002",
-        "title": "Giá trị HĐ TVTK Hà Linh (435 tr) vượt giá mở thầu (383,4 tr) và có sự khác biệt người đại diện ký ĐNTT",
-        "area": "investment",
-        "severity": "high",
-        "status": "open",
-        "projectId": "proj_da008_halinh_tvtk",
-        "detail": "HĐ 2810/2026/HĐ-TVTK/HL-IDC ký giá trị 435.000.000 đ (gồm VAT), cao hơn 51.600.000 đ (+13,5%) so với tổng giá chào thấp nhất tại BB mở thầu 16/09/2026 (383.400.000 đ). Ngoài ra, Công văn ĐNTT 138/2026/CV-IDC ngày 02/11/2026 do Ông Nguyễn Ngọc Hải (TGĐ INDCON, đồng thời là CT HĐQT HNT) ký thay vì Bà Trịnh Thị Bích Thuỷ.",
-        "recommendation": "Bổ sung Tờ trình/Phê duyệt giải trình phần chênh lệch 51.600.000 đ (do bổ sung hạng mục khảo sát địa hình 1/500 vào phạm vi HĐ) và kiểm soát chéo xung đột lợi ích khi giao dịch với INDCON.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
-        "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
-      },
-      {
-        "id": "fnd_da009_socson_cocs",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-001",
-        "group": "k1",
-        "riskLevel": "med",
-        "projectId": "proj_da009_socson_gd3",
-        "contractId": "",
-        "checklistId": "",
-        "content": "Kiểm soát điều kiện pháp lý (GPXD, PCCC) và mốc thanh toán tiền cọc 1,889 tỷ đồng dự án Sóc Sơn Giai đoạn III",
-        "basis": "Quy định kiểm soát rủi ro đầu tư của Tập đoàn; Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
-        "actual": "1) Thỏa thuận ký hợp đồng chính thức và tiến độ thanh toán tiền cọc 3 tháng (1.889.400.000 đ) chia 3 đợt gắn với mốc khởi công của Bên A; 2) Điều kiện tiên quyết: Chậm nhất 31/01/2027 Bên A phải hoàn tất GPXD và Thẩm duyệt PCCC; nếu không hoàn thành Bên A phải bồi thường phạt 500 triệu đồng; 3) Cần kiểm soát chặt chẽ tính pháp lý quyền sử dụng đất của Bên A và chỉ giải ngân tiền cọc đợt 1 sau khi HĐ chính thức có hiệu lực và Bên A thực tế khởi công xây dựng.",
-        "evidence": "Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
-        "cause": "Dự án thuê kho quy mô lớn (6.700m² kho, 2.500m² bãi) trong 10 năm theo hình thức đối tác xây dựng theo yêu cầu của HNT nên tiềm ẩn rủi ro chậm tiến độ cấp phép xây dựng/PCCC của đối tác.",
-        "impact": "Nếu không kiểm soát chặt chẽ mốc cấp phép 31/01/2027 và điều kiện khởi công, có nguy cơ tồn đọng vốn đặt cọc hoặc chậm kế hoạch đưa kho vào vận hành kinh doanh (12/2027 - 02/2028).",
-        "risk": "Rủi ro pháp lý dự án và rủi ro chậm bàn giao kho khai thác thương mại.",
-        "amount": 1889400000,
-        "deptOpinion": "",
-        "conclusion": "Đề nghị Phòng Dự án và Ban Giám đốc theo dõi sát sao mốc 31/01/2027 về GPXD & Thẩm duyệt PCCC của Công ty Linh Giang; chỉ ký HĐ và giải ngân tiền cọc khi đối tác đáp ứng đầy đủ điều kiện pháp lý và khởi công thực tế.",
-        "createdAt": "2026-10-28T10:00:00.000Z",
-        "updatedAt": "2026-10-28T10:00:00.000Z"
-      },
-      {
-        "id": "fnd_da010_to1_pccc_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-003",
-        "title": "Chênh lệch giữa Đề xuất phê duyệt (530 tr) và Báo giá Hải Minh (500 tr chưa VAT) tại gói PCCC Thanh Oai I",
-        "area": "investment",
-        "severity": "med",
-        "status": "open",
-        "projectId": "proj_da010_to1_pccc",
-        "detail": "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh (bằng mức báo giá của VIETDREAM), trong khi Báo giá ngày 10/08/2026 của chính Hải Minh chỉ là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%).",
-        "recommendation": "Yêu cầu Phòng Dự án rà soát lại đơn giá và thương thảo chốt theo mức 500.000.000 đ chưa VAT trước khi ký hợp đồng chính thức với Hải Minh.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
-        "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
       },
       {
         "id": "fnd_folder1_ck_01",
@@ -18910,45 +18834,9 @@
         "conclusion": "Yêu cầu bổ sung ngày tháng nghiệm thu hoàn thành (để làm mốc tính bảo hành 18 tháng), hoàn thiện chữ ký và bổ sung Hóa đơn GTGT, CO/CQ vật tư trước khi tất toán.",
         "createdAt": "2026-10-20T09:15:00.000Z",
         "updatedAt": "2026-10-20T09:15:00.000Z"
-      },
-      {
-        "id": "fnd_sunviet_mg_q4_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-004",
-        "title": "Hồ sơ môi giới Sun Việt (Hưng Bình): BBTT bỏ trống ngày ký và BBNT rút ngắn hạn thanh toán",
-        "area": "commission",
-        "severity": "med",
-        "status": "open",
-        "contractId": "ct_sunviet_1611_2026",
-        "detail": "Biên bản thỏa thuận dịch vụ môi giới với Công ty TNHH BĐS Hưng Bình bỏ trống ngày/tháng ký; Biên bản nghiệm thu ngày 08/12/2026 quy định thanh toán trong 07 ngày làm việc kể từ ngày ký BBNT & nhận hóa đơn GTGT, rút ngắn so với quy định tại BBTT (15 ngày làm việc kể từ khi HNT nhận tiền thuê kỳ đầu của Sun Việt).",
-        "recommendation": "Hoàn thiện ngày ký trên BBTT và chỉ giải ngân phí môi giới 23.100.000 đ sau khi HNT đã nhận đủ tiền đặt cọc/tiền thuê kỳ đầu từ Sun Việt.",
-        "owner": "k2",
-        "dueDate": "2026-12-31",
-        "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
       }
     ],
     "recs": [
-      {
-        "id": "rec_da009_socson_01",
-        "periodId": "mvywegkvghcehae",
-        "findingId": "fnd_da009_socson_cocs",
-        "code": "REC-26Q4-001",
-        "content": "Phòng Dự án đôn đốc và giám sát Công ty CP Đầu tư Xây dựng Linh Giang cung cấp Giấy phép xây dựng và Thẩm duyệt PCCC chậm nhất ngày 31/01/2027; kiểm tra thực địa công tác khởi công trước khi trình duyệt chuyển tiền đặt cọc Đợt 1 (30% = 566.820.000 đ).",
-        "unit": "k1",
-        "owner": "k3",
-        "commitDate": "2026-10-28",
-        "deadline": "2027-01-31",
-        "measure": "Thu thập đầy đủ bản sao chứng thực GPXD, Giấy chứng nhận thẩm duyệt PCCC và lập biên bản xác nhận khởi công thực tế trước khi giải ngân.",
-        "status": "closed",
-        "fixEvidence": "",
-        "unitOpinion": "",
-        "ktksOpinion": "",
-        "closeDate": "2026-12-22",
-        "confirmer": "Nguyễn Thị Thu Hương",
-        "createdAt": "2026-10-28T10:00:00.000Z",
-        "updatedAt": "2026-12-22T03:11:44.253Z"
-      },
       {
         "id": "rec_folder2_mk_01",
         "periodId": "mufq31zn245cq0d",
@@ -32426,6 +32314,71 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-25T08:07:10.596Z"
+      },
+      {
+        "id": "my2pqdj90o50gm7",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:12:42.885Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-004 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:12:42.885Z"
+      },
+      {
+        "id": "my2pqf7nte1vvnm",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:12:45.059Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-003 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:12:45.059Z"
+      },
+      {
+        "id": "my2pqiycj3p8m7u",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:12:49.908Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-005 – DA-001 PCCC Nguyên Khê II: Báo giá Vạn Lộc ngày 02/11 (160 …",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:12:49.908Z"
+      },
+      {
+        "id": "my2pqkskpoqfrvw",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:12:52.292Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-002 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:12:52.292Z"
+      },
+      {
+        "id": "my2pqmdaqvet850",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-25T08:12:54.334Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-001 – Kiểm soát điều kiện pháp lý (GPXD, PCCC) và mốc thanh toán … (kèm 1 bản ghi liên quan)",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-25T08:12:54.334Z"
       }
     ],
     "relations": [
