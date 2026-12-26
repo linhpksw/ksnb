@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-26T01:57:42.522Z",
+    "backupDate": "2026-12-26T02:09:10.587Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -13,11 +13,11 @@
       "contracts": 90,
       "customers": 83,
       "checklist": 72,
-      "findings": 23,
-      "recs": 2,
+      "findings": 20,
+      "recs": 1,
       "followups": 1
     },
-    "checksum": "8daa598a"
+    "checksum": "cb808e6b"
   },
   "settings": {},
   "data": {
@@ -18878,60 +18878,6 @@
         "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
-        "id": "fnd_da009_socson_cocs",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-001",
-        "group": "k1",
-        "riskLevel": "med",
-        "projectId": "proj_da009_socson_gd3",
-        "contractId": "",
-        "checklistId": "",
-        "content": "Kiểm soát điều kiện pháp lý (GPXD, PCCC) và mốc thanh toán tiền cọc 1,889 tỷ đồng dự án Sóc Sơn Giai đoạn III",
-        "basis": "Quy định kiểm soát rủi ro đầu tư của Tập đoàn; Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
-        "actual": "1) Thỏa thuận ký hợp đồng chính thức và tiến độ thanh toán tiền cọc 3 tháng (1.889.400.000 đ) chia 3 đợt gắn với mốc khởi công của Bên A; 2) Điều kiện tiên quyết: Chậm nhất 31/01/2027 Bên A phải hoàn tất GPXD và Thẩm duyệt PCCC; nếu không hoàn thành Bên A phải bồi thường phạt 500 triệu đồng; 3) Cần kiểm soát chặt chẽ tính pháp lý quyền sử dụng đất của Bên A và chỉ giải ngân tiền cọc đợt 1 sau khi HĐ chính thức có hiệu lực và Bên A thực tế khởi công xây dựng.",
-        "evidence": "Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
-        "cause": "Dự án thuê kho quy mô lớn (6.700m² kho, 2.500m² bãi) trong 10 năm theo hình thức đối tác xây dựng theo yêu cầu của HNT nên tiềm ẩn rủi ro chậm tiến độ cấp phép xây dựng/PCCC của đối tác.",
-        "impact": "Nếu không kiểm soát chặt chẽ mốc cấp phép 31/01/2027 và điều kiện khởi công, có nguy cơ tồn đọng vốn đặt cọc hoặc chậm kế hoạch đưa kho vào vận hành kinh doanh (12/2027 - 02/2028).",
-        "risk": "Rủi ro pháp lý dự án và rủi ro chậm bàn giao kho khai thác thương mại.",
-        "amount": 1889400000,
-        "deptOpinion": "",
-        "conclusion": "Đề nghị Phòng Dự án và Ban Giám đốc theo dõi sát sao mốc 31/01/2027 về GPXD & Thẩm duyệt PCCC của Công ty Linh Giang; chỉ ký HĐ và giải ngân tiền cọc khi đối tác đáp ứng đầy đủ điều kiện pháp lý và khởi công thực tế.",
-        "createdAt": "2026-10-28T10:00:00.000Z",
-        "updatedAt": "2026-10-28T10:00:00.000Z"
-      },
-      {
-        "id": "fnd_da008_halinh_q4_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-002",
-        "title": "Giá trị HĐ TVTK Hà Linh (435 tr) vượt giá mở thầu (383,4 tr) và có sự khác biệt người đại diện ký ĐNTT",
-        "area": "investment",
-        "severity": "high",
-        "status": "open",
-        "projectId": "proj_da008_halinh_tvtk",
-        "detail": "HĐ 2810/2026/HĐ-TVTK/HL-IDC ký giá trị 435.000.000 đ (gồm VAT), cao hơn 51.600.000 đ (+13,5%) so với tổng giá chào thấp nhất tại BB mở thầu 16/09/2026 (383.400.000 đ). Ngoài ra, Công văn ĐNTT 138/2026/CV-IDC ngày 02/11/2026 do Ông Nguyễn Ngọc Hải (TGĐ INDCON, đồng thời là CT HĐQT HNT) ký thay vì Bà Trịnh Thị Bích Thuỷ.",
-        "recommendation": "Bổ sung Tờ trình/Phê duyệt giải trình phần chênh lệch 51.600.000 đ (do bổ sung hạng mục khảo sát địa hình 1/500 vào phạm vi HĐ) và kiểm soát chéo xung đột lợi ích khi giao dịch với INDCON.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
-        "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
-      },
-      {
-        "id": "fnd_da010_to1_pccc_01",
-        "periodId": "mvywegkvghcehae",
-        "code": "FND-26Q4-003",
-        "title": "Chênh lệch giữa Đề xuất phê duyệt (530 tr) và Báo giá Hải Minh (500 tr chưa VAT) tại gói PCCC Thanh Oai I",
-        "area": "investment",
-        "severity": "med",
-        "status": "open",
-        "projectId": "proj_da010_to1_pccc",
-        "detail": "Đề xuất ngày 04/12/2026 đề nghị duyệt 530.000.000 đ (chưa VAT) cho Công ty TNHH Cơ điện Hải Minh (bằng mức báo giá của VIETDREAM), trong khi Báo giá ngày 10/08/2026 của chính Hải Minh chỉ là 500.000.000 đ chưa VAT (540.000.000 đ gồm VAT 8%).",
-        "recommendation": "Yêu cầu Phòng Dự án rà soát lại đơn giá và thương thảo chốt theo mức 500.000.000 đ chưa VAT trước khi ký hợp đồng chính thức với Hải Minh.",
-        "owner": "k3",
-        "dueDate": "2026-12-31",
-        "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
-      },
-      {
         "id": "fnd_sunviet_mg_q4_01",
         "periodId": "mvywegkvghcehae",
         "code": "FND-26Q4-004",
@@ -18968,26 +18914,6 @@
         "confirmer": "Nguyễn Thị Thu Hương",
         "createdAt": "2026-10-20T10:00:00.000Z",
         "updatedAt": "2026-12-22T03:11:22.833Z"
-      },
-      {
-        "id": "rec_da009_socson_01",
-        "periodId": "mvywegkvghcehae",
-        "findingId": "fnd_da009_socson_cocs",
-        "code": "REC-26Q4-001",
-        "content": "Phòng Dự án đôn đốc và giám sát Công ty CP Đầu tư Xây dựng Linh Giang cung cấp Giấy phép xây dựng và Thẩm duyệt PCCC chậm nhất ngày 31/01/2027; kiểm tra thực địa công tác khởi công trước khi trình duyệt chuyển tiền đặt cọc Đợt 1 (30% = 566.820.000 đ).",
-        "unit": "k1",
-        "owner": "k3",
-        "commitDate": "2026-10-28",
-        "deadline": "2027-01-31",
-        "measure": "Thu thập đầy đủ bản sao chứng thực GPXD, Giấy chứng nhận thẩm duyệt PCCC và lập biên bản xác nhận khởi công thực tế trước khi giải ngân.",
-        "status": "todo",
-        "fixEvidence": "",
-        "unitOpinion": "",
-        "ktksOpinion": "",
-        "closeDate": "",
-        "confirmer": "",
-        "createdAt": "2026-10-28T10:00:00.000Z",
-        "updatedAt": "2026-10-28T10:00:00.000Z"
       }
     ],
     "followups": [
@@ -32745,6 +32671,45 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-26T01:57:40.514Z"
+      },
+      {
+        "id": "my3s6ji9apywr69",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-26T02:09:02.529Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-003 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-26T02:09:02.529Z"
+      },
+      {
+        "id": "my3s6l8nw2jc9eb",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-26T02:09:04.775Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-002 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-26T02:09:04.775Z"
+      },
+      {
+        "id": "my3s6o60dqnj53k",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-26T02:09:08.568Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-001 – Kiểm soát điều kiện pháp lý (GPXD, PCCC) và mốc thanh toán … (kèm 1 bản ghi liên quan)",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-26T02:09:08.568Z"
       }
     ],
     "relations": [
