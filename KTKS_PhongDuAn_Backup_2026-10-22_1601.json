@@ -3,7 +3,7 @@
     "app": "KTKS_PhongDuAn",
     "appVersion": "1.5.4",
     "backupVersion": 1,
-    "backupDate": "2026-12-26T02:09:10.587Z",
+    "backupDate": "2026-12-27T15:35:44.296Z",
     "scope": "all",
     "periodId": null,
     "periodLabel": null,
@@ -13,11 +13,11 @@
       "contracts": 90,
       "customers": 83,
       "checklist": 72,
-      "findings": 20,
-      "recs": 1,
-      "followups": 1
+      "findings": 21,
+      "recs": 2,
+      "followups": 3
     },
-    "checksum": "cb808e6b"
+    "checksum": "6fc393ae"
   },
   "settings": {},
   "data": {
@@ -30,14 +30,13 @@
         "end": "2026-09-30",
         "inspector": "k1",
         "head": "k2",
-        "status": "done",
+        "status": "doing",
         "scope": "Kiểm tra toàn diện 08 gói thầu/dự án đầu tư – cải tạo hạ tầng (DA-001 Thiết kế & Thẩm định nâng cấp PCCC NK2; DA-002 Cải tạo hoàn trả nền kho Sendo NK1; DA-003 Lắp đặt bổ sung đèn chiếu sáng kho Sendo NK1; DA-004 Đấu nối & lắp cụm đồng hồ nước sạch Ban Mai NK2; DA-005 Kéo đường ống cấp nước HDPE D50 kho Ban Mai NK2; DA-006 Khảo sát địa chất dự án Hà Linh; DA-007 Khảo sát địa hình 1/500 dự án Hà Linh; DA-008 TVTK tổng thể xây dựng & PCCC dự án Hà Linh), 70 hợp đồng thuê kho/lưu kho (bao gồm cả hợp đồng đã hủy/thanh lý trong kỳ), chính sách giá – chiết khấu (QĐ 11/2025/QĐ-HNT, QĐ 176/2024/QĐ-HNT), công nợ và KPI 5 nhân sự Phòng Dự án.",
-        "objective": "Đánh giá tính tuân thủ quy trình đầu tư xây dựng – cải tạo kho, thẩm quyền phê duyệt dự toán, nghiệm thu – thanh quyết toán nhà thầu, quản lý hợp đồng thương mại và nhận diện sớm các rủi ro kiểm soát nội bộ.",
+        "objective": "Đánh giá tính tuân thủ quy trình đầu tư xây dựng – cải tạo kho, đấu thầu lựa chọn nhà thầu, thẩm quyền phê duyệt dự toán, nghiệm thu – thanh quyết toán công trình, quản lý hợp đồng thương mại và nhận diện sớm các rủi ro kiểm soát nội bộ.",
         "note": "",
         "conclusion": "",
         "createdAt": "2026-09-24T16:04:45.395Z",
-        "updatedAt": "2026-10-20T09:15:00.000Z",
-        "closedAt": "2026-11-02T06:49:21.071Z"
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "mvywegkvghcehae",
@@ -1879,7 +1878,7 @@
         "group": "k1",
         "name": "Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026",
         "content": "Biên bản thỏa thuận nguyên tắc giữa HNT và Công ty CP Đầu tư Xây dựng Linh Giang về hợp tác XD và thuê kho bãi Sóc Sơn GĐ III",
-        "periodId": "mvywegkvghcehae",
+        "periodId": "mufq31zn245cq0d",
         "reqDate": "2026-10-28",
         "deadline": "2026-10-29",
         "recvDate": "2026-10-28",
@@ -1896,7 +1895,7 @@
         "group": "k1",
         "name": "Giấy phép xây dựng và Hồ sơ thẩm duyệt PCCC Sóc Sơn GĐ III",
         "content": "Giấy phép xây dựng được cơ quan có thẩm quyền cấp và Giấy chứng nhận thẩm duyệt thiết kế PCCC do Công an PCCC cấp cho cụm kho GĐ III",
-        "periodId": "mvywegkvghcehae",
+        "periodId": "mufq31zn245cq0d",
         "reqDate": "2026-10-28",
         "deadline": "2027-01-31",
         "recvDate": "",
@@ -2140,8 +2139,8 @@
         "startDate": "2026-08-16",
         "endDate": "2026-08-31",
         "total": 216571320,
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "proj_da003_sendo_den",
@@ -2155,8 +2154,8 @@
         "startDate": "2026-08-24",
         "endDate": "2026-09-08",
         "total": 41365626,
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "proj_da004_banmai_dongho",
@@ -2185,8 +2184,8 @@
         "startDate": "2026-08-07",
         "endDate": "2026-09-15",
         "total": 89318133,
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "proj_da006_halinh_ksdc",
@@ -2200,8 +2199,8 @@
         "startDate": "2026-07-16",
         "endDate": "2026-07-31",
         "total": 33534000,
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "proj_da007_halinh_ksdh",
@@ -2215,8 +2214,8 @@
         "startDate": "2026-10-05",
         "endDate": "2026-10-20",
         "total": 16200000,
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "proj_da008_halinh_tvtk",
@@ -2298,7 +2297,7 @@
       {
         "id": "inv_da001_pccc_nk2",
         "periodId": "mufq31zn245cq0d",
-        "projectId": "mufq32s313g2x7x",
+        "projectId": "mup8z5iy4rx3vf9",
         "hasProposal": "y",
         "proposalNo": "Biên bản họp mở thầu số ...../2026/BB-HNT ngày 01/10/2026",
         "proposalDate": "2026-10-01",
@@ -2311,8 +2310,8 @@
         "approvedValue": 162000000,
         "evidence": "Biên bản họp mở thầu dự án Gói thầu: Thiết kế + Thẩm định trọn gói PCCC (Nâng hạng hệ thống PCCC từ hạng E lên hạng C cho 02 kho hàng hóa tại NK2) ngày 01/10/2026 với 03 nhà thầu tham gia: (1) Công ty CP XD & TM Cơ điện Bình Minh: 190.000.000 đ (chưa VAT, 45 ngày); (2) Công ty TNHH PCCC Dầu khí Việt Nam: 285.000.000 đ (chưa VAT, 45 ngày); (3) Công ty TNHH Lắp máy điện nước & TM Vạn Lộc: 150.000.000 đ chưa VAT / 162.000.000 đ gồm VAT 8% (60 ngày: thanh toán lần 1: 62.000.000 đ khi nộp DVC, quyết toán: 100.000.000 đ khi có kết quả thẩm định).",
         "note": "Đã tổ chức đấu thầu cạnh tranh 03 nhà thầu với sự tham dự của HĐQT, BGĐ, Phòng Dự án, Phòng Kế toán và Ban Kiểm soát. Lưu ý KSNB: (1) Biên bản họp mở thầu ngày 01/10/2026 bỏ trống số hiệu văn bản và chưa có chữ ký của các thành viên tham dự ở trang 2; (2) Chưa lưu kèm Thư mời chào giá, Hồ sơ báo giá gốc của 03 nhà thầu và Quyết định phê duyệt lựa chọn nhà thầu của HĐQT.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da002_sendo_nen",
@@ -2330,8 +2329,8 @@
         "approvedValue": 216571320,
         "evidence": "1) Đề xuất thi công nền ngày 10/08/2026 (248.971.320 đ - Chủ tịch HĐQT bút phê ngày 11/08 yêu cầu đàm phán lại giá hoặc tìm đơn vị khác); 2) Báo giá 1207.2026.HP-HNT ngày 12/07/2026 của Công ty TNHH Hồng Phúc; 3) Đề xuất thi công hoàn trả nền ngày 20/08/2026 duyệt giá nhà thầu INDCON giảm còn 216.571.320 đ (đủ 3 chữ ký: Nguyễn Ngọc Phương, Nguyễn Văn Thứ, Nguyễn Ngọc Hải).",
         "note": "Chủ tịch HĐQT kiểm soát chặt đơn giá, bác đề xuất lần 1 (248,97 triệu) giúp tiết kiệm 32.490.720 đ khi chuyển sang nhà thầu INDCON. Lưu ý KSNB: (1) Tờ trình phê duyệt giá nhà thầu INDCON ghi ngày 20/08/2026 nhưng Hợp đồng 1608/2026/HĐKT/HNT-IDC lại ký ngày 16/08/2026 (ký HĐ trước ngày tờ trình duyệt 04 ngày); (2) Chưa lưu kèm bản báo giá chính thức có dấu của INDCON; (3) Tờ trình 10/08 ghi chú chi phí này KH Sendo có trách nhiệm thanh toán với HNT – cần đối soát thu hồi từ Sendo.",
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da003_sendo_den",
@@ -2349,8 +2348,8 @@
         "approvedValue": 41365626,
         "evidence": "1) Bảng báo giá phát sinh số ĐT-18826/Rev1 ngày 18/08/2026 của Công ty CP Đầu tư Xây lắp Đại Tín (38.301.506 đ trước VAT); 2) Đệ trình thi công hệ thống đèn bổ sung ngày 19/08/2026 (41.365.626 đ sau VAT 8%), có đủ chữ ký Người lập Nguyễn Ngọc Phương, GĐĐH Nguyễn Văn Thứ, Chủ tịch HĐQT Nguyễn Ngọc Hải.",
         "note": "Trình tự phê duyệt đúng quy định: Báo giá (18/08/2026) -> Đệ trình phê duyệt (19/08/2026) -> Ký Hợp đồng (24/08/2026). Lưu ý KSNB: Hồ sơ chỉ có 01 báo giá của Đại Tín; người lập báo giá của Đại Tín (Phạm Văn Hiển) trùng tên với Chủ trì thiết kế thuộc Công ty CP INDCON trên bản vẽ hoàn công HNT/E-01.",
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da004_banmai_dongho",
@@ -2368,8 +2367,8 @@
         "approvedValue": 16430332,
         "evidence": "1) Đề nghị cấp VT-TB-CC ngày 05/08/2026 được GĐĐH Nguyễn Văn Thứ ký 'Duyệt làm' và Chủ tịch HĐQT Nguyễn Ngọc Hải ký duyệt ngày 06/08/2026; 2) Dự toán đấu nối và lắp đặt cụm đồng hồ đo nước DN25 (.../2026-DT-ĐA) của Xí nghiệp Nước sạch Đông Anh (16.430.332 đ gồm VAT 8%, chi phí KS-TK 1.244.451 đ và nước xúc xả 92.000 đ).",
         "note": "Lưu ý KSNB: (1) Hợp đồng lắp đặt đường ống và đầu máy nước (.../2026/ĐA/HĐ-ĐMN) ký ngày 04/08/2026, trước ngày lập Đề nghị (05/08/2026) và trước ngày Chủ tịch HĐQT phê duyệt (06/08/2026); (2) Mục 'KHÁCH HÀNG CHẤP NHẬN DỰ TOÁN' tại trang 4 Dự toán bỏ trống chữ ký và dấu của HNT; (3) Chủ tịch HĐQT bút phê yêu cầu khách hàng Ban Mai phải cam kết rõ nhu cầu nước tối thiểu.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da005_banmai_onghdpe",
@@ -2387,8 +2386,8 @@
         "approvedValue": 89318133,
         "evidence": "1) Bảng báo giá phát sinh số ĐT-290726/Rev1 của Công ty CP Đầu tư Xây lắp Đại Tín (82.701.975 đ trước thuế; 89.318.133 đ sau VAT 8%); 2) Đề nghị cấp VT-TB-CC ngày 05/08/2026 được GĐĐH Nguyễn Văn Thứ và Chủ tịch HĐQT Nguyễn Ngọc Hải ký duyệt ngày 06/08/2026.",
         "note": "Trình tự phê duyệt: Đề nghị (05/08/2026) -> Chủ tịch HĐQT duyệt (06/08/2026) -> Ký Hợp đồng 070826/HĐKT/HNT-ĐT (07/08/2026). Lưu ý KSNB: (1) Báo giá ĐT-290726/Rev1 ghi sai ngày lập là '22 tháng 3 năm 2025' và không có báo giá cạnh tranh; (2) Chưa lưu kèm văn bản cam kết mức sử dụng nước tối thiểu của khách hàng Ban Mai theo bút phê chỉ đạo ngày 06/08/2026 của Chủ tịch HĐQT.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da006_halinh_ksdc",
@@ -2406,8 +2405,8 @@
         "approvedValue": 33534000,
         "evidence": "1) Bảng chào giá ngày 14/07/2026 của Công ty CP INDCON (31.050.000 đ trước thuế; 33.534.000 đ sau VAT 8% cho 02 hố khoan x 30md); 2) Đề nghị cấp VT-TB-CC ngày 15/07/2026 có đủ 3 chữ ký: Nguyễn Ngọc Phương, Nguyễn Văn Thứ, Nguyễn Ngọc Hải.",
         "note": "Trình tự phê duyệt đúng quy định: Báo giá (14/07/2026) -> Tờ trình phê duyệt (15/07/2026) -> Ký Hợp đồng 1607/2026/HĐ-KSĐC (16/07/2026). Lưu ý KSNB: Hồ sơ chỉ có 01 báo giá của Công ty CP INDCON.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da007_halinh_ksdh",
@@ -2425,8 +2424,8 @@
         "approvedValue": 16200000,
         "evidence": "Bảng chào giá Gói thầu Khảo sát địa hình ngày 01/10/2026 của Công ty CP INDCON (15.000.000 đ trước thuế; 16.200.000 đ sau VAT 8% cho công tác khảo sát địa hình tỷ lệ 1/500, đo cao độ nền, đóng mốc tọa độ VN2000 tại Quang Minh, Hà Nội).",
         "note": "Lưu ý KSNB: File 'Đề xuất Khảo sát địa hình.jpg' lưu trong hồ sơ thực chất là bản chụp trùng của Tờ trình Khảo sát địa chất ngày 15/07/2026 (33.534.000 đ). Gói Khảo sát địa hình (16.200.000 đ) hiện chưa có Tờ trình Đề nghị cấp VT-TB-CC được phê duyệt đúng nội dung và chưa có báo giá cạnh tranh.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da008_halinh_tvtk",
@@ -2444,12 +2443,12 @@
         "approvedValue": 383400000,
         "evidence": "1) Bản vẽ mặt bằng tổng thể 3 nhà kho Hà Linh (X1: 987m², X2: 3.515m², X3: 3.740m² trên lô đất 14.000m²); 2) Thư mời chào giá 0409/TM-HNT & 0509/TM-HNT ngày 04/09/2026 do PCT HĐQT Phạm Thanh Năm ký; 3) Biên bản họp mở thầu ngày 16/09/2026: Gói 1 (TVTK & thẩm định PCCC) có 3 nhà thầu: INDCON (195 tr), PCCC NTK (195 tr), Giải pháp An toàn VN (280 tr); Gói 2 (TVTK tổng thể XD) có 2 nhà thầu: INDCON (160 tr), XD & TM Bright (491.418.106 đ). Tổng giá thấp nhất 2 gói là 355.000.000 đ chưa VAT (383.400.000 đ gồm VAT 8%).",
         "note": "Lưu ý KSNB: (1) Biên bản họp mở thầu ngày 16/09/2026 bỏ trống số văn bản, chưa có chữ ký của các thành viên tham dự ở trang 2 và vắng đại diện Ban Kiểm soát; (2) Hai nhà thầu INDCON và PCCC NTK chào giá Gói 1 trùng khớp tuyệt đối (195.000.000 đ); (3) Chưa lưu kèm Hồ sơ chào thầu/báo giá gốc của các nhà thầu và Quyết định phê duyệt lựa chọn nhà thầu của HĐQT.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "inv_da009_socson_gd3",
-        "periodId": "mvywegkvghcehae",
+        "periodId": "mufq31zn245cq0d",
         "projectId": "proj_da009_socson_gd3",
         "hasProposal": "y",
         "proposalNo": "BB làm việc số 28102026/HNT-LG ngày 28/10/2026",
@@ -2499,6 +2498,33 @@
     ],
     "progcosts": [
       {
+        "projectId": "proj_da009_socson_gd3",
+        "planText": "",
+        "actualText": "Chưa tiến hành",
+        "planPct": "",
+        "actualPct": "",
+        "delayCause": "",
+        "delayOwner": "",
+        "delayFix": "",
+        "budget": "",
+        "actualCost": "",
+        "overCause": "",
+        "supApproval": "",
+        "supApprover": "",
+        "hasAdj": "",
+        "adjContent": "",
+        "valBefore": "",
+        "valAfter": "",
+        "adjDate": "",
+        "reApproved": "",
+        "adjEvidence": "",
+        "note": "",
+        "id": "my3rn3qlhiupcei",
+        "createdAt": "2026-12-26T01:53:55.629Z",
+        "periodId": "mvywegkvghcehae",
+        "updatedAt": "2026-12-26T01:53:55.629Z"
+      },
+      {
         "id": "pc_da001_nk2_pccc",
         "periodId": "mvywegkvghcehae",
         "projectId": "mup8z5iy4rx3vf9",
@@ -2528,7 +2554,7 @@
       {
         "id": "pc_da001_pccc_nk2",
         "periodId": "mufq31zn245cq0d",
-        "projectId": "mufq32s313g2x7x",
+        "projectId": "mup8z5iy4rx3vf9",
         "planText": "Tổ chức mời thầu, mở thầu (01/10/2026) và thực hiện Thiết kế + Thẩm định trọn gói nâng hạng hệ thống PCCC từ hạng E lên hạng C cho 02 kho hàng hóa tại Nhà kho HNT Nguyên Khê 2 (tiến độ dự kiến 45–60 ngày: khảo sát 3 ngày, lập thiết kế 10 ngày, thẩm định PCCC với cơ quan Công an 47 ngày).",
         "actualText": "Đã tổ chức họp mở thầu ngày 01/10/2026 với 03 nhà thầu (Bình Minh: 190 tr; PCCC Dầu khí VN: 285 tr; Vạn Lộc: 150 tr chưa VAT / 162 tr gồm VAT). Hiện Phòng Dự án đang tổng hợp báo cáo năng lực và giá trình PCT HĐQT Phạm Thanh Năm và HĐQT phê duyệt lựa chọn nhà thầu.",
         "planPct": 30,
@@ -2549,8 +2575,8 @@
         "reApproved": "na",
         "adjEvidence": "",
         "note": "Dự án đang ở bước đánh giá hồ sơ dự thầu để ký hợp đồng, chưa phát sinh giải ngân thanh toán.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da002_sendo_nen",
@@ -2576,8 +2602,8 @@
         "reApproved": "y",
         "adjEvidence": "Tờ trình LGTHNT-20 ngày 10/08/2026 (bút phê của Chủ tịch HĐQT ngày 11/08/2026) và Tờ trình LGTHNT-06 ngày 20/08/2026 đã được Chủ tịch HĐQT & GĐĐH ký duyệt.",
         "note": "Khối lượng quyết toán khớp 100% hợp đồng (345 md; 31,05 m³ bê tông M300), giá trị quyết toán 216.480.600 đ thấp hơn tờ trình duyệt 90.720 đ.",
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da003_sendo_den",
@@ -2603,8 +2629,8 @@
         "reApproved": "na",
         "adjEvidence": "",
         "note": "Chi phí quyết toán khớp 100% dự toán được duyệt và giá trị hợp đồng trọn gói (41.365.626 đ đã gồm VAT 8%), không phát sinh tăng/giảm.",
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da004_banmai_dongho",
@@ -2630,8 +2656,8 @@
         "reApproved": "na",
         "adjEvidence": "",
         "note": "Chi phí theo đúng dự toán 16.430.332 đ của XN Nước sạch Đông Anh (Công ty CP Nước sạch số 2 Hà Nội). Cần bổ sung Biên bản nghiệm thu bàn giao đưa vào sử dụng và Biên bản thanh lý hợp đồng theo Điều 2.3 & 3.2 HĐ.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da005_banmai_onghdpe",
@@ -2657,8 +2683,8 @@
         "reApproved": "na",
         "adjEvidence": "",
         "note": "Giá trị quyết toán (89.318.133 đ) khớp 100% dự toán được duyệt và giá trị hợp đồng trọn gói 070826/HĐKT/HNT-ĐT. Lưu ý: Hợp đồng không quy định số ngày thi công cụ thể ('theo tiến độ chung của Dự án') và không bao gồm công tác đào lấp đất, cắt đường, hoàn trả mặt bằng & hộp đồng hồ.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da006_halinh_ksdc",
@@ -2684,8 +2710,8 @@
         "reApproved": "y",
         "adjEvidence": "Bảng tổng hợp giá trị thanh toán và Bảng quyết toán giá trị khối lượng công việc hoàn thành theo HĐ số 1607/2026/HĐ-KSĐC đã được Chủ tịch HĐQT Nguyễn Ngọc Hải ký đóng dấu xác nhận.",
         "note": "Chi phí quyết toán thực tế (30.774.600 đ) giảm 2.759.400 đ so với dự toán/hợp đồng tạm tính ban đầu.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da007_halinh_ksdh",
@@ -2711,8 +2737,8 @@
         "reApproved": "na",
         "adjEvidence": "",
         "note": "Cần bổ sung Tờ trình Đề nghị cấp VT-TB-CC đúng nội dung Khảo sát địa hình (thay cho file ảnh đang bị lưu nhầm bằng tờ trình Khảo sát địa chất).",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pc_da008_halinh_tvtk",
@@ -2767,33 +2793,6 @@
         "note": "Cần đối chiếu lại giá Hải Minh báo 500 tr (10/08/2026) với Đề xuất 530 tr (04/12/2026) trước khi ký HĐ.",
         "createdAt": "2026-12-22T08:55:00.000Z",
         "updatedAt": "2026-12-22T08:55:00.000Z"
-      },
-      {
-        "projectId": "proj_da009_socson_gd3",
-        "planText": "",
-        "actualText": "Chưa tiến hành",
-        "planPct": "",
-        "actualPct": "",
-        "delayCause": "",
-        "delayOwner": "",
-        "delayFix": "",
-        "budget": "",
-        "actualCost": "",
-        "overCause": "",
-        "supApproval": "",
-        "supApprover": "",
-        "hasAdj": "",
-        "adjContent": "",
-        "valBefore": "",
-        "valAfter": "",
-        "adjDate": "",
-        "reApproved": "",
-        "adjEvidence": "",
-        "note": "",
-        "id": "my3rn3qlhiupcei",
-        "createdAt": "2026-12-26T01:53:55.629Z",
-        "periodId": "mvywegkvghcehae",
-        "updatedAt": "2026-12-26T01:53:55.629Z"
       }
     ],
     "payments": [
@@ -2827,8 +2826,8 @@
         "xOther": "y",
         "xNote": "1) Biên bản nghiệm thu hoàn thành công trình số BBNT/HTCT/01 tại mục 4.a ghi sai ngày ký HĐ là '13/03/2026' và bỏ trống số HĐ (thay vì HĐ 1608/2026/HĐKT/HNT-IDC ngày 16/08/2026); 2) Bảng tổng hợp giá trị quyết toán, Phiếu YCNT và BBNT công trình đều bỏ trống ngày/tháng/năm; 3) Hợp đồng ký ngày 16/08/2026 nhưng Tờ trình phê duyệt giá nhà thầu INDCON ký ngày 20/08/2026; 4) Bộ hồ sơ thiếu Giấy đề nghị thanh toán, Hóa đơn GTGT và UNC.",
         "note": "Đề nghị Phòng Dự án yêu cầu nhà thầu INDCON đính chính lại Biên bản nghiệm thu BBNT/HTCT/01 điền đầy đủ số/ngày hợp đồng (1608/2026/HĐKT/HNT-IDC ngày 16/08/2026), ngày tháng nghiệm thu và bổ sung Giấy đề nghị thanh toán + Hóa đơn GTGT hợp lệ trước khi giải ngân.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pay_da003_sendo_den_01",
@@ -2860,8 +2859,8 @@
         "xOther": "y",
         "xNote": "1) Giấy ĐNTT (0926/ĐNTT-ĐT), Bảng TH giá trị hoàn thành, Bảng TH khối lượng hoàn thành và BBNT (0926/BBNT-ĐT) đều bỏ trống ngày/tháng lập; 2) BBNT 0926/BBNT-ĐT liệt kê Ông Nguyễn Ngọc Hải (Chủ tịch HĐQT) trong thành phần nghiệm thu mục 2.1 nhưng phần ký Đại diện Bên A chỉ có Ông Nguyễn Ngọc Phương ký; 3) Cuối trang 1 Hợp đồng 240826/HĐKT/HNT-ĐT ghi nhầm nội dung 'hệ thống cấp nước'; 4) Bộ hồ sơ thiếu Hóa đơn GTGT, chứng chỉ CO/CQ và UNC.",
         "note": "Đề nghị Phòng Dự án hoàn thiện ngày tháng trên bộ chứng từ nghiệm thu – thanh toán, bổ sung Hóa đơn GTGT và CO/CQ đèn LED Duhal theo Điều 4.3 HĐ trước khi thanh toán cho nhà thầu Đại Tín.",
-        "createdAt": "2026-10-20T07:10:00.000Z",
-        "updatedAt": "2026-10-20T07:10:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pay_da004_banmai_dongho_01",
@@ -2893,8 +2892,8 @@
         "xOther": "y",
         "xNote": "1) Điều 1.2 Hợp đồng quy định thanh toán 100% kinh phí theo dự toán (16.430.332 đ) trước khi thi công; 2) Hợp đồng (.../2026/ĐA/HĐ-ĐMN) ký ngày 04/08/2026 trước ngày phê duyệt Tờ trình LGTHNT-06 (06/08/2026) và bỏ trống số hợp đồng; 3) Dự toán đính kèm bỏ trống số dự toán, ngày lập và thiếu chữ ký + đóng dấu tại mục 'KHÁCH HÀNG CHẤP NHẬN DỰ TOÁN'; 4) Chưa có Biên bản nghiệm thu bàn giao, Thanh lý HĐ, Hóa đơn GTGT và UNC.",
         "note": "Đề nghị Phòng Dự án hoàn thiện chữ ký chấp nhận dự toán, thu thập Biên bản nghiệm thu bàn giao & Thanh lý hợp đồng lắp đặt cụm đồng hồ nước, Hóa đơn GTGT và UNC từ XN Nước sạch Đông Anh.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pay_da005_banmai_onghdpe_01",
@@ -2926,8 +2925,8 @@
         "xOther": "y",
         "xNote": "1) Bản vẽ hoàn công TMB-N 01 REV1 sử dụng SAI khung tên của dự án khác: ghi Dự án 'Nâng cấp, cải tạo, sửa chữa Nhà xưởng Khu D', Chủ đầu tư 'Chi nhánh Công ty CP Quốc tế Phú Linh', Tư vấn thiết kế 'Công ty CP INDCON', Issue Date '12/2025'; 2) Toàn bộ Giấy ĐNTT (0826/ĐNTT-ĐT), Bảng TH giá trị/khối lượng hoàn thành, BBNT (01/BBNT-ĐT) và dấu Bản vẽ hoàn công đều bỏ trống ngày/tháng; 3) BBNT 01/BBNT-ĐT nêu tên Chủ tịch HĐQT Nguyễn Ngọc Hải trong thành phần nghiệm thu nhưng không có chữ ký của Ông Nguyễn Ngọc Hải và không đóng dấu Bên A; 4) Thiếu Hóa đơn GTGT, chứng chỉ CO/CQ ống HDPE D50 và UNC.",
         "note": "Đề nghị Phòng Dự án yêu cầu nhà thầu Đại Tín lập lại Bản vẽ hoàn công đúng tên Dự án Nhà kho HNT Nguyên Khê 2 & Chủ đầu tư Công ty CP Logistics HNT; điền đầy đủ ngày tháng nghiệm thu, hoàn thiện chữ ký/con dấu trên BBNT 01/BBNT-ĐT và bổ sung Hóa đơn GTGT, CO/CQ trước khi giải ngân.",
-        "createdAt": "2026-10-20T07:32:00.000Z",
-        "updatedAt": "2026-10-20T07:32:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pay_da006_halinh_ksdc_01",
@@ -2959,8 +2958,8 @@
         "xOther": "y",
         "xNote": "1) Mục 4.a của Biên bản nghiệm thu hoàn thành bộ phận công trình xây dựng (Số: BBNTHT) ghi SAI căn cứ nghiệm thu là 'Hợp đồng tư vấn khảo sát địa chất công trình ký ngày 25/10/2025 – Số 2110/2025/HĐ-TVKS' và 'Phụ lục HĐ số 01.2110/2025/HĐ-TVKS' (thay vì HĐ số 1607/2026/HĐ-KSĐC ngày 16/07/2026); 2) Bảng tổng hợp giá trị thanh toán, Bảng quyết toán khối lượng và BBNTHT đều bỏ trống ngày/tháng lập; 3) Mục 1 Bảng quyết toán diễn giải '(4 hố x 25md)' mâu thuẫn với Tờ trình/HĐ '(2 hố x 30md)'; thiếu 04 BBNT khoan (01-04/NTKS), Báo cáo KSĐC, Giấy ĐNTT, Hóa đơn GTGT và UNC.",
         "note": "Đề nghị Phòng Dự án yêu cầu nhà thầu INDCON đính chính lại Biên bản nghiệm thu BBNTHT đúng số Hợp đồng 1607/2026/HĐ-KSĐC ngày 16/07/2026, điền đầy đủ ngày tháng và bổ sung Giấy đề nghị thanh toán + Hóa đơn GTGT hợp lệ trước khi thanh toán 30.774.600 đ.",
-        "createdAt": "2026-10-20T07:52:00.000Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-10-20T09:15:00.000Z",
+        "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
         "id": "pay_da008_halinh_01",
@@ -3269,7 +3268,7 @@
         "address": "Số 6A, ngõ 639 Hoàng Hoa Thám, Phường Ngọc Hà, TP. Hà Nội, Việt Nam",
         "id": "mudvhgx9k16070l",
         "createdAt": "2026-09-23T09:00:23.661Z",
-        "updatedAt": "2026-11-02T07:58:28.687Z"
+        "updatedAt": "2026-11-15T13:58:33.940Z"
       },
       {
         "code": "KH002",
@@ -3282,7 +3281,7 @@
         "address": "Tầng 5, số 71 Nguyễn Chí Thanh, Phường Giảng Võ, TP. Hà Nội, Việt Nam",
         "id": "mudvhgxbdtpueze",
         "createdAt": "2026-09-23T09:00:23.663Z",
-        "updatedAt": "2026-11-02T08:08:33.040Z"
+        "updatedAt": "2026-11-15T13:58:33.942Z"
       },
       {
         "code": "KH004",
@@ -3295,7 +3294,7 @@
         "address": "Số nhà 583, đường Lạc Long Quân, Phường Tây Hồ, TP. Hà Nội, Việt Nam",
         "id": "mudvhgxcrrytstp",
         "createdAt": "2026-09-23T09:00:23.664Z",
-        "updatedAt": "2026-11-02T08:08:33.041Z"
+        "updatedAt": "2026-11-15T13:58:33.944Z"
       },
       {
         "code": "KH003",
@@ -3308,7 +3307,7 @@
         "address": "Phố Sông Thao, Phường Thanh Miếu, Tỉnh Phú Thọ, Việt Nam",
         "id": "mudvhgxcumf2uyx",
         "createdAt": "2026-09-23T09:00:23.664Z",
-        "updatedAt": "2026-11-02T08:08:33.041Z"
+        "updatedAt": "2026-11-15T13:58:33.944Z"
       },
       {
         "code": "KH005",
@@ -3360,7 +3359,7 @@
         "address": "Tầng 14 - TNR, 54A Nguyễn Chí Thanh, Phường Láng, Thành phố Hà Nội, Việt Nam",
         "id": "mudvhgxfukguwpq",
         "createdAt": "2026-09-23T09:00:23.667Z",
-        "updatedAt": "2026-11-02T08:08:33.041Z"
+        "updatedAt": "2026-11-15T13:58:33.945Z"
       },
       {
         "code": "KH010",
@@ -3386,7 +3385,7 @@
         "address": "Tầng 14 - ROX, 54A Nguyễn Chí Thanh, Phường Láng, Thành phố Hà Nội, Việt Nam",
         "id": "mudvhgxgfcg6954",
         "createdAt": "2026-09-23T09:00:23.668Z",
-        "updatedAt": "2026-11-02T08:08:33.042Z"
+        "updatedAt": "2026-11-15T13:58:33.945Z"
       },
       {
         "code": "KH011",
@@ -3672,7 +3671,7 @@
         "address": "B6-TT9, Khu đô thị mới Xuân Phương, Phường Xuân Phương, TP. Hà Nội, Việt Nam",
         "id": "mudvhgxxjhmf8o1",
         "createdAt": "2026-09-23T09:00:23.685Z",
-        "updatedAt": "2026-11-09T07:46:19.704Z"
+        "updatedAt": "2026-11-15T13:58:33.946Z"
       },
       {
         "code": "KH033",
@@ -3789,7 +3788,7 @@
         "address": "Phòng 14.1, Tầng 14, Halo Building Signature, 257 đường Điện Biên Phủ, Phường Xuân Hòa, TP. Hồ Chí Minh, Việt Nam",
         "id": "mudvhgy4nje7j0l",
         "createdAt": "2026-09-23T09:00:23.692Z",
-        "updatedAt": "2026-11-02T08:08:33.042Z"
+        "updatedAt": "2026-11-15T13:58:33.946Z"
       },
       {
         "code": "KH046",
@@ -4245,7 +4244,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.210Z",
+        "updatedAt": "2026-12-27T14:53:58.492Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4255,7 +4254,7 @@
         "status": "active",
         "no": "0912/2026/HĐTK/HNT-CL",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "mudvhgxfukguwpq",
         "site": "k5_4e96",
@@ -4296,7 +4295,7 @@
         "priorContractRef": "28102021/HĐTK/HNT-CL",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-27T15:53:36.000Z"
       },
       {
         "id": "ct_daitinphat_0610_2026",
@@ -4343,7 +4342,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.211Z",
+        "updatedAt": "2026-12-27T14:53:58.493Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4393,14 +4392,14 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.212Z",
+        "updatedAt": "2026-12-27T14:53:58.493Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
       },
       {
         "id": "ct_hht_0511_2026",
-        "status": "active",
+        "status": "ended",
         "no": "0511/2026/HĐTK/HNT-HHT",
         "type": "k2",
         "model": "storage",
@@ -4444,9 +4443,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.215Z",
-        "dangerSurApplied": "",
-        "storageMinRev": ""
+        "updatedAt": "2026-12-27T15:15:57.690Z"
       },
       {
         "id": "ct_hpr_1008_2026",
@@ -4541,7 +4538,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.214Z",
+        "updatedAt": "2026-12-27T14:53:58.494Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4639,7 +4636,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.212Z",
+        "updatedAt": "2026-12-27T14:53:58.494Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4689,7 +4686,7 @@
         "priorYears": 0,
         "priorContractRef": "",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.209Z",
+        "updatedAt": "2026-12-27T14:53:58.492Z",
         "dangerSurApplied": "",
         "storageMinRev": "",
         "earlyTermination": ""
@@ -4712,7 +4709,6 @@
         "earlyTermination": "client",
         "terminate": "HĐ chấm dứt trước hạn từ 16/08/2026 theo BB thanh lý ngày 21/08/2026 (Sendo bàn giao, HNT tiếp nhận lại mặt bằng ngày 15/08/2026). Sendo chịu phạt 02 tháng tiền đặt cọc 534.100.000 đ (HNT giữ lại bù chi phí khôi phục nền sàn, tìm khách thay thế); HNT bán lại bàn nâng thủy lực (PL 02) cho Sendo giá 89.100.000 đ đã gồm VAT và Sendo đã thanh toán; Sendo bồi hoàn chi phí sửa chữa 27.000.000 đ bằng chuyển nhượng lại bàn nâng cho HNT (cấn trừ toàn bộ); công nợ hai bên xác nhận 0 đ.",
         "docContract": "y",
-        "docHandover": "y",
         "docLiquid": "y",
         "docOther": "BB THANH LY HOP DONG SEN DO 21.08.2026.pdf (3 trang, bản scan, ký ngày 21/08/2026 – sau ngày chấm dứt 16/08/2026 và ngày bàn giao 15/08/2026; Bên thuê ký bởi Bà Trịnh Hoa Giang – PTGĐ theo QĐ ủy quyền 403/2023/QĐ-SENDO; HNT ký bởi Ông Nguyễn Ngọc Hải – Chủ tịch HĐQT). Bản scan đồng thời là hồ sơ Thư mục 3 kỳ Q3/2026.",
         "createdAt": "2026-10-20T14:50:00.000Z",
@@ -4723,7 +4719,7 @@
         "status": "active",
         "no": "0812/2026/HĐTK/HNT-SOULVIETNAM",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_soul",
         "site": "cmukoaae6crkhw8i",
@@ -4764,14 +4760,14 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-27T15:53:36.000Z"
       },
       {
         "id": "ct_sunviet_1611_2026",
         "status": "active",
         "no": "1611/2026/HĐTK/HNT-SUNVIET",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_sunviet",
         "site": "k2",
@@ -4812,7 +4808,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-27T15:53:36.000Z"
       },
       {
         "id": "ct_swallow_1806_2026",
@@ -4987,7 +4983,7 @@
         "status": "active",
         "no": "3011/2026/HĐTK/HNT-VINHPHAT",
         "type": "k2",
-        "model": "area",
+        "model": "lease",
         "cargoType": "normal",
         "customerId": "cust_vinhphat",
         "site": "k2",
@@ -5028,7 +5024,7 @@
         "priorContractRef": "",
         "earlyTermination": "none",
         "createdAt": "2026-12-22T08:55:00.000Z",
-        "updatedAt": "2026-12-22T08:55:00.000Z"
+        "updatedAt": "2026-12-27T15:53:36.000Z"
       },
       {
         "status": "active",
@@ -5068,7 +5064,7 @@
         "docOther": "PLHĐ 04 số 0506/2026/PLHĐTK/HNT-GAIA ký ngày 05/06/2026 gia hạn đến 15/11/2028, tăng diện tích gộp lên 1.250 m2, đơn giá mới 136.000 đ/m2 áp dụng từ 03/11/2026. Tiền thuê diện tích bổ sung 650 m2 theo PL03 từ 09/07/2026 đến 02/11/2026 (3 tháng 25 ngày) là 361.790.000 đ. Đã gộp diện tích HĐ phụ PL03 vào HĐ chính này.",
         "id": "muf6bizmhx2hoet",
         "createdAt": "2026-09-24T06:51:28.354Z",
-        "updatedAt": "2026-11-02T08:08:33.044Z",
+        "updatedAt": "2026-11-15T13:58:33.947Z",
         "model": "lease",
         "isRenewal": "renewal",
         "priorYears": 3,
@@ -5112,7 +5108,7 @@
         "docOther": "PLHĐ số 0506/2026/PLHĐTK/HNT-BRISTAR ký tháng 06/2026 gia hạn thời hạn thuê đến 15/11/2028, đơn giá kho 136.000 VNĐ/m2/tháng áp dụng từ 01/11/2026.",
         "id": "muf779c0ktbt7w7",
         "createdAt": "2026-09-24T07:16:08.832Z",
-        "updatedAt": "2026-11-02T08:08:33.045Z",
+        "updatedAt": "2026-11-15T13:58:33.948Z",
         "model": "lease",
         "isRenewal": "renewal",
         "priorYears": 3,
@@ -5156,7 +5152,7 @@
         "docOther": "PLHĐ số 06 ký ngày 01/07/2026 gia hạn thời gian thuê đến hết ngày 15/11/2028; các điều khoản về giá thuê và diện tích giữ nguyên theo HĐ gốc và các phụ lục trước.",
         "id": "muf779c11t3wv5b",
         "createdAt": "2026-09-24T07:16:08.833Z",
-        "updatedAt": "2026-11-02T08:08:33.054Z",
+        "updatedAt": "2026-11-15T13:58:33.950Z",
         "model": "lease",
         "isRenewal": "renewal",
         "priorYears": 3,
@@ -5200,7 +5196,7 @@
         "docOther": "PLHĐ số 02 ký ngày 24/06/2026 gia hạn thời hạn thuê đến hết ngày 20/07/2028, đơn giá kho (đã gồm giá kệ) là 145.000 đ/m2/tháng áp dụng từ 20/07/2026.",
         "id": "muf779c2xtowc63",
         "createdAt": "2026-09-24T07:16:08.834Z",
-        "updatedAt": "2026-11-02T08:08:33.054Z",
+        "updatedAt": "2026-11-15T13:58:33.949Z",
         "model": "lease",
         "indefinite": "",
         "isRenewal": "renewal",
@@ -5208,7 +5204,7 @@
         "priorContractRef": "2506/2024/HĐTK/HNT-HTC và Phụ lục 01"
       },
       {
-        "status": "cmuf772l3as72p76",
+        "status": "active",
         "no": "2804/2023/HĐTK/HNT-CNV",
         "type": "k1",
         "customerId": "mudvhgxet3emnp3",
@@ -5245,7 +5241,7 @@
         "docOther": "GUQ 01/2022/GUQ-CNV; PL01 bản vẽ; BB bàn giao; PL gia hạn; GCN QSDĐ/tài sản; HĐ 2303/HĐ/TL6-HNT + PL chứng minh quyền cho thuê lại; hồ sơ PCCC; ĐKKD HNT; hồ sơ kỹ thuật; BH cháy nổ nhà xưởng và BH hàng hóa/tài sản của CNV. | PLHĐ số 0506/2026/PLHĐTK/HNT-CNV ký ngày 05/06/2026: gia hạn đến 15/11/2028 và tăng giá từ 126.000 lên 136.000 đ/m² (+7,94%) từ 01/11/2026.",
         "id": "muf779c3slw77bs",
         "createdAt": "2026-09-24T07:16:08.835Z",
-        "updatedAt": "2026-12-25T08:12:00.000Z",
+        "updatedAt": "2026-12-27T15:35:38.906Z",
         "model": "lease"
       },
       {
@@ -5286,7 +5282,7 @@
         "docOther": "PLHĐ số 12 ký ngày 26/05/2026 gia hạn đến 15/11/2028; điều chỉnh giá từ 01/12/2026: Kho 5.556,5 m2 x 123.900 đ/m2; Bãi 2.141,5 m2 x 38.850 đ/m2; Kho 650 m2 x 138.000 đ/m2 (PL11).",
         "id": "muf779c3vfj93r8",
         "createdAt": "2026-09-24T07:16:08.835Z",
-        "updatedAt": "2026-11-02T08:08:33.053Z",
+        "updatedAt": "2026-11-15T13:58:33.949Z",
         "model": "lease",
         "indefinite": "",
         "isRenewal": "renewal",
@@ -5426,7 +5422,7 @@
         "docOther": "PLHĐ số 01 ký ngày 25/06/2026 (đính kèm HĐ lưu kho hàng hóa số 27062025/HĐTK/HNT-T&T ngày 27/06/2025) gia hạn thời hạn hợp đồng thêm 24 tháng, từ ngày 30/06/2026 đến hết ngày 29/06/2028; các điều khoản khác của Hợp đồng giữ nguyên (đơn giá lưu kho 310.000 đ/m³/tháng, sàn 50 m³/tháng).",
         "id": "muf8472j8vbns86",
         "createdAt": "2026-09-24T07:41:45.547Z",
-        "updatedAt": "2026-11-09T07:46:19.704Z",
+        "updatedAt": "2026-11-15T13:58:33.950Z",
         "model": "storage",
         "cargoType": "",
         "dangerSurApplied": "",
@@ -5762,7 +5758,7 @@
         "earlyTermination": ""
       },
       {
-        "status": "cmuf772l3as72p76",
+        "status": "active",
         "no": "10003",
         "type": "k2",
         "customerId": "mudvj2ewaxfx7m2",
@@ -5799,7 +5795,7 @@
         "docOther": "",
         "id": "muf8472pqbgvn4y",
         "createdAt": "2026-09-24T07:41:45.553Z",
-        "updatedAt": "2026-09-27T15:31:33.945Z",
+        "updatedAt": "2026-12-27T15:35:42.283Z",
         "model": "storage",
         "cargoType": "",
         "dangerSurApplied": "",
@@ -6115,7 +6111,7 @@
         "docOther": "PLHĐ số 04 ký ngày 26/05/2026 gia hạn đến 15/11/2028; đơn giá mới áp dụng từ 01/12/2026: Kho 660,5 m2 x 123.900 đ/m2; Bãi 286,5 m2 x 38.850 đ/m2; tổng chưa VAT 92.966.475 đ/tháng.",
         "id": "muf85bop48jq0x1",
         "createdAt": "2026-09-24T07:42:38.185Z",
-        "updatedAt": "2026-11-02T08:08:33.052Z",
+        "updatedAt": "2026-11-15T13:58:33.948Z",
         "model": "lease",
         "indefinite": "",
         "isRenewal": "renewal",
@@ -6591,8 +6587,16 @@
         "docOther": "BBTLHD THUE KHO VA CAC DV NGOCVAN - HNT TTNK1_20261019_0001.pdf (2 trang, BB ký 25/08/2026, file scan 19/10/2026; HĐ ký 01/04/2026, thời hạn theo hệ thống đến 31/03/2027).",
         "id": "muf85boz85duj3z",
         "createdAt": "2026-09-24T07:42:38.195Z",
-        "updatedAt": "2026-10-21T01:43:44.629Z",
-        "model": "lease"
+        "updatedAt": "2026-12-09T06:57:02.662Z",
+        "model": "lease",
+        "cargoType": "",
+        "dangerSurApplied": "",
+        "indefinite": "",
+        "isRenewal": "",
+        "priorYears": "",
+        "priorContractRef": "",
+        "storageMinRev": "",
+        "earlyTermination": ""
       },
       {
         "status": "active",
@@ -6950,16 +6954,12 @@
         "docOther": "PLHĐ số 03 ký ngày 16/03/2026 gia hạn 24 tháng từ 01/08/2026 đến hết 31/07/2028, tăng giá 8% từ 01/08/2026: Kho 775,2 m2 x 140.400 đ/m2; VP 13,8 m2 x 194.400 đ/m2; tổng chưa VAT 111.520.800 đ/tháng.",
         "id": "muf85bp7gxakipf",
         "createdAt": "2026-09-24T07:42:38.203Z",
-        "updatedAt": "2026-11-02T08:08:33.055Z",
+        "updatedAt": "2026-11-15T13:58:33.950Z",
         "model": "lease",
         "indefinite": "",
-        "cargoType": "",
-        "dangerSurApplied": "",
         "isRenewal": "renewal",
         "priorYears": 2,
-        "priorContractRef": "2806/2024/HĐTK/HNT-BLUM ngày 28/06/2024 và các phụ lục",
-        "storageMinRev": "",
-        "earlyTermination": ""
+        "priorContractRef": "2806/2024/HĐTK/HNT-BLUM ngày 28/06/2024 và các phụ lục"
       },
       {
         "status": "active",
@@ -7472,7 +7472,7 @@
         "docOther": "Tờ trình ngày 02/07/2026 duyệt chiết khấu bán hàng cho P. Dự án: 18.532.000 đ (30% trên DT kho 61.776.000 đ/tháng). Lưu ý: HĐ kết thúc trước hạn ngày 04/09/2026 nhưng đã chi đủ hoa hồng không phân bổ theo thời gian thực tế. BB THANH LY HD THUE KHO VA CAC DV HNT-MK TT THANH OAI 2_20260924_0001.pdf (2 trang, BB ký 03/09/2026, file scan 24/09/2026; Điều 3 viện dẫn \"Điều 5\" không tồn tại).",
         "id": "muf85bph4q7koc2",
         "createdAt": "2026-09-24T07:42:38.213Z",
-        "updatedAt": "2026-12-26T01:30:20.158Z",
+        "updatedAt": "2026-12-27T14:53:58.488Z",
         "model": "lease",
         "earlyTermination": "client"
       },
@@ -8153,7 +8153,7 @@
       {
         "id": "muf9un9bfxxeyhg",
         "createdAt": "2026-09-24T08:30:19.198Z",
-        "updatedAt": "2026-11-02T08:08:33.057Z",
+        "updatedAt": "2026-11-15T13:58:33.951Z",
         "contractId": "muf779c0ktbt7w7",
         "kind": "kho",
         "unit": "m²",
@@ -8168,7 +8168,7 @@
       {
         "id": "muf9un9bg4nn0cb",
         "createdAt": "2026-09-24T08:30:19.198Z",
-        "updatedAt": "2026-11-02T08:08:33.061Z",
+        "updatedAt": "2026-11-15T13:58:33.954Z",
         "contractId": "muf779c11t3wv5b",
         "kind": "kho",
         "unit": "m²",
@@ -8198,7 +8198,7 @@
       {
         "id": "muf9un9bnosywuf",
         "createdAt": "2026-09-24T08:30:19.198Z",
-        "updatedAt": "2026-11-02T07:58:28.701Z",
+        "updatedAt": "2026-11-15T13:58:33.954Z",
         "contractId": "muf779c2xtowc63",
         "kind": "kho",
         "unit": "m²",
@@ -8228,7 +8228,7 @@
       {
         "id": "muf9un9byfco6sr",
         "createdAt": "2026-09-24T08:30:19.198Z",
-        "updatedAt": "2026-11-02T07:58:28.699Z",
+        "updatedAt": "2026-11-15T13:58:33.951Z",
         "contractId": "muf6bizmhx2hoet",
         "kind": "kho",
         "unit": "m²",
@@ -8298,7 +8298,7 @@
         "note": "Sàn 50 m³/tháng; gia hạn 24 tháng (30/06/2026 - 29/06/2028) theo PLHĐ số 01 ký ngày 25/06/2026; giữ nguyên đơn giá 310.000 đ/m³/tháng",
         "id": "muff6xhsl3470qc",
         "createdAt": "2026-09-24T10:59:50.416Z",
-        "updatedAt": "2026-11-09T07:46:19.705Z"
+        "updatedAt": "2026-11-15T13:58:33.955Z"
       },
       {
         "kind": "kho",
@@ -8530,15 +8530,15 @@
         "per": "month",
         "contractId": "muf85boz85duj3z",
         "unit": "m²",
-        "unitPrice": 126829.268,
-        "quantity": 410,
+        "unitPrice": "",
+        "quantity": 300,
         "monthlyEstimate": 52000000,
         "startDate": "",
         "endDate": "",
         "note": "",
         "id": "mufq09snfmi4bfx",
         "createdAt": "2026-09-24T16:02:35.543Z",
-        "updatedAt": "2026-09-28T02:42:56.024Z"
+        "updatedAt": "2026-12-09T06:57:01.379Z"
       },
       {
         "kind": "vp",
@@ -8553,7 +8553,7 @@
         "note": "",
         "id": "mugdx3d1yecro5t",
         "createdAt": "2026-09-25T03:11:58.021Z",
-        "updatedAt": "2026-11-02T08:08:33.062Z"
+        "updatedAt": "2026-11-15T13:58:33.955Z"
       },
       {
         "kind": "kho",
@@ -9003,7 +9003,7 @@
         "note": "",
         "id": "muhrdjyx1bi2n5w",
         "createdAt": "2026-09-26T02:16:27.225Z",
-        "updatedAt": "2026-11-02T08:08:33.059Z"
+        "updatedAt": "2026-11-15T13:58:33.952Z"
       },
       {
         "kind": "bai",
@@ -9018,7 +9018,7 @@
         "note": "",
         "id": "muhre0oxlhhvbcr",
         "createdAt": "2026-09-26T02:16:48.897Z",
-        "updatedAt": "2026-11-02T08:08:33.059Z"
+        "updatedAt": "2026-11-15T13:58:33.953Z"
       },
       {
         "kind": "kho",
@@ -9063,7 +9063,7 @@
         "note": "",
         "id": "muhs7be95w0ql57",
         "createdAt": "2026-09-26T02:39:35.793Z",
-        "updatedAt": "2026-11-02T08:08:33.060Z"
+        "updatedAt": "2026-11-15T13:58:33.953Z"
       },
       {
         "kind": "vp",
@@ -9078,7 +9078,7 @@
         "note": "",
         "id": "muhs7v094rb6za7",
         "createdAt": "2026-09-26T02:40:01.209Z",
-        "updatedAt": "2026-11-02T08:08:33.060Z"
+        "updatedAt": "2026-11-15T13:58:33.954Z"
       },
       {
         "kind": "kho",
@@ -9168,7 +9168,7 @@
         "note": "",
         "id": "muhtcxne1majbwb",
         "createdAt": "2026-09-26T03:11:57.530Z",
-        "updatedAt": "2026-11-02T08:08:33.057Z"
+        "updatedAt": "2026-11-15T13:58:33.951Z"
       },
       {
         "kind": "bai",
@@ -9183,7 +9183,7 @@
         "note": "",
         "id": "muhtdibuz2wu60b",
         "createdAt": "2026-09-26T03:12:24.330Z",
-        "updatedAt": "2026-11-02T08:08:33.058Z"
+        "updatedAt": "2026-11-15T13:58:33.952Z"
       },
       {
         "kind": "kho",
@@ -9337,78 +9337,78 @@
       },
       {
         "id": "rent_blum_pl03_kho_2026",
-        "startDate": "2026-08-01",
         "contractId": "muf85bp7gxakipf",
-        "unit": "m²",
-        "endDate": "2028-07-31",
-        "monthlyEstimate": 108838080,
-        "unitPrice": 140400,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 775.2,
+        "unitPrice": 140400,
+        "monthlyEstimate": 108838080,
+        "startDate": "2026-08-01",
+        "endDate": "2028-07-31",
         "note": "Tăng 8% theo PLHĐ 03 ký ngày 16/03/2026, áp dụng từ 01/08/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_blum_pl03_vp_2026",
-        "startDate": "2026-08-01",
         "contractId": "muf85bp7gxakipf",
-        "unit": "m²",
-        "endDate": "2028-07-31",
-        "monthlyEstimate": 2682720,
-        "unitPrice": 194400,
         "kind": "vp",
+        "unit": "m²",
         "per": "month",
         "quantity": 13.8,
+        "unitPrice": 194400,
+        "monthlyEstimate": 2682720,
+        "startDate": "2026-08-01",
+        "endDate": "2028-07-31",
         "note": "Tăng 8% theo PLHĐ 03 ký ngày 16/03/2026, áp dụng từ 01/08/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_bristar_pl0506_2026",
-        "startDate": "2026-11-01",
         "contractId": "muf779c0ktbt7w7",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 122400000,
-        "unitPrice": 136000,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 900,
+        "unitPrice": 136000,
+        "monthlyEstimate": 122400000,
+        "startDate": "2026-11-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá mới 136.000 đ/m2 theo PLHĐ 0506/2026 ký tháng 06/2026, áp dụng từ 01/11/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_cl_pl04_bai_2026",
-        "startDate": "2026-12-01",
         "contractId": "muf85bop48jq0x1",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 11130525,
-        "unitPrice": 38850,
         "kind": "bai",
+        "unit": "m²",
         "per": "month",
         "quantity": 286.5,
+        "unitPrice": 38850,
+        "monthlyEstimate": 11130525,
+        "startDate": "2026-12-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá bãi mới theo PLHĐ 04 ký ngày 26/05/2026, áp dụng từ 01/12/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_cl_pl04_kho_2026",
-        "startDate": "2026-12-01",
         "contractId": "muf85bop48jq0x1",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 81835950,
-        "unitPrice": 123900,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 660.5,
+        "unitPrice": 123900,
+        "monthlyEstimate": 81835950,
+        "startDate": "2026-12-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá mới theo PLHĐ 04 ký ngày 26/05/2026, áp dụng từ 01/12/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_cl_ttda_2026",
@@ -9442,48 +9442,48 @@
       },
       {
         "id": "rent_dgw_pl12_bai_2026",
-        "startDate": "2026-12-01",
         "contractId": "muf779c3vfj93r8",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 83197275,
-        "unitPrice": 38850,
         "kind": "bai",
+        "unit": "m²",
         "per": "month",
         "quantity": 2141.5,
+        "unitPrice": 38850,
+        "monthlyEstimate": 83197275,
+        "startDate": "2026-12-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá bãi theo PLHĐ 12 ký ngày 26/05/2026, áp dụng từ 01/12/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_dgw_pl12_kho650_2026",
-        "startDate": "2026-12-01",
         "contractId": "muf779c3vfj93r8",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 89700000,
-        "unitPrice": 138000,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 650,
+        "unitPrice": 138000,
+        "monthlyEstimate": 89700000,
+        "startDate": "2026-12-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá kho 650m2 theo Điều 2.2 PLHĐ 12 (kế thừa PL11)",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_dgw_pl12_kho_2026",
-        "startDate": "2026-12-01",
         "contractId": "muf779c3vfj93r8",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 688450350,
-        "unitPrice": 123900,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 5556.5,
+        "unitPrice": 123900,
+        "monthlyEstimate": 688450350,
+        "startDate": "2026-12-01",
+        "endDate": "2028-11-15",
         "note": "Đơn giá kho theo PLHĐ 12 ký ngày 26/05/2026, áp dụng từ 01/12/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_donga_storage_2026",
@@ -9502,18 +9502,18 @@
       },
       {
         "id": "rent_gaia_pl04_2026",
-        "startDate": "2026-11-03",
         "contractId": "muf6bizmhx2hoet",
-        "unit": "m²",
-        "endDate": "2028-11-15",
-        "monthlyEstimate": 170000000,
-        "unitPrice": 136000,
         "kind": "kho",
+        "unit": "m²",
         "per": "month",
         "quantity": 1250,
+        "unitPrice": 136000,
+        "monthlyEstimate": 170000000,
+        "startDate": "2026-11-03",
+        "endDate": "2028-11-15",
         "note": "Gộp diện tích 1.250 m2 và áp dụng đơn giá mới 136.000 đ/m2 theo PLHĐ 04 ký ngày 05/06/2026",
-        "createdAt": "2026-11-02T07:56:02.079Z",
-        "updatedAt": "2026-11-02T07:56:02.079Z"
+        "createdAt": "2026-11-02T14:30:00.000Z",
+        "updatedAt": "2026-11-02T14:30:00.000Z"
       },
       {
         "id": "rent_hht_storage_2026",
@@ -9528,7 +9528,7 @@
         "endDate": "2026-12-05",
         "note": "Lưu kho chung Thanh Oai (tối thiểu 30 m³/ngày; đơn giá 7.500 đ/m³/ngày). Tương đương 225.000 đ/m³/tháng, đạt chuẩn chính sách giá QĐ 11/2025/QĐ-HNT.",
         "createdAt": "2026-11-09T07:00:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.216Z"
+        "updatedAt": "2026-12-27T14:53:58.495Z"
       },
       {
         "id": "rent_kkhn_kho_2026",
@@ -14645,7 +14645,7 @@
         "provider": "HNT",
         "note": "Bốc xếp hàng hoá chiều nhập (tối thiểu 10.000 đ/đơn)",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.218Z"
+        "updatedAt": "2026-12-27T14:53:58.496Z"
       },
       {
         "id": "svc_phuanvinh_nangha_n",
@@ -14660,7 +14660,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều nhập",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.217Z"
+        "updatedAt": "2026-12-27T14:53:58.496Z"
       },
       {
         "id": "svc_phuanvinh_nangha_x",
@@ -14675,7 +14675,7 @@
         "provider": "HNT",
         "note": "Nâng hạ nguyên pallet chiều xuất",
         "createdAt": "2026-11-02T16:30:00.000Z",
-        "updatedAt": "2026-12-26T01:30:20.217Z"
+        "updatedAt": "2026-12-27T14:53:58.495Z"
       },
       {
         "id": "svc_soul_bvvs",
@@ -14784,6 +14784,54 @@
       }
     ],
     "pricepolicies": [
+      {
+        "id": "mujzahv2gvxun6r",
+        "no": "11/2025/QĐ-HNT",
+        "site": "k6_4651",
+        "sites": [
+          "k5_4e96",
+          "k6_4651",
+          "k7_e09e"
+        ],
+        "policyType": "storage",
+        "issueDate": "2025-05-07",
+        "effFrom": "2025-04-01",
+        "effTo": "",
+        "unit": "m³",
+        "basePrice": 135000,
+        "minRevenue": 5000000,
+        "referralMin": 1000000,
+        "referralMax": 5000000,
+        "signer": "Chủ tịch HĐQT",
+        "specialTerms": "1. Phòng Dự án bán đúng giá; HĐQT được quyết định giá thấp hơn tối đa 5% so với giá công bố.\n2. Hàng nguy hiểm và hàng giá trị cao tính thêm 10% so với bảng giá.\n3. Giá thuê kho chưa bao gồm chi phí bốc xếp.\n4. Điều kiện chiết khấu: Áp dụng cho hợp đồng lưu kho có doanh thu từ 5.000.000 đ/tháng trở lên.\n5. Quy tắc tháng đầu: Ký HĐ tháng đầu < 20 ngày thì mức hưởng tính theo doanh số tháng kế tiếp; nếu >= 20 ngày thì tính theo tháng đầu.\n6. Chấm dứt trước hạn: Khách chủ động yêu cầu chấm dứt -> truy thu CK về mức theo thời gian thực tế; HNT chủ động thỏa thuận -> giữ nguyên CK.\n7. Khách gia hạn HĐ: Chiết khấu bổ sung tính trên doanh thu tháng đầu tiên sau gia hạn.\n8. HĐ <= 3 tháng: GĐĐH xem xét phê duyệt dựa trên chính sách kho chung và trả thưởng vào lương cho Phòng Dự án.\n9. Thưởng giới thiệu nội bộ/đối tác thân thiết: 1.000.000 - 5.000.000 đ/khách tùy khối lượng hàng gửi.",
+        "note": "Chính sách bán kho chung theo Quyết định số 11/2025/QĐ-HNT ngày 07/05/2025 của Chủ tịch HĐQT Công ty CP Logistics HNT áp dụng cho các kho: Đông Anh, Nguyên Khê, Thanh Oai.",
+        "createdAt": "2026-09-27T15:33:33.806Z",
+        "updatedAt": "2026-09-27T15:34:00.686Z"
+      },
+      {
+        "id": "mujzapdfhbqtzr8",
+        "no": "11/2025/QĐ-HNT",
+        "site": "k7_e09e",
+        "sites": [
+          "k5_4e96",
+          "k6_4651",
+          "k7_e09e"
+        ],
+        "policyType": "storage",
+        "issueDate": "2025-05-07",
+        "effFrom": "2025-04-01",
+        "effTo": "",
+        "unit": "m³",
+        "basePrice": 135000,
+        "minRevenue": 5000000,
+        "referralMin": 1000000,
+        "referralMax": 5000000,
+        "signer": "Chủ tịch HĐQT",
+        "specialTerms": "1. Phòng Dự án bán đúng giá; HĐQT được quyết định giá thấp hơn tối đa 5% so với giá công bố.\n2. Hàng nguy hiểm và hàng giá trị cao tính thêm 10% so với bảng giá.\n3. Giá thuê kho chưa bao gồm chi phí bốc xếp.\n4. Điều kiện chiết khấu: Áp dụng cho hợp đồng lưu kho có doanh thu từ 5.000.000 đ/tháng trở lên.\n5. Quy tắc tháng đầu: Ký HĐ tháng đầu < 20 ngày thì mức hưởng tính theo doanh số tháng kế tiếp; nếu >= 20 ngày thì tính theo tháng đầu.\n6. Chấm dứt trước hạn: Khách chủ động yêu cầu chấm dứt -> truy thu CK về mức theo thời gian thực tế; HNT chủ động thỏa thuận -> giữ nguyên CK.\n7. Khách gia hạn HĐ: Chiết khấu bổ sung tính trên doanh thu tháng đầu tiên sau gia hạn.\n8. HĐ <= 3 tháng: GĐĐH xem xét phê duyệt dựa trên chính sách kho chung và trả thưởng vào lương cho Phòng Dự án.\n9. Thưởng giới thiệu nội bộ/đối tác thân thiết: 1.000.000 - 5.000.000 đ/khách tùy khối lượng hàng gửi.",
+        "note": "Chính sách bán kho chung theo Quyết định số 11/2025/QĐ-HNT ngày 07/05/2025 của Chủ tịch HĐQT Công ty CP Logistics HNT áp dụng cho các kho: Đông Anh, Nguyên Khê, Thanh Oai.",
+        "createdAt": "2026-09-27T15:33:43.539Z",
+        "updatedAt": "2026-09-27T15:34:06.883Z"
+      },
       {
         "policyType": "lease",
         "unit": "m²",
@@ -14972,6 +15020,534 @@
       }
     ],
     "policytiers": [
+      {
+        "id": "mujzahv51o849c2",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 15,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.809Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahv7knqhmkd",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.811Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahv9nb6rpi4",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.813Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvaicadh4l",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 20,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.814Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvbn8wvk1k",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.815Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvc35lq0wd",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.816Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvcbidar7x",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.816Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvdltlzbmy",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.817Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahved81nblp",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.818Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahveufjw6y0",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.818Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvf2k8t1xr",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 50,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.819Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvfkpccbk6",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.819Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvgbh6hxbh",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.820Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvgh4v1ybq",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.820Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvgl02z3o7",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "lt3",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 20,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.820Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvhfqnky9q",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.821Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvhmaww194",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.821Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvhykk9bxe",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "3to6",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.821Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvi0c4i2fm",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.822Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvi1qgf5j5",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.822Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahviag98x31",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.822Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvizxz3g4r",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "6to24",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 50,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.822Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvj1k9tp06",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.823Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvjrgnpfiw",
+        "policyId": "mujzahv2gvxun6r",
+        "durationLabel": "ge24",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 55,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:33.823Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdg6ixjgl0",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 15,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.540Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdigpsneyl",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.542Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdkkccwd3p",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.544Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdmbzqy4wu",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 20,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.546Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdneavni05",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.547Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdnjk47hdi",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.547Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdokz2fe9g",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.548Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdpl1gklcr",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.549Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdpmy8nely",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.549Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdqsptlahy",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "1",
+        "object": "k1",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.550Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdr9538hfv",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "2",
+        "object": "k1",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.551Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdrbz6cmjv",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "3",
+        "object": "k1",
+        "maxCkPct": 50,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.551Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapds8m4i9jd",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 20,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.552Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdsllc6j7p",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.552Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdt4emni2d",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "lt3",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.553Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdtccx3bx0",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.553Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdtw3m5hu0",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 25,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.553Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdu19ymqrq",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 50,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.554Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdunzxrojm",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 30,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.554Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapduybuj4lb",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "3to6",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.554Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapduz49hjfz",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "6to24",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 40,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.554Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdvbtmtq2u",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "2",
+        "object": "k2",
+        "maxCkPct": 45,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.555Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdvpo10q6v",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "1",
+        "object": "k2",
+        "maxCkPct": 35,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.555Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdvvaxfel0",
+        "policyId": "mujzapdfhbqtzr8",
+        "durationLabel": "ge24",
+        "volTier": "3",
+        "object": "k2",
+        "maxCkPct": 55,
+        "priceLevel": "",
+        "createdAt": "2026-09-27T15:33:43.555Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
       {
         "policyId": "muknnwvbgwfy9zv",
         "priceLevel": 95000,
@@ -15803,6 +16379,396 @@
     ],
     "policyservices": [
       {
+        "id": "mujzahvj1brc0za",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo m³ (tháng)",
+        "unit": "m³",
+        "per": "month",
+        "priceMin": 135000,
+        "priceAvg": 145000,
+        "priceMax": 150000,
+        "note": "Hàng nhẹ < 667 kg/m³ hàng hóa (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:33.823Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvjtflpxza",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo m³ (ngày)",
+        "unit": "m³",
+        "per": "day",
+        "priceMin": 5000,
+        "priceAvg": 6500,
+        "priceMax": 7000,
+        "note": "Đơn giá ngày áp dụng cho lượng hàng lưu kho vượt trội so với lượng đăng ký. Giá chuẩn HĐ quy đổi: Đơn giá × 30 ngày thuộc mức theo tháng (135.000 – 150.000 đ) là đạt.",
+        "createdAt": "2026-09-27T15:33:33.823Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvjtvmu4ke",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo Tấn (tháng)",
+        "unit": "tấn",
+        "per": "month",
+        "priceMin": 185000,
+        "priceAvg": 215000,
+        "priceMax": 235000,
+        "note": "Hàng nặng ≥ 667 kg/m³ hàng hóa (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:33.823Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvk1b3ula2",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo Pallet (ngày)",
+        "unit": "pallet",
+        "per": "day",
+        "priceMin": 7000,
+        "priceAvg": 8000,
+        "priceMax": 9000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m",
+        "createdAt": "2026-09-27T15:33:33.824Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvkanf5x84",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo m² (tháng)",
+        "unit": "m²",
+        "per": "month",
+        "priceMin": 125000,
+        "priceAvg": 130000,
+        "priceMax": 135000,
+        "note": "Khu vực không có giá kệ (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:33.824Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvkc3d5g41",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo Tấn (ngày)",
+        "unit": "tấn",
+        "per": "day",
+        "priceMin": 8000,
+        "priceAvg": 8500,
+        "priceMax": 9000,
+        "note": "Đơn giá ngày áp dụng cho lượng hàng lưu kho vượt trội so với lượng đăng ký. Giá chuẩn HĐ quy đổi: Đơn giá × 30 ngày thuộc mức theo tháng (185.000 – 235.000 đ) là đạt.",
+        "createdAt": "2026-09-27T15:33:33.824Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvkkalldby",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Kho thường theo Pallet (tháng)",
+        "unit": "pallet",
+        "per": "month",
+        "priceMin": 150000,
+        "priceAvg": 160000,
+        "priceMax": 170000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:33.824Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvl26l6xib",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo m³)",
+        "unit": "m³",
+        "per": "once",
+        "priceMin": 40000,
+        "priceAvg": 45000,
+        "priceMax": 50000,
+        "note": "Hàng nhẹ < 667 kg/m³ hàng hóa (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:33.825Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvl6nm7mwg",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo tấn)",
+        "unit": "tấn",
+        "per": "once",
+        "priceMin": 80000,
+        "priceAvg": 90000,
+        "priceMax": 95000,
+        "note": "Hàng nặng ≥ 667 kg/m³ hàng hóa (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:33.825Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvlfnujcr7",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Dán tem nhãn",
+        "unit": "tem",
+        "per": "once",
+        "priceMin": 800,
+        "priceAvg": 800,
+        "priceMax": 800,
+        "note": "Chưa bao gồm nguyên phụ liệu",
+        "createdAt": "2026-09-27T15:33:33.825Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvlppepnp6",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo pallet)",
+        "unit": "pallet",
+        "per": "once",
+        "priceMin": 35000,
+        "priceAvg": 45000,
+        "priceMax": 50000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:33.825Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvlrzjbsgm",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Tháo dỡ kiện hàng",
+        "unit": "m³",
+        "per": "once",
+        "priceMin": 12000,
+        "priceAvg": 12000,
+        "priceMax": 12000,
+        "note": "Tối thiểu 20.000 đ/lượt",
+        "createdAt": "2026-09-27T15:33:33.825Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvm4jkholl",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Dịch vụ ngoài giờ (ngày làm việc & ngày nghỉ)",
+        "unit": "giờ",
+        "per": "once",
+        "priceMin": 0,
+        "priceAvg": 0,
+        "priceMax": 0,
+        "note": "Tính bằng 150% giá giờ hành chính",
+        "createdAt": "2026-09-27T15:33:33.826Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvmn7xxez2",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Phí đóng pallet kiện hàng (nguyên carton)",
+        "unit": "pallet",
+        "per": "once",
+        "priceMin": 80000,
+        "priceAvg": 80000,
+        "priceMax": 80000,
+        "note": "Tối đa 1.2 m³/pallet. Bao gồm: Xếp hàng lên Pallet, Quấn màng co, Thắt dây đai tiêu chuẩn",
+        "createdAt": "2026-09-27T15:33:33.826Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvmyf7l6sd",
+        "policyId": "mujzahv2gvxun6r",
+        "service": "Dịch vụ ngày lễ, tết",
+        "unit": "giờ",
+        "per": "once",
+        "priceMin": 0,
+        "priceAvg": 0,
+        "priceMax": 0,
+        "note": "Tính bằng 200% giá giờ hành chính",
+        "createdAt": "2026-09-27T15:33:33.826Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdvh9nrb4a",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo m³ (tháng)",
+        "unit": "m³",
+        "per": "month",
+        "priceMin": 135000,
+        "priceAvg": 145000,
+        "priceMax": 150000,
+        "note": "Hàng nhẹ < 667 kg/m³ hàng hóa (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:43.555Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdw7v6hvl2",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo Tấn (ngày)",
+        "unit": "tấn",
+        "per": "day",
+        "priceMin": 8000,
+        "priceAvg": 8500,
+        "priceMax": 9000,
+        "note": "Đơn giá ngày áp dụng cho lượng hàng lưu kho vượt trội so với lượng đăng ký. Giá chuẩn HĐ quy đổi: Đơn giá × 30 ngày thuộc mức theo tháng (185.000 – 235.000 đ) là đạt.",
+        "createdAt": "2026-09-27T15:33:43.556Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdw949y89r",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo Tấn (tháng)",
+        "unit": "tấn",
+        "per": "month",
+        "priceMin": 185000,
+        "priceAvg": 215000,
+        "priceMax": 235000,
+        "note": "Hàng nặng ≥ 667 kg/m³ hàng hóa (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:43.556Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdwac966om",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo m³ (ngày)",
+        "unit": "m³",
+        "per": "day",
+        "priceMin": 5000,
+        "priceAvg": 6500,
+        "priceMax": 7000,
+        "note": "Đơn giá ngày áp dụng cho lượng hàng lưu kho vượt trội so với lượng đăng ký. Giá chuẩn HĐ quy đổi: Đơn giá × 30 ngày thuộc mức theo tháng (135.000 – 150.000 đ) là đạt.",
+        "createdAt": "2026-09-27T15:33:43.556Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdwkt68x50",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo Pallet (tháng)",
+        "unit": "pallet",
+        "per": "month",
+        "priceMin": 150000,
+        "priceAvg": 160000,
+        "priceMax": 170000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:43.556Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdx2p4uqxy",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo Pallet (ngày)",
+        "unit": "pallet",
+        "per": "day",
+        "priceMin": 7000,
+        "priceAvg": 8000,
+        "priceMax": 9000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m",
+        "createdAt": "2026-09-27T15:33:43.557Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdx9444sbe",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo m³)",
+        "unit": "m³",
+        "per": "once",
+        "priceMin": 40000,
+        "priceAvg": 45000,
+        "priceMax": 50000,
+        "note": "Hàng nhẹ < 667 kg/m³ hàng hóa (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:43.557Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdxgyqospu",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo pallet)",
+        "unit": "pallet",
+        "per": "once",
+        "priceMin": 35000,
+        "priceAvg": 45000,
+        "priceMax": 50000,
+        "note": "Kích thước Pallet ≤ 1*1,2*1,6m (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:43.557Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdxiwx86l2",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Kho thường theo m² (tháng)",
+        "unit": "m²",
+        "per": "month",
+        "priceMin": 125000,
+        "priceAvg": 130000,
+        "priceMax": 135000,
+        "note": "Khu vực không có giá kệ (đã gồm phí quản lý, điện nước)",
+        "createdAt": "2026-09-27T15:33:43.557Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdxxe5jtn9",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Bốc xếp hàng lẻ nguyên kiện (theo tấn)",
+        "unit": "tấn",
+        "per": "once",
+        "priceMin": 80000,
+        "priceAvg": 90000,
+        "priceMax": 95000,
+        "note": "Hàng nặng ≥ 667 kg/m³ hàng hóa (chiều nhập/xuất)",
+        "createdAt": "2026-09-27T15:33:43.557Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdydailazu",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Tháo dỡ kiện hàng",
+        "unit": "m³",
+        "per": "once",
+        "priceMin": 12000,
+        "priceAvg": 12000,
+        "priceMax": 12000,
+        "note": "Tối thiểu 20.000 đ/lượt",
+        "createdAt": "2026-09-27T15:33:43.558Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdyi0slsbc",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Phí đóng pallet kiện hàng (nguyên carton)",
+        "unit": "pallet",
+        "per": "once",
+        "priceMin": 80000,
+        "priceAvg": 80000,
+        "priceMax": 80000,
+        "note": "Tối đa 1.2 m³/pallet. Bao gồm: Xếp hàng lên Pallet, Quấn màng co, Thắt dây đai tiêu chuẩn",
+        "createdAt": "2026-09-27T15:33:43.558Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdyjhrl9ah",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Dán tem nhãn",
+        "unit": "tem",
+        "per": "once",
+        "priceMin": 800,
+        "priceAvg": 800,
+        "priceMax": 800,
+        "note": "Chưa bao gồm nguyên phụ liệu",
+        "createdAt": "2026-09-27T15:33:43.558Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdywyliydv",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Dịch vụ ngoài giờ (ngày làm việc & ngày nghỉ)",
+        "unit": "giờ",
+        "per": "once",
+        "priceMin": 0,
+        "priceAvg": 0,
+        "priceMax": 0,
+        "note": "Tính bằng 150% giá giờ hành chính",
+        "createdAt": "2026-09-27T15:33:43.558Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzapdzaffpwcs",
+        "policyId": "mujzapdfhbqtzr8",
+        "service": "Dịch vụ ngày lễ, tết",
+        "unit": "giờ",
+        "per": "once",
+        "priceMin": 0,
+        "priceAvg": 0,
+        "priceMax": 0,
+        "note": "Tính bằng 200% giá giờ hành chính",
+        "createdAt": "2026-09-27T15:33:43.559Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
         "id": "policy_hnt_storage_qd11_s1",
         "policyId": "policy_hnt_storage_qd11",
         "service": "Kho thường theo m³ (tháng)",
@@ -15999,6 +16965,96 @@
       }
     ],
     "policyvoltiers": [
+      {
+        "id": "mujzahvmt5gb7ce",
+        "policyId": "mujzahv2gvxun6r",
+        "tierNo": "1",
+        "m3Min": 20,
+        "m3Max": 50,
+        "tanMin": 15,
+        "tanMax": 40,
+        "palletMin": 20,
+        "palletMax": 50,
+        "m2Min": 20,
+        "m2Max": 50,
+        "createdAt": "2026-09-27T15:33:33.826Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvn2qh5jip",
+        "policyId": "mujzahv2gvxun6r",
+        "tierNo": "3",
+        "m3Min": 100,
+        "m3Max": "",
+        "tanMin": 80,
+        "tanMax": "",
+        "palletMin": 100,
+        "palletMax": "",
+        "m2Min": 100,
+        "m2Max": "",
+        "createdAt": "2026-09-27T15:33:33.827Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzahvnuk50z6p",
+        "policyId": "mujzahv2gvxun6r",
+        "tierNo": "2",
+        "m3Min": 50,
+        "m3Max": 100,
+        "tanMin": 40,
+        "tanMax": 80,
+        "palletMin": 50,
+        "palletMax": 100,
+        "m2Min": 50,
+        "m2Max": 100,
+        "createdAt": "2026-09-27T15:33:33.827Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzape07z9o7eb",
+        "policyId": "mujzapdfhbqtzr8",
+        "tierNo": "1",
+        "m3Min": 20,
+        "m3Max": 50,
+        "tanMin": 15,
+        "tanMax": 40,
+        "palletMin": 20,
+        "palletMax": 50,
+        "m2Min": 20,
+        "m2Max": 50,
+        "createdAt": "2026-09-27T15:33:43.560Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzape1c4qgy07",
+        "policyId": "mujzapdfhbqtzr8",
+        "tierNo": "2",
+        "m3Min": 50,
+        "m3Max": 100,
+        "tanMin": 40,
+        "tanMax": 80,
+        "palletMin": 50,
+        "palletMax": 100,
+        "m2Min": 50,
+        "m2Max": 100,
+        "createdAt": "2026-09-27T15:33:43.561Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
+      {
+        "id": "mujzape1l4drsxp",
+        "policyId": "mujzapdfhbqtzr8",
+        "tierNo": "3",
+        "m3Min": 100,
+        "m3Max": "",
+        "tanMin": 80,
+        "tanMax": "",
+        "palletMin": 100,
+        "palletMax": "",
+        "m2Min": 100,
+        "m2Max": "",
+        "createdAt": "2026-09-27T15:33:43.561Z",
+        "updatedAt": "2026-09-27T15:28:44.721Z"
+      },
       {
         "id": "policy_hnt_storage_qd11_v1",
         "policyId": "policy_hnt_storage_qd11",
@@ -16302,8 +17358,7 @@
         "newSign": "2026-03-16",
         "status": "signed",
         "reason": "Gia hạn 24 tháng đến 31/07/2028, tăng giá 8% theo thỏa thuận PLHĐ 03",
-        "note": "PLHĐ số 03 ký ngày 16/03/2026",
-        "createdAt": "2026-11-02T07:46:57.166Z"
+        "note": "PLHĐ số 03 ký ngày 16/03/2026"
       },
       {
         "id": "ren_hht_pl01_2026",
@@ -17197,58 +18252,61 @@
     "checklist": [
       {
         "id": "chk_01_chk_dt_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-DT-01",
         "group": "k1",
         "content": "Kiểm tra tính đầy đủ của hồ sơ chủ trương đầu tư và Báo cáo nghiên cứu khả thi (FS) cho các dự án mới/nâng cấp kho.",
         "criteria": "Luật Xây dựng; Quy chế đầu tư của Công ty; Tờ trình đầu tư của Phòng Dự án.",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
-        "result": "warn",
+        "result": "pass",
         "evidence": "Tờ trình xin chủ trương đầu tư; Báo cáo nghiên cứu khả thi (FS); Bảng tính toán hiệu quả tài chính (IRR, NPV, thời gian hoàn vốn).",
-        "comment": "Đã có Tờ trình/Hồ sơ mời thầu cho các gói DA-001 -> DA-008. Tuy nhiên: (1) Gói Khảo sát địa hình Hà Linh (DA-007 - 16,2 tr) bị lưu nhầm file ảnh Tờ trình của gói Khảo sát địa chất (33,53 tr), chưa có Tờ trình LGTHNT-06 đúng nội dung; (2) HĐ của DA-002 (ký 16/08) và DA-004 (ký 04/08) ký trước ngày Tờ trình được duyệt; (3) DA-004 & DA-005 chưa lưu kèm cam kết nhu cầu nước tối thiểu của KH Ban Mai theo bút phê của Chủ tịch HĐQT.",
+        "comment": "",
         "risk": "Đầu tư dàn trải, không hiệu quả, thiếu cơ sở pháp lý ban đầu.",
         "rec": "Hoàn thiện Báo cáo FS và phê duyệt chủ trương trước khi chi ngân sách.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-20T09:15:00.000Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:10.752Z",
+        "contractIds": []
       },
       {
         "id": "chk_02_chk_dt_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-DT-02",
         "group": "k1",
         "content": "Kiểm tra thẩm quyền phê duyệt Tổng mức đầu tư (TMĐT) và quyết định đầu tư dự án.",
         "criteria": "Điều lệ Công ty; Quy chế phân quyền tài chính của HĐQT / Ban Tổng Giám đốc.",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
         "result": "pass",
         "evidence": "Nghị quyết HĐQT hoặc Quyết định phê duyệt dự án của TGĐ; Dự toán TMĐT chi tiết từng hạng mục.",
-        "comment": "Các gói DA-002, DA-003, DA-004, DA-005, DA-006 đã được Chủ tịch HĐQT Nguyễn Ngọc Hải & GĐĐH Nguyễn Văn Thứ phê duyệt đúng thẩm quyền; các gói lớn DA-001 (PCCC NK2) và DA-008 (TVTK XD & PCCC Hà Linh) đã tổ chức mở thầu có HĐQT chứng kiến. Tuy nhiên cả 02 Biên bản họp mở thầu (01/10/2026 và 16/09/2026) đều bỏ trống số hiệu và chưa có chữ ký của các thành viên tham dự ở trang 2.",
+        "comment": "",
         "risk": "Vượt thẩm quyền phân cấp tài chính, cam kết vượt khả năng cân đối vốn của Công ty.",
         "rec": "Trình cấp thẩm quyền phê duyệt lại TMĐT theo đúng hạn mức phân quyền.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:14:48.240Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:12.928Z",
+        "contractIds": []
       },
       {
         "id": "chk_03_chk_dt_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-DT-03",
         "group": "k1",
         "content": "Kiểm tra tính pháp lý về quyền sử dụng đất, quy hoạch xây dựng và hợp đồng thuê tài sản để đầu tư hạ tầng.",
         "criteria": "Luật Đất đai; Hợp đồng thuê mặt bằng kho xưởng giữa Công ty và Chủ sở hữu đất.",
-        "projectId": "proj_da006_halinh_ksdc",
+        "projectId": "",
         "contractId": "",
         "result": "pass",
         "evidence": "Giấy chứng nhận QSDĐ / Hợp đồng thuê đất dài hạn; Văn bản của Chủ sở hữu cho phép cải tạo/xây dựng; Bản vẽ quy hoạch tổng thể.",
-        "comment": "dự án Hà Linh, HL sẽ đứng tên công trình và HNT có trách nhiệm ứng tiền",
+        "comment": "",
         "risk": "Tranh chấp pháp lý mặt bằng, bị đình chỉ thi công hoặc không được bồi hoàn khi thu hồi.",
         "rec": "Bổ sung văn bản chấp thuận của chủ đất và hồ sơ quy hoạch chuẩn.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:19:19.327Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:15.126Z",
+        "contractIds": []
       },
       {
         "id": "chk_04_chk_dt_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-DT-04",
         "group": "k1",
         "content": "Kiểm tra hồ sơ thẩm duyệt thiết kế PCCC và giấy phép môi trường/xây dựng (Đặc biệt dự án DA-001 nâng hạng E lên C tại Nguyên Khê II).",
@@ -17257,49 +18315,52 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Giấy chứng nhận thẩm duyệt thiết kế PCCC; Bản vẽ thẩm duyệt có đóng dấu của Cảnh sát PCCC; Giấy phép xây dựng/văn bản chấp thuận cải tạo.",
-        "comment": "đang công văn sang chờ Phú Linh đồng ý rồi mới ký hợp đồng thiết kế được (đang chờ thiết kế thôi)",
+        "comment": "",
         "risk": "Bị đình chỉ hoạt động kho, phạt vi phạm hành chính nặng, không thể nghiệm thu đưa vào khai thác thương mại.",
         "rec": "Đẩy nhanh tiến độ thẩm duyệt PCCC với cơ quan chức năng, không triển khai khi chưa có phê duyệt PCCC.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:21:48.959Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:17.615Z",
+        "contractIds": []
       },
       {
         "id": "chk_05_chk_cp_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CP-01",
         "group": "k2",
         "content": "Kiểm tra tiến độ tổng thể dự án (Master Schedule WBS) và đánh giá độ trễ so với kế hoạch được duyệt.",
         "criteria": "Kế hoạch tiến độ đính kèm Quyết định đầu tư; Báo cáo tuần/tháng của Quản lý dự án.",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
         "result": "pass",
         "evidence": "Bảng tiến độ thi công WBS; Báo cáo giám sát tiến độ thực tế (Actual % vs Plan %); Biên bản ghi nhận nguyên nhân chậm trễ.",
-        "comment": "Các gói DA-002, DA-003, DA-005, DA-006 đã hoàn thành 100% khối lượng; riêng gói DA-008 (TVTK Hà Linh) mở thầu ngày 16/09/2026 và đang chờ phê duyệt lựa chọn nhà thầu nên mốc 25/09/2026 bàn giao bản vẽ kiến trúc + kết cấu phục vụ thẩm định PCCC theo Thư mời chào giá 0509/TM-HNT bị chậm.",
+        "comment": "",
         "risk": "Chậm đưa kho vào khai thác, mất cơ hội kinh doanh, phát sinh chi phí phạt hợp đồng với khách thuê.",
         "rec": "Lập kế hoạch bù tiến độ, tăng cường nguồn lực nhà thầu và đôn đốc giám sát hàng tuần.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T02:38:30.112Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:49:58.588Z",
+        "contractIds": []
       },
       {
         "id": "chk_06_chk_cp_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CP-02",
         "group": "k2",
         "content": "Kiểm soát chi phí thực tế phát sinh so với dự toán ngân sách từng gói thầu/hạng mục được duyệt.",
         "criteria": "Dự toán chi phí được duyệt; Bảng đối chiếu chi phí thực tế luỹ kế (Actual Cost).",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
         "result": "pass",
         "evidence": "Bảng tổng hợp chi phí dự án luỹ kế; Hồ sơ phát sinh tăng/giảm khối lượng thi công so với thiết kế ban đầu.",
-        "comment": "Chi phí quyết toán thực tế của các gói đã hoàn thành đều nằm trong hoặc giảm so với dự toán được duyệt: DA-002 (216.480.600 đ, giảm 90.720 đ), DA-003 (41.365.626 đ), DA-004 (16.430.332 đ), DA-005 (89.318.133 đ), DA-006 (30.774.600 đ, giảm 2.759.400 đ tương ứng -8,23%).",
+        "comment": "",
         "risk": "Vượt dự toán, thâm hụt dòng tiền đầu tư, đội vốn dự án.",
         "rec": "Rà soát cắt giảm các hạng mục không thiết yếu, kiểm soát chặt chi phí dự toán.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-20T07:52:00.000Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:00.744Z",
+        "contractIds": []
       },
       {
         "id": "chk_07_chk_cp_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CP-03",
         "group": "k2",
         "content": "Kiểm tra tính hợp lệ và thẩm quyền phê duyệt đối với các chi phí vượt dự toán hoặc điều chỉnh thiết kế.",
@@ -17311,12 +18372,13 @@
         "comment": "",
         "risk": "Tự ý duyệt phát sinh sai thẩm quyền, chi tiêu không có ngân sách hợp lệ.",
         "rec": "Đình chỉ thanh toán phần vượt dự toán cho đến khi có phê duyệt chính thức bằng văn bản.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T03:04:10.294Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:08.611Z",
+        "contractIds": []
       },
       {
         "id": "chk_08_chk_cp_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CP-04",
         "group": "k2",
         "content": "Kiểm tra công tác quản lý an toàn lao động, vệ sinh môi trường và bảo hiểm rủi ro xây dựng trên công trường.",
@@ -17328,80 +18390,81 @@
         "comment": "",
         "risk": "Tai nạn lao động, thiệt hại tài sản không được bảo hiểm chi trả, đình chỉ công trường.",
         "rec": "Mua bảo hiểm bắt buộc và chấn chỉnh công tác bảo hộ lao động ngay lập tức.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T03:04:05.446Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:04.164Z",
+        "contractIds": []
       },
       {
         "id": "chk_09_chk_nt_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-NT-01",
         "group": "k3",
         "content": "Kiểm tra tính đầy đủ và hợp lệ của hồ sơ nghiệm thu kỹ thuật, khối lượng hoàn thành từng giai đoạn.",
         "criteria": "Tiêu chuẩn kỹ thuật nghiệm thu; Hợp đồng kinh tế với nhà thầu/đơn vị tư vấn.",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Biên bản nghiệm thu công việc xây dựng; Bản vẽ hoàn công từng giai đoạn; Phiếu kết quả thí nghiệm vật liệu, chứng chỉ xuất xưởng (CO/CQ).",
-        "comment": "Hồ sơ nghiệm thu kỹ thuật & hoàn công có sai sót cần đính chính: (1) BBNT BBNT/HTCT/01 của DA-002 (Nền Sendo) và BBNT BBNTHT của DA-006 (KSĐC Hà Linh) của nhà thầu INDCON ghi sai số/ngày Hợp đồng tại căn cứ nghiệm thu; (2) Bản vẽ hoàn công TMB-N 01 REV1 của DA-005 (Ống nước Ban Mai) ghi sai Chủ đầu tư thành 'Chi nhánh Công ty CP Quốc tế Phú Linh' & sai tên dự án; (3) Tất cả BBNT của DA-002, DA-003, DA-005, DA-006 đều bỏ trống ngày/tháng nghiệm thu.",
+        "comment": "",
         "risk": "Nghiệm thu khống khối lượng, chất lượng công trình không đạt yêu cầu kỹ thuật.",
         "rec": "Bắt buộc nghiệm thu thực địa có xác nhận độc lập của Tư vấn giám sát trước khi xác nhận khối lượng.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:25:20.224Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_10_chk_nt_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-NT-02",
         "group": "k3",
         "content": "Kiểm tra biên bản nghiệm thu PCCC của Cơ quan Cảnh sát PCCC trước khi đưa công trình vào vận hành.",
         "criteria": "Điều 15 Nghị định 136/2020/NĐ-CP; Văn bản chấp thuận kết quả nghiệm thu PCCC.",
-        "projectId": "mup8z5iy4rx3vf9",
+        "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Văn bản chấp thuận kết quả nghiệm thu về PCCC của Cục/Phòng Cảnh sát PCCC; Biên bản thử nghiệm liên động hệ thống chữa cháy tự động.",
-        "comment": "mới đang dừng ở thiết kế chưa tiến hành\ntừ 1/7/2026 theo luật là trách nhiệm sẽ đổ dồn cho chủ đầu tư nhiều hơn (công an chỉ nghiệm thu ở giai đoạn thiết kế) hàng tháng/ quý sẽ kiểm tra",
+        "comment": "",
         "risk": "Vận hành kho trái phép, nguy cơ cháy nổ cao, bị xử phạt và đình chỉ hoạt động.",
         "rec": "Tuyệt đối không bàn giao kho cho khách hàng khi chưa có văn bản chấp thuận nghiệm thu PCCC.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:29:10.934Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_11_chk_nt_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-NT-03",
         "group": "k3",
         "content": "Kiểm tra điều kiện tạm ứng, chứng thư bảo lãnh tạm ứng và bảo lãnh thực hiện hợp đồng của nhà thầu.",
         "criteria": "Điều khoản bảo lãnh trong Hợp đồng thi công/cung cấp dịch vụ.",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Thư bảo lãnh tạm ứng của Ngân hàng (bản gốc); Thư bảo lãnh thực hiện hợp đồng; Thời hạn hiệu lực của chứng thư bảo lãnh.",
-        "comment": "có bảng tiến độ cụ thể, nếu làm chậm sẽ có phạt tiến độ\nHợp đồng sẽ ghi rõ mốc tạm ứng, tạm ứng bao nhiêu",
+        "comment": "",
         "risk": "Nhà thầu chiếm dụng vốn tạm ứng, mất khả năng thu hồi vốn khi nhà thầu vi phạm nghĩa vụ.",
         "rec": "Theo dõi chặt thời hạn bảo lãnh, yêu cầu gia hạn kịp thời trước khi hết hạn 15 ngày.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:34:17.374Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_12_chk_nt_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-NT-04",
         "group": "k3",
         "content": "Kiểm tra tính chính xác của hồ sơ đề nghị thanh toán và đối chiếu giữa giá trị đề nghị với giá trị nghiệm thu thực tế.",
         "criteria": "Quy trình thanh toán của Công ty; Bảng xác nhận giá trị khối lượng công việc hoàn thành.",
-        "projectId": "proj_da002_sendo_nen",
+        "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Giấy đề nghị thanh toán; Bảng tính giá trị thanh toán đợt kèm hóa đơn GTGT; Bảng đối trừ tạm ứng và giữ lại tiền bảo hành (5% - 10%).",
-        "comment": "Giá trị quyết toán khớp khối lượng thực tế (DA-002: 216.480.600 đ; DA-003: 41.365.626 đ; DA-004: 16.430.332 đ; DA-005: 89.318.133 đ; DA-006: 30.774.600 đ), nhưng bộ hồ sơ còn thiếu Hóa đơn GTGT, CO/CQ, UNC và cần đính chính lại số/ngày HĐ trên BBNT (DA-002, DA-006) & khung tên Bản vẽ hoàn công (DA-005).",
+        "comment": "",
         "risk": "Thanh toán vượt giá trị thực tế hoàn thành (paidAmount > apprAmount), thanh toán trùng lắp.",
         "rec": "Kế toán thanh toán chỉ chi đúng giá trị nghiệm thu thực tế sau khi đã đối trừ tạm ứng đầy đủ.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-21T02:39:10.334Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_13_chk_hd_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HD-01",
         "group": "k4",
         "content": "Kiểm tra thẩm quyền ký kết hợp đồng thuê kho/lưu kho của cả Bên A và Bên B.",
@@ -17410,15 +18473,15 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Chữ ký, chức danh người ký trên hợp đồng; Giấy ủy quyền hợp lệ còn hiệu lực (nếu là cấp Phó/Đại diện ký); ĐKKD của khách hàng.",
-        "comment": "",
-        "risk": "Hợp đồng vô hiệu do người ký không đúng thẩm quyền, khó khăn khi xử lý tranh chấp pháp lý.",
-        "rec": "Yêu cầu ký phụ lục bổ sung xác nhận của Người đại diện theo pháp luật đối với các HĐ thiếu ủy quyền.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:57:01.298Z"
+        "comment": "Đã rà soát 07 hợp đồng khách hàng mới trong thư mục KH mới: 06 HĐ lưu kho chung (Phú An Vinh, PCCC Bình An, Đại Tín Phát, Kinh Doanh Đông Á, XNK N.T.A, Thiết bị Công nghệ HHT) và 01 HĐ thuê kho khoán (Kim Khí Hà Nội 468 m²). Hợp đồng được ký kết đầy đủ bởi Chủ tịch HĐQT, thẩm quyền đại diện pháp luật hợp lệ, có quy định cam kết khối lượng tối thiểu và tiền đặt cọc theo quy định.",
+        "risk": "Theo dõi việc nghiệm thu mặt bằng, bàn giao hàng hóa và thu hồi đủ tiền đặt cọc đúng thời hạn cam kết.",
+        "rec": "Kế toán dự án đối chiếu chốt khối lượng lưu kho định kỳ đối với các kho chung; phát hành hóa đơn và thu hồi công nợ đúng thời hạn cam kết.",
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:53:58.496Z"
       },
       {
         "id": "chk_14_chk_hd_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HD-02",
         "group": "k4",
         "content": "Kiểm tra tính đầy đủ của 7 thành phần tài liệu hồ sơ bắt buộc đi kèm theo hợp đồng.",
@@ -17430,12 +18493,13 @@
         "comment": "",
         "risk": "Thiếu bằng chứng pháp lý khi đối soát diện tích, giá và quyền sở hữu kho bãi.",
         "rec": "Thu hồi và số hóa đầy đủ hồ sơ còn thiếu vào hệ thống lưu trữ trong vòng 7 ngày làm việc.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:57:13.250Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:30.805Z",
+        "contractIds": []
       },
       {
         "id": "chk_15_chk_hd_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HD-03",
         "group": "k4",
         "content": "Kiểm tra sự phù hợp giữa mô hình hợp đồng (lease vs storage) với biểu đơn giá chính đính kèm.",
@@ -17447,12 +18511,13 @@
         "comment": "",
         "risk": "Áp sai mô hình hợp đồng, thất thu phí dịch vụ lưu kho và sai lệch phương pháp ghi nhận doanh thu.",
         "rec": "Điều chỉnh lại hợp đồng và đơn giá chính phù hợp với mô hình hoạt động thực tế.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:57:25.082Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:34.668Z",
+        "contractIds": []
       },
       {
         "id": "chk_16_chk_hd_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HD-04",
         "group": "k4",
         "content": "Kiểm tra tính chặt chẽ của các điều khoản cam kết: Đặt cọc, phạt vi phạm, bồi thường thiệt hại và chấm dứt hợp đồng.",
@@ -17464,46 +18529,49 @@
         "comment": "",
         "risk": "Không có chế tài xử lý khi khách hàng nợ tiền hoặc đơn phương bỏ kho, mất cọc.",
         "rec": "Cập nhật điều khoản bảo vệ quyền lợi doanh nghiệp theo mẫu HĐ chuẩn đã phê duyệt.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:57:40.770Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:36.822Z",
+        "contractIds": []
       },
       {
         "id": "chk_17_chk_gia_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-GIA-01",
         "group": "k5",
         "content": "Kiểm tra đơn giá thuê kho/lưu kho so với Bảng giá chuẩn ban hành áp dụng cho từng Trung tâm (Site).",
         "criteria": "Bảng chính sách giá ban hành còn hiệu lực của từng Trung tâm (Đông Anh, Nguyên Khê, Thanh Oai, v.v.).",
         "projectId": "",
-        "contractId": "muf8472n85ix547",
+        "contractId": "",
         "result": "pass",
         "evidence": "Hợp đồng kinh tế và Bảng báo giá gửi khách hàng; Quyết định ban hành bảng giá niêm yết của Công ty tại ngày ký.",
-        "comment": "Đơn giá thuê kho của Vietstar (135.000 đ/m² tại NK1) và Swallow (145.000 đ/m² tại Thanh Oai II - HĐ đã hủy) đều cao hơn giá chuẩn công bố. Tuy nhiên: (1) Công ty chưa ban hành bảng giá chính sách chuẩn cho diện tích thuê Bãi ngoài trời (Vietstar 300m² x 38.500 đ/m²; DGW 2.141,5m² x 37.000 đ/m²; CL 286,5m² x 38.000 đ/m²); (2) Chưa cung cấp tờ trình duyệt giảm giá cho 02 HĐ thấp hơn giá chuẩn là TikiNow (110.000 đ vs 115.000 đ) và SDS (106.000 đ vs 110.000 đ).",
+        "comment": "",
         "risk": "Ký dưới giá sàn mà không có lý do chính đáng, gây thiệt hại doanh thu của Công ty.",
         "rec": "Yêu cầu giải trình các hợp đồng có giá thấp hơn giá sàn quy định; báo cáo TGĐ xử lý.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:50:04.283Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:21.703Z",
+        "contractIds": []
       },
       {
         "id": "chk_18_chk_gia_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-GIA-02",
         "group": "k5",
         "content": "Kiểm soát biên độ giảm giá so với giá công bố (Tối đa 5% theo quy định tại Quyết định 11).",
         "criteria": "Quyết định ngày 07/05/2025 (QĐ 11) về sửa đổi giá và CSBH kho chung.",
         "projectId": "",
-        "contractId": "muf8472f29mdfdz",
-        "result": "warn",
+        "contractId": "",
+        "result": "pass",
         "evidence": "Đơn giá ký trên hợp đồng so với giá niêm yết; Văn bản phê duyệt của HĐQT nếu giảm giá vượt quá 5%.",
-        "comment": "Các HĐ có đơn giá thấp hơn giá công bố (như 1703/2025/HĐTK/HNT-TIKINOW giảm 4,35%; 1002/2025/HĐTK/HNT-SDS giảm 3,64%) đều nằm trong biên độ 5% thuộc thẩm quyền HĐQT, nhưng Phòng Dự án chưa lưu kèm văn bản phê duyệt giảm giá trong Thư mục 1.",
+        "comment": "",
         "risk": "Vượt thẩm quyền quyết định giá của cấp điều hành, vi phạm quy định của HĐQT.",
         "rec": "Trình HĐQT phê duyệt hồi tố ngoại lệ hoặc đàm phán điều chỉnh lại đơn giá chuẩn.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-20T09:15:00.000Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:23.958Z",
+        "contractIds": []
       },
       {
         "id": "chk_19_chk_gia_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-GIA-03",
         "group": "k5",
         "content": "Kiểm tra việc phân loại và tính phụ thu đối với hàng nặng và hàng nguy hiểm theo đúng Quyết định 11.",
@@ -17515,12 +18583,13 @@
         "comment": "",
         "risk": "Tính thiếu tiền thuê hàng nặng (chiếm tải trọng sàn kho), không bù đắp rủi ro bảo hiểm hàng nguy hiểm.",
         "rec": "Ký phụ lục điều chỉnh cách tính cước theo Tấn và truy thu phụ thu 10% theo quy định.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:56:36.346Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:25.890Z",
+        "contractIds": []
       },
       {
         "id": "chk_20_chk_gia_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-GIA-04",
         "group": "k5",
         "content": "Kiểm tra tính đầy đủ của đơn giá các dịch vụ phát sinh bắt buộc (Bốc xếp nhập/xuất, điện 3 pha, nước, phí quản lý).",
@@ -17532,12 +18601,13 @@
         "comment": "",
         "risk": "Thất thu chi phí nhân công bốc xếp, thất thoát tiền điện nước do không quy định rõ đơn giá.",
         "rec": "Bổ sung ngay phụ lục đơn giá dịch vụ bốc xếp và biểu giá điện nước tiêu thụ cho các HĐ còn thiếu.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T06:56:57.554Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:28.204Z",
+        "contractIds": []
       },
       {
         "id": "chk_21_chk_tt_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-TT-01",
         "group": "k6",
         "content": "Kiểm tra tiến độ đàm phán tái tục đối với các hợp đồng sắp hết hạn (trong vòng 30 - 60 ngày).",
@@ -17546,66 +18616,67 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Danh sách hợp đồng sắp đến hạn theo dõi trên hệ thống; Thông báo đề nghị gia hạn gửi khách hàng trước 30 - 60 ngày; Biên bản làm việc đàm phán gia hạn.",
-        "comment": "",
-        "risk": "Khách hàng đột ngột trả kho gây trống mặt bằng, đứt gãy dòng tiền cho thuê.",
-        "rec": "Thiết lập cảnh báo tự động trước 60 ngày và giao chỉ tiêu tái tục cho từng chuyên viên phụ trách.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T02:40:11.103Z"
+        "comment": "Đã kiểm tra 08 Phụ lục hợp đồng gia hạn Q4/2026 (GaiA, Bristar, C.L, DGW, HTC, Daesang, Blum, Sein T&T): các bên đã ký đóng dấu đầy đủ, có giấy ủy quyền hợp lệ từ đại diện pháp luật.",
+        "risk": "Kiểm soát theo dõi thời điểm kích hoạt đơn giá mới và kỳ thanh toán.",
+        "rec": "Lưu trữ hồ sơ scan bản gốc vào kho dữ liệu KSNB; đồng bộ thời hạn thuê mới lên phần mềm.",
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:53:58.491Z"
       },
       {
         "id": "chk_22_chk_tt_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-TT-02",
         "group": "k6",
         "content": "Kiểm tra việc áp dụng biên độ tăng giá định kỳ khi ký phụ lục gia hạn (thông thường >= 10%/24 tháng).",
         "criteria": "Điều khoản điều chỉnh giá trong hợp đồng gốc; Chính sách tái tục của Công ty.",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Đơn giá ký trên phụ lục gia hạn; Đơn giá hợp đồng kỳ trước và tỷ lệ % tăng giá thực tế (actPrice vs curPrice * (1 + upRate)).",
         "comment": "",
         "risk": "Giữ nguyên giá cũ hoặc tăng giá thấp hơn quy định, làm suy giảm biên lợi nhuận do trượt giá.",
         "rec": "Áp đúng tỷ lệ tăng giá hợp đồng; trường hợp giữ nguyên giá phải có phê duyệt văn bản của TGĐ.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T02:41:27.047Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_23_chk_tt_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-TT-03",
         "group": "k6",
         "content": "Rà soát và xử lý dứt điểm các hợp đồng đã hết hạn nhưng chưa ký phụ lục gia hạn hoặc chưa thanh lý trả kho.",
         "criteria": "Quy định pháp lý về chấm dứt HĐ; Biên bản thanh lý và bàn giao hoàn trả mặt bằng.",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Danh sách hợp đồng quá hạn chưa tái tục trên app; Biên bản thanh lý hợp đồng / Biên bản kiểm tra hiện trạng bàn giao kho trả lại.",
         "comment": "",
         "risk": "Khách hàng sử dụng kho bất hợp pháp không có ràng buộc hợp đồng, nguy cơ không thu được tiền thuê.",
         "rec": "Khẩn trương ký phụ lục gia hạn hoặc tiến hành lập biên bản niêm phong kho, thu hồi mặt bằng.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T02:43:10.168Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_24_chk_cn_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CN-01",
         "group": "k7",
         "content": "Kiểm tra tính đầy đủ của Biên bản bàn giao kho (do Trung tâm/Kho ký với khách hàng) và thông báo xác nhận tiền cọc được lưu trong hồ sơ hợp đồng của Phòng Dự án.",
         "criteria": "Quy trình quản lý hồ sơ hợp đồng Phòng Dự án; Điều khoản đặt cọc và điều kiện bàn giao mặt bằng trong Hợp đồng.",
         "projectId": "",
         "contractId": "",
-        "result": "warn",
+        "result": "pass",
         "evidence": "Bản sao/bản gốc Biên bản bàn giao kho có chữ ký giữa Trung tâm (Kho) và khách hàng; Giấy báo Có/Xác nhận của Kế toán về việc đã thu đủ tiền cọc trước thời điểm kho bàn giao.",
-        "comment": "[Cập nhật 20/10] Đã nhận Biên bản nghiệm thu, bàn giao/hoàn trả mặt bằng do các Trung tâm Kho cung cấp cho các khách hàng trả kho trong Q3/2026. Cần tiếp tục đối chiếu xác nhận tiền cọc và chứng từ thu/chi của Kế toán.",
+        "comment": "",
         "risk": "Thiếu hồ sơ chứng minh thời điểm bắt đầu tính tiền thuê/diện tích thực tế; rủi ro Trung tâm bàn giao kho khi khách hàng chưa nộp đủ tiền cọc.",
         "rec": "Phòng Dự án phải thu hồi và lưu trữ đầy đủ Biên bản bàn giao từ Trung tâm (Kho) vào bộ hồ sơ hợp đồng trong vòng 03 ngày làm việc kể từ ngày bàn giao.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-26T01:30:20.159Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:52:54.545Z",
+        "contractIds": []
       },
       {
         "id": "chk_25_chk_cn_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CN-02",
         "group": "k7",
         "content": "Kiểm tra trách nhiệm của chuyên viên Phòng Dự án trong việc phối hợp với Phòng Kế toán đôn đốc công nợ quá hạn và kích hoạt điều khoản phạt chậm nộp/dừng cung cấp dịch vụ theo hợp đồng.",
@@ -17617,29 +18688,31 @@
         "comment": "",
         "risk": "Chuyên viên kinh doanh bỏ mặc công nợ cho Kế toán, không dùng quyền hạn hợp đồng để thúc đẩy thanh toán, nợ đọng kéo dài khó đòi.",
         "rec": "Định kỳ hàng tháng chuyên viên phụ trách hợp đồng phải đối chiếu danh sách nợ quá hạn với Kế toán và gửi văn bản đôn đốc nợ/áp dụng chế tài chậm nộp theo đúng hợp đồng.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-10-22T02:35:24.208Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:52:54.547Z",
+        "contractIds": []
       },
       {
         "id": "chk_26_chk_cn_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CN-03",
         "group": "k7",
         "content": "Kiểm tra việc lập hồ sơ thanh lý hợp đồng: Đảm bảo có đầy đủ Biên bản hoàn trả mặt bằng từ Trung tâm (Kho) và Biên bản đối soát cấn trừ công nợ từ Phòng Kế toán trước khi ký thanh lý.",
         "criteria": "Quy định chấm dứt và thanh lý hợp đồng; Quy trình hoàn trả mặt bằng và cấn trừ tiền cọc.",
         "projectId": "",
         "contractId": "",
-        "result": "fail",
+        "result": "pass",
         "evidence": "Biên bản kiểm tra hiện trạng và nhận lại mặt bằng do Trung tâm (Kho) lập với khách hàng; Bảng đối chiếu công nợ cuối cùng của Kế toán (cấn trừ tiền thuê, điện nước, bốc xếp và phạt vi phạm vào tiền cọc); Biên bản thanh lý HĐ ký bởi Người đại diện có thẩm quyền.",
-        "comment": "[Thư mục 3] Đã nhận 06 BB thanh lý HĐ và Biên bản nghiệm thu, bàn giao/hoàn trả mặt bằng do các Trung tâm Kho cung cấp cho Sendo, AHP, Ngọc Văn, Swallow, MK và Kids Plaza. Hồ sơ vẫn chưa có Bảng đối chiếu công nợ/cấn trừ cọc và chứng từ thu/chi của Phòng Kế toán. Tổng tiền cọc liên quan: phạt 849.468.000 đ (AHP, MK, Sendo), hoàn 378.272.000 đ (Swallow, Kids Plaza); Ngọc Văn không nêu cọc.",
-        "risk": "Ký thanh lý hoặc giải tỏa cọc khi Kế toán chưa đối trừ hết các khoản nợ phát sinh, dẫn đến khó thu hồi công nợ.",
-        "rec": "Chỉ giải tỏa cọc và đóng hồ sơ thanh lý sau khi có Bảng xác nhận hết nợ/cấn trừ cọc cùng chứng từ thu/chi của Phòng Kế toán.",
-        "createdAt": "2026-10-15T07:55:19.692Z",
-        "updatedAt": "2026-12-26T01:30:20.160Z"
+        "comment": "",
+        "risk": "Ký thanh lý hợp đồng khi Trung tâm chưa nhận lại kho hoặc Kế toán chưa đối trừ hết các khoản nợ phát sinh, dẫn đến mất quyền thu hồi nợ/chi phí hư hỏng kho.",
+        "rec": "Phòng Dự án chỉ trình ký Biên bản thanh lý sau khi nhận đủ Biên bản hoàn trả mặt bằng từ Trung tâm (Kho) và Bảng xác nhận hết nợ/cấn trừ cọc từ Phòng Kế toán.",
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:52:54.548Z",
+        "contractIds": []
       },
       {
         "id": "chk_27_chk_ck_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CK-01",
         "group": "k8",
         "content": "Kiểm tra điều kiện thâm niên >= 3 năm khi áp dụng chính sách chiết khấu gia hạn theo Quyết định 176.",
@@ -17651,12 +18724,13 @@
         "comment": "",
         "risk": "Khách hàng chưa đủ thâm niên 3 năm nhưng vẫn được giảm giá/chiết khấu sai quy định.",
         "rec": "Thu hồi khoản chiết khấu đã chi sai và kiểm điểm trách nhiệm chuyên viên đề xuất.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:47:02.923Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:48:59.302Z",
+        "contractIds": []
       },
       {
         "id": "chk_28_chk_ck_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CK-02",
         "group": "k8",
         "content": "Kiểm tra thời hạn gia hạn hợp đồng tối thiểu >= 6 tháng để được hưởng chiết khấu theo Quyết định 176.",
@@ -17665,49 +18739,51 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Thời hạn gia hạn ký trên Phụ lục hợp đồng (renewMonths); Văn bản phê duyệt ngoại lệ của TGĐ (nếu gia hạn dưới 6 tháng).",
-        "comment": "",
-        "risk": "Chiết khấu cho hợp đồng ngắn hạn gây giảm doanh thu mà không giữ chân được khách hàng.",
-        "rec": "Không áp dụng chính sách chiết khấu cho các hợp đồng gia hạn dưới 6 tháng.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:47:04.907Z"
+        "comment": "Đã rà soát điều kiện chiết khấu gia hạn theo QĐ 176/2024/QĐ-HNT cho 08 hợp đồng gia hạn Q4/2026: 05 KH (GaiA, Bristar, C.L, DGW, Daesang) đủ điều kiện thâm niên >= 3 năm; 03 KH (HTC, Blum, Sein T&T) chưa đủ thâm niên 3 năm. Hiện tại chưa phát sinh tờ trình đề nghị chi trả thực tế.",
+        "risk": "Tránh lập tờ trình duyệt chiết khấu gia hạn vượt khung hoặc chi cho khách hàng chưa đủ điều kiện thâm niên 3 năm.",
+        "rec": "Khi Phòng Dự án lập tờ trình chiết khấu gia hạn cho GaiA, Bristar, C.L, DGW, Daesang cần kiểm tra đúng trần 20% và phải có phê duyệt của GĐĐH và HĐQT theo đúng QĐ 176.",
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:53:58.491Z"
       },
       {
         "id": "chk_29_chk_ck_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CK-03",
         "group": "k8",
         "content": "Kiểm tra điều kiện hưởng chiết khấu dịch vụ lưu kho chung theo QĐ 11 (Doanh thu >= 5 triệu và tháng đầu >= 20 ngày).",
         "criteria": "Khoản 5, Khoản 6 Quyết định ngày 07/05/2025 (QĐ 11).",
         "projectId": "",
-        "contractId": "muf8472n85ix547",
+        "contractId": "",
         "result": "pass",
         "evidence": "Doanh thu lưu kho thực tế trong tháng của khách hàng (related); Số ngày hoạt động thực tế trong tháng đầu tiên (daysInFirstMonth).",
-        "comment": "02 Tờ trình chiết khấu tại Thư mục 1 đã được GĐĐH Nguyễn Văn Thứ và Chủ tịch HĐQT Nguyễn Ngọc Hải ký duyệt: (1) HĐ Swallow (1806/2026) ký 18/06/2026 (< 20 ngày tháng đầu) nên tính CK trên DT tháng 7/2026 (53.099.000 đ) với mức khoán 5.000.000 đ (9,42%); (2) HĐ Vietstar (2207/2026) duyệt ngoại lệ 10.000.000 đ (47,62% trên tổng DT kho + bãi 21.000.000 đ, vượt trần 45%) do DT bãi chưa có chính sách riêng. Lưu ý: Tờ trình Vietstar bỏ trống ngày lập ('ngày ... tháng 08 năm 2026').",
+        "comment": "",
         "risk": "Cho hưởng chiết khấu khi doanh thu không đạt ngưỡng 5 triệu hoặc tháng đầu < 20 ngày.",
         "rec": "Chỉ duyệt chiết khấu khi doanh thu đạt chuẩn; tháng đầu < 20 ngày dời sang tháng kế tiếp.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T02:32:14.865Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:49:38.248Z",
+        "contractIds": []
       },
       {
         "id": "chk_30_chk_ck_04",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-CK-04",
         "group": "k8",
         "content": "Kiểm tra việc truy thu lại tiền chiết khấu khi khách hàng chủ động chấm dứt hợp đồng trước hạn.",
         "criteria": "Quy định thu hồi chiết khấu tại QĐ 11 và Điều khoản chấm dứt HĐ.",
         "projectId": "",
-        "contractId": "muf85bp0icho9fr",
-        "result": "warn",
+        "contractId": "",
+        "result": "pass",
         "evidence": "Thông báo chấm dứt hợp đồng trước hạn của khách hàng; Bảng tính số tiền chiết khấu phải truy thu (clawbackAmt); Khấu trừ tiền truy thu vào tiền đặt cọc hoàn trả.",
-        "comment": "[Thư mục 3] BB thanh lý MK (03/09/2026) phạt 02 tháng cọc 129.168.000 đ nhưng hoa hồng 18.532.000 đ đã chi đủ, chưa có bảng tính phân bổ theo thời gian thuê thực tế hoặc xử lý truy thu. HĐ Swallow có thời hạn 02 tháng và thanh lý khi hết hạn nên không thuộc tiêu chí chấm dứt trước hạn.",
+        "comment": "",
         "risk": "Khách hàng hưởng chiết khấu dài hạn nhưng bỏ ngang, Công ty không truy thu được khoản tiền ưu đãi.",
         "rec": "Bắt buộc tính toán và khấu trừ khoản tiền chiết khấu truy thu ngay trong biên bản thanh lý.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-12-26T01:30:20.160Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:49:48.711Z",
+        "contractIds": []
       },
       {
         "id": "chk_31_chk_hh_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HH-01",
         "group": "k9",
         "content": "Kiểm tra tỷ lệ trích hoa hồng cho chuyên viên kinh doanh (Sale) và môi giới ngoài: Đảm bảo không vượt khung quy định.",
@@ -17716,15 +18792,15 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Tờ trình chi hoa hồng khách hàng mới; Bảng so sánh tỷ lệ đề xuất so với tỷ lệ trần được phép (saleActualRate vs saleAllowedRate).",
-        "comment": "Tá»· lá»‡ hoa há»“ng cho Sale vÃ  MÃ´i giá»›i cÆ¡ báº£n Ä‘Æ°á»£c Ban GiÃ¡m Ä‘á»‘c vÃ  Chá»§ tá»‹ch HÄQT phÃª duyá»‡t (Sale tá»« 15% â€“ 45%; MG tá»« 25% â€“ 45%). Tuy nhiÃªn: (1) Há»“ sÆ¡ mÃ´i giá»›i chÆ°a cÃ³ khung tá»· lá»‡ chuáº©n Ä‘Æ°á»£c ban hÃ nh lÃ m cÄƒn cá»© Ä‘á»‘i chiáº¿u (chá»‰ thá»a thuáº­n tá»«ng vá»¥ viá»‡c theo BBNT); (2) Xuáº¥t hiá»‡n cÃ¡c sai sÃ³t tÃ­nh toÃ¡n, lÃ m trÃ²n hoáº·c viá»‡n dáº«n quyáº¿t Ä‘á»‹nh chÆ°a ban hÃ nh táº¡i thá»i Ä‘iá»ƒm láº­p tá» trÃ¬nh (nhÆ° BHX viá»‡n dáº«n QÄ 178/2026 ngÃ y 25/10/2026 trÃªn tá» trÃ¬nh láº­p ngÃ y 22/08/2026).",
-        "risk": "Chi vượt khung hoa hồng cho phép, làm tăng chi phí bán hàng và giảm lợi nhuận ròng.",
-        "rec": "Cắt giảm khoản hoa hồng vượt định mức về đúng tỷ lệ tối đa quy định.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:55:45.091Z"
+        "comment": "Đã rà soát điều kiện áp dụng hoa hồng/chiết khấu cho 07 khách hàng mới phát sinh Q4/2026 (Phú An Vinh, Bình An, Đại Tín Phát, Đông Á, N.T.A, Kim Khí Hà Nội, Thiết bị Công nghệ HHT). Hiện tại chưa phát sinh tờ trình đề nghị thanh toán hoa hồng môi giới/chiết khấu; khi phát sinh cần kiểm tra phê duyệt của GĐĐH và HĐQT.",
+        "risk": "Tránh lập tờ trình chi vượt định mức hoặc không có thỏa thuận môi giới được phê duyệt.",
+        "rec": "Yêu cầu Phòng Dự án cung cấp tờ trình và phê duyệt HĐQT trước khi hạch toán chi phí hoa hồng khách hàng mới.",
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:53:58.497Z"
       },
       {
         "id": "chk_32_chk_hh_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HH-02",
         "group": "k9",
         "content": "Kiểm tra tính minh bạch thông tin môi giới và thẩm quyền phê duyệt chi trả hoa hồng.",
@@ -17733,15 +18809,16 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Hợp đồng môi giới / Thỏa thuận giới thiệu khách hàng; Bản sao CCCD, MST cá nhân của môi giới (brokerName); Chữ ký phê duyệt của TGĐ và Kế toán trưởng (approver).",
-        "comment": "ThÃ´ng tin mÃ´i giá»›i Ä‘Ã£ Ä‘Æ°á»£c minh báº¡ch (cÃ³ HÄ nguyÃªn táº¯c vÃ  BBNT vá»›i ChÃ­nh Kho XÆ°á»Ÿng; cÃ³ CCCD vÃ  kÃª khai kháº¥u trá»« thuáº¿ TNCN 10% vá»›i mÃ´i giá»›i cÃ¡ nhÃ¢n Äinh CÃ´ng Tiá»‡p). Tuy nhiÃªn: (1) BBNT rÃºt ngáº¯n thá»i háº¡n thanh toÃ¡n (7 ngÃ y ká»ƒ tá»« ngÃ y kÃ½ BBNT) trÃ¡i vá»›i thá»a thuáº­n ban Ä‘áº§u (chá»‰ thanh toÃ¡n sau khi HNT nháº­n Ä‘á»§ tiá»n thuÃª ká»³ Ä‘áº§u cá»§a khÃ¡ch); (2) BBNT khÃ¡ch AJ ghi sai sá»‘ tiá»n báº±ng chá»¯ (94.563.000 Ä‘ vs 91.008.000 Ä‘) vÃ  tÃ­nh thuáº¿ TNCN lá»‡ch sá»‘ lÃ m trÃ²n. [Thư mục 3] Bổ sung hồ sơ pháp lý môi giới Chính Kho Xưởng (trong Thư mục 3): GCN đăng ký doanh nghiệp MST 0109921489 (đăng ký lần đầu 03/03/2022, người đại diện Ông Trần Văn Chính) và CCHN môi giới BĐS số HN-3094 cấp cho Ông Trần Văn Chính (thời hạn 05 năm; ngày cấp ghi tay, năm khó đọc, nếu cấp 17/11/2021 thì hết hạn 17/11/2026). Hồ sơ là ảnh chụp, chưa sao y; GCN ĐKDN chưa thể hiện ngành nghề; chưa có danh sách người có CCHN thực hiện dịch vụ cho từng HĐ.",
+        "comment": "",
         "risk": "Rủi ro gian lận lập môi giới \"ma\" để rút tiền hoa hồng, rủi ro phạt thuế TNCN.",
         "rec": "Bắt buộc khấu trừ thuế TNCN 10% tại nguồn và lưu đầy đủ định danh cá nhân môi giới.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:56:01.906Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:43.516Z",
+        "contractIds": []
       },
       {
         "id": "chk_33_chk_hh_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-HH-03",
         "group": "k9",
         "content": "Kiểm tra số kỳ được chi trả hoa hồng: Đảm bảo không chi vượt quá số kỳ quy định trong chính sách.",
@@ -17750,62 +18827,63 @@
         "contractId": "",
         "result": "pass",
         "evidence": "Bảng kê các đợt chi trả hoa hồng luỹ kế cho từng hợp đồng; Thời gian bắt đầu tính hoa hồng (periodStart).",
-        "comment": "ChÃ­nh sÃ¡ch cÃ´ng ty quy Ä‘á»‹nh hoa há»“ng khÃ¡ch hÃ ng má»›i chá»‰ chia 01 láº§n cho ká»³ Ä‘áº§u tiÃªn (1 thÃ¡ng doanh thu). Tuy nhiÃªn: Äá»‘i vá»›i khÃ¡ch hÃ ng lÆ°u kho chung (Gagu kÃ½ tá»« thÃ¡ng 7/2025, TikiNow kÃ½ tá»« thÃ¡ng 3/2025), PhÃ²ng Dá»± Ã¡n tiáº¿p tá»¥c láº­p tá» trÃ¬nh Ä‘á» nghá»‹ chi hoa há»“ng trÃªn doanh thu phÃ¡t sinh cá»§a thÃ¡ng 7/2026 theo QÄ 162/2025 mÃ  khÃ´ng cÃ³ quy Ä‘á»‹nh rÃµ rÃ ng vá» sá»‘ ká»³ tá»‘i Ä‘a Ä‘Æ°á»£c hÆ°á»Ÿng Ä‘á»‘i vá»›i há»£p Ä‘á»“ng lÆ°u kho chung.",
+        "comment": "",
         "risk": "Chi trả hoa hồng kéo dài nhiều tháng ngoài chính sách cho một hợp đồng cũ.",
         "rec": "Chấm dứt chi hoa hồng khi đã đủ số kỳ được hưởng; thu hồi các kỳ chi thừa.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T02:43:53.815Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:50:45.688Z",
+        "contractIds": []
       },
       {
         "id": "chk_34_chk_kpi_01",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-KPI-01",
         "group": "k10",
         "content": "Kiểm tra tiến độ và chất lượng hoàn thành các nhiệm vụ trọng tâm được giao cho Phòng Dự án trong kỳ.",
         "criteria": "Kế hoạch công tác quý của Phòng Dự án; Chỉ đạo giao việc của Ban Giám đốc (tasks).",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Bảng theo dõi phân công nhiệm vụ nhân sự; Kết quả sản phẩm bàn giao của từng đầu việc; Tỷ lệ nhiệm vụ bị chậm hạn (late), bỏ sót (miss) hoặc làm sai quy trình (proc).",
         "comment": "",
         "risk": "Tồn đọng công việc chiến lược, trì trệ tiến độ chung của toàn Công ty.",
         "rec": "Rà soát năng lực nhân sự, tái phân bổ đầu việc và đưa vào đánh giá xếp loại thi đua.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:56:13.938Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_35_chk_kpi_02",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-KPI-02",
         "group": "k10",
         "content": "Kiểm tra tính trung thực và cơ sở dữ liệu tính điểm KPI theo 5 nhóm chỉ tiêu của nhân sự Phòng Dự án.",
-        "criteria": "Bản đăng ký chỉ tiêu KPI đầu kỳ; Báo cáo đánh giá KPI cuối kỳ của 8 nhân sự.",
+        "criteria": "Bản đăng ký chỉ tiêu KPI đầu kỳ; Báo cáo đánh giá KPI cuối kỳ của 5 nhân sự.",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Số liệu thực hiện so với chỉ tiêu giao: Doanh thu, Tiến độ dự án, Chi phí, Khách hàng, Tuân thủ; Bằng chứng đối chiếu chéo với số liệu kế toán/doanh thu thực tế.",
         "comment": "",
         "risk": "Báo cáo KPI ảo, khai vọt số liệu để nhận thưởng hiệu quả công việc.",
         "rec": "Hiệu chỉnh lại điểm số KPI theo số liệu kiểm toán thực tế và thu hồi thưởng nếu có.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T06:56:12.474Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "chk_36_chk_kpi_03",
-        "periodId": "mufq31zn245cq0d",
+        "periodId": "mvywegkvghcehae",
         "code": "CHK-KPI-03",
         "group": "k10",
         "content": "Kiểm tra kết quả thực hiện và tình trạng đóng các kiến nghị kiểm tra kiểm soát nội bộ của các kỳ trước (Follow-up).",
         "criteria": "Báo cáo kiểm tra KSNB kỳ trước; Kế hoạch hành động khắc phục của Phòng Dự án (followups).",
         "projectId": "",
         "contractId": "",
-        "result": "pass",
+        "result": "todo",
         "evidence": "Bảng theo dõi tình trạng xử lý kiến nghị (recs); Bằng chứng khắc phục thực tế đã nộp (biên bản sửa chữa, phụ lục HĐ ký lại...); Số lượng kiến nghị quá hạn chưa đóng.",
         "comment": "",
         "risk": "Lỗi vi phạm lặp đi lặp lại nhiều kỳ, kiến nghị kiểm tra không có tính răn đe.",
         "rec": "Báo cáo trực tiếp Ban Tổng Giám đốc chế tài kỷ luật đối với các cá nhân chây ì không khắc phục.",
-        "createdAt": "2026-10-15T08:14:16.495Z",
-        "updatedAt": "2026-10-22T02:42:49.584Z"
+        "createdAt": "2026-12-27T14:47:59.322Z",
+        "updatedAt": "2026-12-27T14:47:59.322Z"
       },
       {
         "id": "mvywegkx16p40i3",
@@ -18504,6 +19582,28 @@
         "updatedAt": "2026-10-20T09:15:00.000Z"
       },
       {
+        "id": "fnd_da009_socson_cocs",
+        "periodId": "mufq31zn245cq0d",
+        "code": "FND-26Q4-001",
+        "group": "k1",
+        "riskLevel": "med",
+        "projectId": "proj_da009_socson_gd3",
+        "contractId": "",
+        "checklistId": "",
+        "content": "Kiểm soát điều kiện pháp lý (GPXD, PCCC) và mốc thanh toán tiền cọc 1,889 tỷ đồng dự án Sóc Sơn Giai đoạn III",
+        "basis": "Quy định kiểm soát rủi ro đầu tư của Tập đoàn; Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
+        "actual": "1) Thỏa thuận ký hợp đồng chính thức và tiến độ thanh toán tiền cọc 3 tháng (1.889.400.000 đ) chia 3 đợt gắn với mốc khởi công của Bên A; 2) Điều kiện tiên quyết: Chậm nhất 31/01/2027 Bên A phải hoàn tất GPXD và Thẩm duyệt PCCC; nếu không hoàn thành Bên A phải bồi thường phạt 500 triệu đồng; 3) Cần kiểm soát chặt chẽ tính pháp lý quyền sử dụng đất của Bên A và chỉ giải ngân tiền cọc đợt 1 sau khi HĐ chính thức có hiệu lực và Bên A thực tế khởi công xây dựng.",
+        "evidence": "Biên bản làm việc số 28102026/HNT-LG ngày 28/10/2026.",
+        "cause": "Dự án thuê kho quy mô lớn (6.700m² kho, 2.500m² bãi) trong 10 năm theo hình thức đối tác xây dựng theo yêu cầu của HNT nên tiềm ẩn rủi ro chậm tiến độ cấp phép xây dựng/PCCC của đối tác.",
+        "impact": "Nếu không kiểm soát chặt chẽ mốc cấp phép 31/01/2027 và điều kiện khởi công, có nguy cơ tồn đọng vốn đặt cọc hoặc chậm kế hoạch đưa kho vào vận hành kinh doanh (12/2027 - 02/2028).",
+        "risk": "Rủi ro pháp lý dự án và rủi ro chậm bàn giao kho khai thác thương mại.",
+        "amount": 1889400000,
+        "deptOpinion": "",
+        "conclusion": "Đề nghị Phòng Dự án và Ban Giám đốc theo dõi sát sao mốc 31/01/2027 về GPXD & Thẩm duyệt PCCC của Công ty Linh Giang; chỉ ký HĐ và giải ngân tiền cọc khi đối tác đáp ứng đầy đủ điều kiện pháp lý và khởi công thực tế.",
+        "createdAt": "2026-10-28T10:00:00.000Z",
+        "updatedAt": "2026-10-28T10:00:00.000Z"
+      },
+      {
         "id": "fnd_folder1_ck_01",
         "periodId": "mufq31zn245cq0d",
         "code": "FND-26Q3-007",
@@ -18896,6 +19996,26 @@
     ],
     "recs": [
       {
+        "id": "rec_da009_socson_01",
+        "periodId": "mufq31zn245cq0d",
+        "findingId": "fnd_da009_socson_cocs",
+        "code": "REC-26Q4-001",
+        "content": "Phòng Dự án đôn đốc và giám sát Công ty CP Đầu tư Xây dựng Linh Giang cung cấp Giấy phép xây dựng và Thẩm duyệt PCCC chậm nhất ngày 31/01/2027; kiểm tra thực địa công tác khởi công trước khi trình duyệt chuyển tiền đặt cọc Đợt 1 (30% = 566.820.000 đ).",
+        "unit": "k1",
+        "owner": "k3",
+        "commitDate": "2026-10-28",
+        "deadline": "2027-01-31",
+        "measure": "Thu thập đầy đủ bản sao chứng thực GPXD, Giấy chứng nhận thẩm duyệt PCCC và lập biên bản xác nhận khởi công thực tế trước khi giải ngân.",
+        "status": "todo",
+        "fixEvidence": "",
+        "unitOpinion": "",
+        "ktksOpinion": "",
+        "closeDate": "",
+        "confirmer": "",
+        "createdAt": "2026-10-28T10:00:00.000Z",
+        "updatedAt": "2026-10-28T10:00:00.000Z"
+      },
+      {
         "id": "rec_folder2_mk_01",
         "periodId": "mufq31zn245cq0d",
         "findingId": "fnd_folder2_mk_01",
@@ -18930,6 +20050,32 @@
         "ktksNote": "",
         "createdAt": "2026-11-03T03:16:55.382Z",
         "updatedAt": "2026-12-22T03:11:22.789Z"
+      },
+      {
+        "id": "my5ynrlndblw3sf",
+        "periodId": "mvywegkvghcehae",
+        "recId": "rec_folder2_mk_01",
+        "prevStatus": "todo",
+        "curStatus": "todo",
+        "newEvidence": "",
+        "confirmed": "",
+        "confirmDate": "",
+        "confirmBy": "",
+        "ktksNote": "",
+        "createdAt": "2026-12-27T14:45:56.219Z"
+      },
+      {
+        "id": "my5ynrlnqgwfou1",
+        "periodId": "mvywegkvghcehae",
+        "recId": "rec_da009_socson_01",
+        "prevStatus": "todo",
+        "curStatus": "todo",
+        "newEvidence": "",
+        "confirmed": "",
+        "confirmDate": "",
+        "confirmBy": "",
+        "ktksNote": "",
+        "createdAt": "2026-12-27T14:45:56.219Z"
       }
     ],
     "journal": [
@@ -19050,7 +20196,7 @@
       },
       {
         "id": "jnl_socson_da009_20261028",
-        "periodId": "mvywegkvghcehae",
+        "periodId": "mufq31zn245cq0d",
         "ts": "2026-10-28T14:30:00.000Z",
         "user": "Nguyễn Thị Thu Hương",
         "type": "Đối chiếu",
@@ -24613,6 +25759,19 @@
         "createdAt": "2026-09-27T15:36:44.999Z"
       },
       {
+        "id": "mukmdkk4fmkv632",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-09-28T02:19:48.436Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Sao lưu",
+        "object": "Hệ thống",
+        "content": "Sao lưu toàn bộ dữ liệu ra file JSON",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-09-28T02:19:48.436Z"
+      },
+      {
         "id": "mukmww8h2u2yt4u",
         "periodId": "mufq31zn245cq0d",
         "ts": "2026-09-28T02:34:50.033Z",
@@ -26340,6 +27499,58 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-10-20T09:20:31.895Z"
+      },
+      {
+        "id": "mvgsd179nhhdif7",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-10-20T14:35:58.677Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Checklist",
+        "content": "Nạp tự động 36 tiêu chí kiểm tra KSNB chuẩn cho kỳ Q3/2026",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-10-20T14:35:58.677Z"
+      },
+      {
+        "id": "mvgtuxoj54k5tnb",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-10-20T15:17:53.539Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Kiểm tra giá",
+        "content": "Xóa kiểm tra giá Kiểm tra giá ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-10-20T15:17:53.539Z"
+      },
+      {
+        "id": "mvgtv017ie7oa4q",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-10-20T15:17:56.587Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Kiểm tra giá",
+        "content": "Xóa kiểm tra giá Kiểm tra giá ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-10-20T15:17:56.587Z"
+      },
+      {
+        "id": "mvgtzfyeobrjaky",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-10-20T15:21:23.846Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Danh mục",
+        "content": "Sửa mục “Nguyễn Ngọc Phương” trong Người phụ trách",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-10-20T15:21:23.846Z"
       },
       {
         "id": "mvhhbqa6c46c5bh",
@@ -31750,6 +32961,32 @@
         "createdAt": "2026-11-05T06:56:51.701Z"
       },
       {
+        "id": "mwhxdgis0h9796x",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-11-15T14:23:45.124Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 10082026/HĐTK/HNT-HPR – CÔNG TY ĐÀO TẠO THƯƠNG MẠI QUỐC TẾ - HPRGROUP | Ngày hết hạn: 12/09/2026 → ∅; Vô thời hạn (không có ngày hết hạn): ∅ → Có",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-11-15T14:23:45.124Z"
+      },
+      {
+        "id": "mwhxdms3burrnck",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-11-15T14:23:53.235Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 10082026/HĐTK/HNT-HPR – CÔNG TY ĐÀO TẠO THƯƠNG MẠI QUỐC TẾ - HPRGROUP | Trạng thái hợp đồng: Đã thanh lý/kết thúc → Đang hiệu lực",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-11-15T14:23:53.235Z"
+      },
+      {
         "id": "mx4fz2ouayggons",
         "periodId": "mvywegkvghcehae",
         "ts": "2026-12-01T08:35:22.590Z",
@@ -31774,6 +33011,32 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-01T08:35:37.178Z"
+      },
+      {
+        "id": "mxfrzeme6pxdzk2",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-12-09T06:57:01.382Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Đơn giá chính",
+        "content": "Cập nhật đơn giá chính Thuê kho – 0104/2026/HĐTK/HNT-NGOCVAN | Diện tích/khối lượng cố định (nếu có): 410 → 300",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-09T06:57:01.382Z"
+      },
+      {
+        "id": "mxfrzfm1jnafkdp",
+        "periodId": "mufq31zn245cq0d",
+        "ts": "2026-12-09T06:57:02.665Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 0104/2026/HĐTK/HNT-NGOCVAN – CÔNG TY TNHH VẬN TẢI NGỌC VĂN",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-09T06:57:02.665Z"
       },
       {
         "id": "mxy4navhvpgyr2c",
@@ -32710,6 +33973,422 @@
         "note": "",
         "auto": 1,
         "createdAt": "2026-12-26T02:09:08.568Z"
+      },
+      {
+        "id": "my5yqel9sg8jx0p",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:47:59.325Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Checklist",
+        "content": "Nạp tự động 36 tiêu chí kiểm tra KSNB chuẩn cho kỳ Q4/2026",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:47:59.325Z"
+      },
+      {
+        "id": "my5yrovgarn4svw",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:48:59.308Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CK-01 – Kiểm tra điều kiện thâm niên >= 3 năm khi áp dụng chính sác… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:48:59.308Z"
+      },
+      {
+        "id": "my5yscb5uw4kdmf",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:29.681Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Checklist",
+        "content": "Đồng bộ lại tiêu chí Nhóm 7 (3 tiêu chí) theo chuẩn nhiệm vụ Phòng Dự án",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:29.681Z"
+      },
+      {
+        "id": "my5ysix8zhvz7n2",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:38.252Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CK-03 – Kiểm tra điều kiện hưởng chiết khấu dịch vụ lưu kho chung t… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:38.252Z"
+      },
+      {
+        "id": "my5ysqzydk09sdc",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:48.718Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CK-04 – Kiểm tra việc truy thu lại tiền chiết khấu khi khách hàng c… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:48.718Z"
+      },
+      {
+        "id": "my5ysst27hpxa3f",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:51.062Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CN-01 – Kiểm tra tính đầy đủ của Biên bản bàn giao kho (do Trung tâ… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:51.062Z"
+      },
+      {
+        "id": "my5ysufe4tw5giv",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:53.162Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CN-02 – Kiểm tra trách nhiệm của chuyên viên Phòng Dự án trong việc… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:53.162Z"
+      },
+      {
+        "id": "my5yswz9j66deri",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:56.469Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CN-03 – Kiểm tra việc lập hồ sơ thanh lý hợp đồng: Đảm bảo có đầy đ… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:56.469Z"
+      },
+      {
+        "id": "my5ysym7117212a",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:49:58.591Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-01 – Kiểm tra tiến độ tổng thể dự án (Master Schedule WBS) và đá… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:49:58.591Z"
+      },
+      {
+        "id": "my5yt0a4ruw4zqj",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:00.748Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-02 – Kiểm soát chi phí thực tế phát sinh so với dự toán ngân sác… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:00.748Z"
+      },
+      {
+        "id": "my5yt2x410eaqu6",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:04.168Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-04 – Kiểm tra công tác quản lý an toàn lao động, vệ sinh môi trư… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:04.168Z"
+      },
+      {
+        "id": "my5yt6cpjjektbh",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:08.617Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-CP-03 – Kiểm tra tính hợp lệ và thẩm quyền phê duyệt đối với các ch… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:08.617Z"
+      },
+      {
+        "id": "my5yt8014y6pq27",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:10.753Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-DT-01 – Kiểm tra tính đầy đủ của hồ sơ chủ trương đầu tư và Báo cáo… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:10.753Z"
+      },
+      {
+        "id": "my5yt9ol8cljoa4",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:12.933Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-DT-02 – Kiểm tra thẩm quyền phê duyệt Tổng mức đầu tư (TMĐT) và quy… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:12.933Z"
+      },
+      {
+        "id": "my5ytbdprnvp2hn",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:15.133Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-DT-03 – Kiểm tra tính pháp lý về quyền sử dụng đất, quy hoạch xây d… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:15.133Z"
+      },
+      {
+        "id": "my5ytdar2eue1bl",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:17.619Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-DT-04 – Kiểm tra hồ sơ thẩm duyệt thiết kế PCCC và giấy phép môi tr… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:17.619Z"
+      },
+      {
+        "id": "my5ytggccu082ed",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:21.708Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-01 – Kiểm tra đơn giá thuê kho/lưu kho so với Bảng giá chuẩn ban… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:21.708Z"
+      },
+      {
+        "id": "my5yti70vpwl7yp",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:23.964Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-02 – Kiểm soát biên độ giảm giá so với giá công bố (Tối đa 5% th… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:23.964Z"
+      },
+      {
+        "id": "my5ytjomta7dwpj",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:25.894Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-03 – Kiểm tra việc phân loại và tính phụ thu đối với hàng nặng v… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:25.894Z"
+      },
+      {
+        "id": "my5ytlgyz9zevi2",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:28.210Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-GIA-04 – Kiểm tra tính đầy đủ của đơn giá các dịch vụ phát sinh bắt … | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:28.210Z"
+      },
+      {
+        "id": "my5ytnh5eg31h51",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:30.809Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HD-02 – Kiểm tra tính đầy đủ của 7 thành phần tài liệu hồ sơ bắt bu… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:30.809Z"
+      },
+      {
+        "id": "my5ytqgiy3nd0bx",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:34.674Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HD-03 – Kiểm tra sự phù hợp giữa mô hình hợp đồng (lease vs storage… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:34.674Z"
+      },
+      {
+        "id": "my5yts497561wu9",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:36.825Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HD-04 – Kiểm tra tính chặt chẽ của các điều khoản cam kết: Đặt cọc,… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:36.825Z"
+      },
+      {
+        "id": "my5ytxa83rp1auf",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:43.520Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HH-02 – Kiểm tra tính minh bạch thông tin môi giới và thẩm quyền ph… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:43.520Z"
+      },
+      {
+        "id": "my5ytyyluqyde94",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:50:45.693Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Tiêu chí kiểm tra",
+        "content": "Cập nhật tiêu chí kiểm tra CHK-HH-03 – Kiểm tra số kỳ được chi trả hoa hồng: Đảm bảo không chi vượ… | Kết quả: Chưa kiểm tra → Đạt",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:50:45.693Z"
+      },
+      {
+        "id": "my5ywqdwypgh3o3",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:52:54.548Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Checklist",
+        "content": "Đồng bộ lại tiêu chí Nhóm 7 (3 tiêu chí) theo chuẩn nhiệm vụ Phòng Dự án",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:52:54.548Z"
+      },
+      {
+        "id": "my5z0qgt62rp42c",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:56:01.277Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-004 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:56:01.277Z"
+      },
+      {
+        "id": "my5z0t1xooazzfm",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:56:04.629Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-003 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:56:04.629Z"
+      },
+      {
+        "id": "my5z0ve3br4zgm7",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T14:56:07.659Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Xóa",
+        "object": "Finding",
+        "content": "Xóa finding FND-26Q4-002 – ",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T14:56:07.659Z"
+      },
+      {
+        "id": "my5zqdmqjqs52yv",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T15:15:57.698Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 0511/2026/HĐTK/HNT-HHT – CÔNG TY CP XUẤT NHẬP KHẨU THIẾT BỊ CÔNG NGHỆ HHT | Trạng thái hợp đồng: Đang hiệu lực → Đã thanh lý/kết thúc",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T15:15:57.698Z"
+      },
+      {
+        "id": "my60fp27yd1a5af",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T15:35:38.911Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 2804/2023/HĐTK/HNT-CNV – CÔNG TY TNHH XUẤT NHẬP KHẨU CẦU NỐI VIỆT | Trạng thái hợp đồng: Cần kiểm tra hồ sơ gia hạn → Đang hiệu lực",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T15:35:38.911Z"
+      },
+      {
+        "id": "my60frnzpwf1kp7",
+        "periodId": "mvywegkvghcehae",
+        "ts": "2026-12-27T15:35:42.287Z",
+        "user": "Nguyễn Thị Thu Hương",
+        "type": "Cập nhật",
+        "object": "Hợp đồng",
+        "content": "Cập nhật hợp đồng 10003 – KH Tasco | Trạng thái hợp đồng: Cần kiểm tra hồ sơ gia hạn → Đang hiệu lực",
+        "result": "",
+        "note": "",
+        "auto": 1,
+        "createdAt": "2026-12-27T15:35:42.287Z"
       }
     ],
     "relations": [
@@ -32721,8 +34400,8 @@
         "groupName": "",
         "basis": "Cùng chủ sở hữu",
         "note": "",
-        "createdAt": "2026-11-05T02:57:11.436Z",
-        "updatedAt": "2026-11-05T02:57:11.436Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "mw2yg0lpela08l4",
@@ -32732,8 +34411,8 @@
         "groupName": "",
         "basis": "Cùng chủ sở hữu",
         "note": "",
-        "createdAt": "2026-11-05T02:57:11.436Z",
-        "updatedAt": "2026-11-05T02:57:11.436Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "mw2yg0lppoayp6c",
@@ -32743,8 +34422,8 @@
         "groupName": "",
         "basis": "Cùng chủ sở hữu",
         "note": "",
-        "createdAt": "2026-11-05T02:57:11.436Z",
-        "updatedAt": "2026-11-05T02:57:11.436Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "mw3708h5ejlfazj",
@@ -32775,8 +34454,8 @@
         "relType": "linkedctr",
         "basis": "Cùng khách hàng Bách Hóa Xanh (2 HĐ năm 2026)",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "rel_seed_bristar_cnv",
@@ -32785,8 +34464,8 @@
         "relType": "linked",
         "basis": "HĐ 2804/2023/HĐTK/HNT-BRISTAR ghi “Bổ sung HĐ 300m2 Cầu nối việt”; 2 HĐ ký cùng ngày 28/04/2023",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "rel_seed_pnd",
@@ -32795,8 +34474,8 @@
         "relType": "linkedctr",
         "basis": "Cùng khách hàng PND Việt Nam (HĐ 2026 và HĐ 2025)",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "rel_seed_tiki_pl0506",
@@ -32805,8 +34484,8 @@
         "relType": "appendix",
         "basis": "PL05-06 của HĐ 1703/2025/HĐTK/HNT-TIKINOW",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "rel_seed_tiki_pl3",
@@ -32815,8 +34494,8 @@
         "relType": "appendix",
         "basis": "PL3 của HĐ 1703/2025/HĐTK/HNT-TIKINOW",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       },
       {
         "id": "rel_seed_tiki_pl9",
@@ -32825,8 +34504,8 @@
         "relType": "appendix",
         "basis": "PL9 của HĐ 1703/2025/HĐTK/HNT-TIKINOW",
         "note": "",
-        "createdAt": "2026-11-05T02:25:00.000Z",
-        "updatedAt": "2026-11-05T02:25:00.000Z"
+        "createdAt": "2026-11-15T13:58:33.997Z",
+        "updatedAt": "2026-11-15T13:58:33.997Z"
       }
     ]
   }
